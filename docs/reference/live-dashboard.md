@@ -6,495 +6,565 @@ parent: Resources
 permalink: /docs/live-dashboard
 ---
 
-# 📊 Live Grants Dashboard
+# Live Grants Dashboard
 
 **Real-time grant opportunities** collected automatically from APIs and web scraping.
 
-> **Note:** Data was last collected on November 16, 2025. Some listed deadlines may have passed — always verify on the official grant page.
+## Overview
 
-<div class="stats-grid">
-  <div class="stat-card">
-    <span class="stat-value">70</span>
-    <span class="stat-label">Live Grants</span>
-  </div>
-  <div class="stat-card">
-    <span class="stat-value">2</span>
-    <span class="stat-label">Active Sources</span>
-  </div>
-  <div class="stat-card">
-    <span class="stat-value">November 16, 2025</span>
-    <span class="stat-label">Last Collected</span>
-  </div>
-  <div class="stat-card">
-    <span class="stat-value">Auto</span>
-    <span class="stat-label">Updated</span>
-  </div>
-</div>
+- **Open Grants Listed**: 71
+- **Data Collected**: December 07, 2026 at 18:50 UTC
+- **Successful Sources**: 3
 
-## 📡 Data Sources
+## Data Sources
 
-<div class="info-box success">
-  <strong>✅ Active Sources:</strong><br>
-  • <strong>NSF RSS Feed:</strong> 20 grants<br>
-  • <strong>Grants.gov API:</strong> 50 grants
-</div>
-
-<div class="info-box warning">
-  <strong>⚙️ Sources Pending Configuration:</strong><br>
-  • Sloan Foundation • Mozilla Foundation • NLnet • Prototype Fund • Wellcome Trust
-</div>
+- ✅ **NSF RSS Feed**: 20 grants
+- ✅ **Grants.gov API**: 50 grants
+- ✅ **NIH**: 1 grants
 
 ## Latest Opportunities
 
-Showing all 70 grants scraped from live sources:
+Showing 71 open grants scraped from live sources:
 
 ### From Grants.gov (API)
 
 **50 opportunities**
 
-#### [Infrastructure Investment and Jobs Act (IIJA): Mine of the Future - Proving Ground Initiative](https://www.grants.gov/search-results-detail/DE-FOA-0003390)
+#### [BRAIN Initiative: Brain Behavior Quantification and Synchronization – Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/361205)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 10/13/2028
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: National Energy Technology Laboratory
-- **Amount**: Variable
-- **Deadline**: 12/15/2025
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System (U01 Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/362313)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 02/09/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Infrastructure Investment and Jobs Act (IIJA) &ndash; Mines &amp; Metals Capacity Expansion &ndash; Piloting Byproduct Critical Minerals and Materials Recovery at Domestic Industrial Facilities](https://www.grants.gov/search-results-detail/DE-FOA-0003583)
+#### [Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/359073)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 10/15/2029
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: National Energy Technology Laboratory
-- **Amount**: Variable
-- **Deadline**: 12/15/2025
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/362276)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 02/15/2029
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [FY 2025 Continuum of Care Competition and Youth Homeless Demonstration Program Grants NOFO](https://www.grants.gov/search-results-detail/FR-6900-N-25)
+#### [F27AS00018 Sea Duck Joint Venture FY27 Competitive Grants](https://www.grants.gov/search-results-detail/364351)
+
+- **Organization**: Fish and Wildlife Service
+- **Amount**: See grant page
+- **Deadline**: 03/13/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: Department of Housing and Urban Development
-- **Amount**: Variable
-- **Deadline**: 01/14/2026
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Data Coordinating Center (U24 Clinical Trial Optional)](https://www.grants.gov/search-results-detail/360622)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 02/10/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Office of Postsecondary Education (OPE): Fund for the Improvement of Postsecondary Education (FIPSE): Special Projects;  Assistance Listing Number (ALN) 84.116J](https://www.grants.gov/search-results-detail/ED-GRANTS-111225-001)
+#### [The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers (U01 Clinical Trial Optional)](https://www.grants.gov/search-results-detail/360621)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 03/05/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: Department of Education
-- **Amount**: Variable
-- **Deadline**: 12/03/2025
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [Molecular Phenotypes of Null Alleles in Cells (MorPhiC) Data Production Center (U01 Clinical trials not allowed)](https://www.grants.gov/search-results-detail/364349)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: See website
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [2026 Tribal Transportation Program Safety Fund](https://www.grants.gov/search-results-detail/2026TTPSF)
+#### [Molecular Phenotypes of Null Alleles in Cells (MorPhiC) data resource and administrative coordinating center (U24 Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/364350)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: See website
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: DOT Federal Highway Administration 
-- **Amount**: Variable
-- **Deadline**: 01/15/2026
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [Centers without Walls for mechanisms of neurodegeneration in Alzheimer's disease-related dementias (ADRD) (RM1 Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/361452)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 02/19/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Counter-Unmanned Aircraft Systems (C-UAS) Grant Program](https://www.grants.gov/search-results-detail/DHS-FEMA-C-UAS-161)
+#### [Exposomic Contributions to ADRD Pathology and Resilience (R61/R33 Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/361451)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 10/21/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: Department of Homeland Security - FEMA
-- **Amount**: Variable
-- **Deadline**: 12/05/2025
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)](https://www.grants.gov/search-results-detail/358821)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 02/10/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [FIFA World Cup Grant Program (FWCGP)](https://www.grants.gov/search-results-detail/DHS-FEMA-FWCGP-160)
+#### [Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)](https://www.grants.gov/search-results-detail/358827)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 02/10/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: Department of Homeland Security - FEMA
-- **Amount**: Variable
-- **Deadline**: 12/05/2025
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)](https://www.grants.gov/search-results-detail/358826)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 02/10/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Strengthening and modernizing sustainable public health systems and workforce in Uganda for data science, informatics, implementation science and surveys, and surveillance for timely, accurate, and integrated data for action under PEPFAR](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0156)
+#### [HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)](https://www.grants.gov/search-results-detail/360385)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 09/28/2028
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [Fiscal Year (FY) 2027 AmeriCorps State and National Native Nations Grants](https://www.grants.gov/search-results-detail/364241)
+
+- **Organization**: AmeriCorps
+- **Amount**: See grant page
+- **Deadline**: 04/09/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Improving Efficiency, Reliability, and Flexibility of Coal-Based Power Plants](https://www.grants.gov/search-results-detail/DE-FOA-0003606)
+#### [Annual Program Statement (APS) for Fiscal Year 2027](https://www.grants.gov/search-results-detail/364343)
+
+- **Organization**: U.S. Mission to Tunisia
+- **Amount**: See grant page
+- **Deadline**: 01/08/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: National Energy Technology Laboratory
-- **Amount**: Variable
-- **Deadline**: 01/07/2026
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 Clinical Trial Required)](https://www.grants.gov/search-results-detail/361522)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 11/07/2029
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [FY24 Port of Rosedale Multimodal Expansion: Great River Railroad Restoration Project](https://www.grants.gov/search-results-detail/FR-CCD-24-010)
+#### [Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)](https://www.grants.gov/search-results-detail/362108)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 11/09/2029
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: DOT - Federal Railroad Administration
-- **Amount**: Variable
-- **Deadline**: 11/21/2025
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)](https://www.grants.gov/search-results-detail/361448)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 06/26/2029
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [FY26-Northeast Corridor IIJA Supplemental Cooperative Agreement to the National Railroad Passenger Corporation](https://www.grants.gov/search-results-detail/FR-AMT-26-001)
+#### [Recovery and Recycling of Critical Minerals from Waste Materials](https://www.grants.gov/search-results-detail/364345)
+
+- **Organization**: Environmental Protection Agency
+- **Amount**: See grant page
+- **Deadline**: 02/03/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: DOT - Federal Railroad Administration
-- **Amount**: Variable
-- **Deadline**: 11/18/2025
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence](https://www.grants.gov/search-results-detail/364346)
+
+- **Organization**: Environmental Protection Agency
+- **Amount**: See grant page
+- **Deadline**: 02/03/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [FY26-National Network IIJA Supplemental Cooperative Agreement to the National Railroad Passenger Corporation](https://www.grants.gov/search-results-detail/FR-AMT-26-002)
+#### [National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water](https://www.grants.gov/search-results-detail/364344)
+
+- **Organization**: Environmental Protection Agency
+- **Amount**: See grant page
+- **Deadline**: 02/03/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: DOT - Federal Railroad Administration
-- **Amount**: Variable
-- **Deadline**: 11/18/2025
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [Designing Materials to Revolutionize and Engineer our Future (DMREF)](https://www.grants.gov/search-results-detail/364347)
+
+- **Organization**: U.S. National Science Foundation
+- **Amount**: See grant page
+- **Deadline**: 02/01/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Improving HIV treatment in the Dominican Republic (DR) under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0185)
+#### [OJJDP FY 2026 Invited to Apply - Regional Children’s Advocacy Centers Program](https://www.grants.gov/search-results-detail/364348)
+
+- **Organization**: Office of Juvenile Justice Delinquency Prevention
+- **Amount**: See grant page
+- **Deadline**: 12/15/2026
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/363861)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 02/03/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Request for Information (RFI): Accelerating Speed to Power/Winning the Artificial Intelligence Race: Federal Action to Rapidly Expand Grid Capacity and Enable Electricity Demand Growth](https://www.grants.gov/search-results-detail/DE-FOA-0003574)
+#### [Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/361369)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 10/01/2029
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: National Energy Technology Laboratory
-- **Amount**: Variable
-- **Deadline**: 11/21/2025
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [Characterization and Data Analysis Centers for the Clinical Proteomic Tumor Analysis Consortium (U24 Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/364339)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: See website
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [State Recreational Boating Safety (RBS) Grant Program](https://www.grants.gov/search-results-detail/DHS-USCG-STATE-2026)
+#### [Translational Centers for the Clinical Proteomic Tumor Analysis Consortium (U01 Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/364338)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: See website
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: United States Coast Guard 
-- **Amount**: Variable
-- **Deadline**: 12/17/2025
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [Seamless Early-Stage Clinical Drug Development (Phase 1 to 2a) for Novel therapeutic Agents for the Spectrum of Alzheimer's Disease (AD) and AD-related Dementias (ADRD) (UG3/UH3 Clinical Trial Required)](https://www.grants.gov/search-results-detail/364337)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: See website
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Innovation in Behavioral Health (IBH)](https://www.grants.gov/search-results-detail/CMS-2Q2-26-001)
+#### [Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/362278)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 01/25/2028
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: Centers for Medicare & Medicaid Services
-- **Amount**: Variable
-- **Deadline**: 06/03/2026
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [Morris K. Udall Discovery Centers without Walls (DCWoW) for Parkinson's Disease Research (RM1 Clinical Trial Optional)](https://www.grants.gov/search-results-detail/356204)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 01/26/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Strengthening the HIV treatment and care program in Sierra Leone to accelerate progress to achieve epidemic control under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0176)
+#### [NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)](https://www.grants.gov/search-results-detail/361394)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 09/25/2029
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [Early-Stage Investigator Visionary Award (DP2 Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/360646)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 01/25/2030
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Strengthening community engagement and quality improvement of HIV/AIDS services in Sierra Leone under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0177)
+#### [NEI Center Core Grant for Vision Research (P30 Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/361426)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 09/25/2029
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [English Speakers Job Fair – Third Edition](https://www.grants.gov/search-results-detail/364333)
+
+- **Organization**: U.S. Mission to Morocco
+- **Amount**: See grant page
+- **Deadline**: 02/02/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Enhancing sustainable and integrated health, strategic information, and laboratory systems for quality comprehensive HIV services through technical assistance to the Republic of Rwanda under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0170)
+#### [Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Therapeutic Agent Characterization and Preclinical Efficacy Studies (R61/R33 Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/361370)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 10/01/2029
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/359827)
+
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 05/25/2029
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Strengthening Ghana Health Service laboratory systems activities under the President&rsquo;s Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0178)
+#### [Feasibility Studies to Inform the Design of Future Clinical Trials (R34 Clinical Trial Required)](https://www.grants.gov/search-results-detail/362101)
 
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 03/16/2030
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Implement and sustain a comprehensive response to HIV and technical assistance to strengthen the capacity of regional authorities in the United Republic of Tanzania under PEPFAR](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0174)
+#### [Research Council of Finland (RCF) – National Institutes of Health (NIH) Partnership Program (R01 Clinical Trial Optional)](https://www.grants.gov/search-results-detail/360639)
 
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 03/05/2030
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Strengthening national laboratory and HIV epidemiologic monitoring capacities and systems to enhance an efficient, resilient and self-reliant response to HIV, TB and related public health threats in the Kingdom of Eswatini under PEPFAR](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0188)
+#### [Single Source: Resource Center for the Support for Research Excellence (SuRE) Program (R24 - Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/362575)
 
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 05/25/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Sustaining HIV services in Ukraine through targeted testing, treatment, prevention, and differentiated services under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0172)
+#### [Port of Colombo Digitalization Project](https://www.grants.gov/search-results-detail/364308)
 
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Organization**: Bureau of South and Central Asian Affairs
+- **Amount**: See grant page
+- **Deadline**: 02/01/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Supporting life-saving HIV services and related health systems in Zambia on a pathway to self-reliance under the President&rsquo;s Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0179)
+#### [Data Driven Approaches to Crime and Traffic Safety (“DDACTS”) 2.0](https://www.grants.gov/search-results-detail/364340)
 
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Organization**: National Highway Traffic Safety Administration
+- **Amount**: See grant page
+- **Deadline**: 01/07/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Promoting World Trade Center Health Program Youth Research Cohort Recruitment and Retention Using Principles of Community Engaged Research (CEnR) to Build Community Participation (U01)](https://www.grants.gov/search-results-detail/RFA-OH-26-010)
+#### [Accelerated Bachelor's to PhD (AccelPhD)](https://www.grants.gov/search-results-detail/364341)
 
-- **Organization**: Centers for Disease Control and Prevention - ERA
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Organization**: U.S. National Science Foundation
+- **Amount**: See grant page
+- **Deadline**: 03/03/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Exploratory/Developmental Grants Related to the World Trade Center Health Program (R21)](https://www.grants.gov/search-results-detail/RFA-OH-26-015)
+#### [NASA Innovative Advanced Concepts (NIAC) Phase III](https://www.grants.gov/search-results-detail/364332)
 
-- **Organization**: Centers for Disease Control and Prevention - ERA
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Organization**: NASA Headquarters
+- **Amount**: See grant page
+- **Deadline**: 04/22/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Restoring Reliability: Coal Recommissioning and Modernization](https://www.grants.gov/search-results-detail/DE-FOA-0003605)
+#### [BJA FY 2026 Bridging Immigration-Related Deficits Experienced Nationwide Program: Memphis Safe Initiative Invitation to Apply (Tennessee Bureau of Investigation)](https://www.grants.gov/search-results-detail/364342)
 
-- **Organization**: Golden Field Office
-- **Amount**: Variable
-- **Deadline**: 12/08/2025
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Organization**: Bureau of Justice Assistance
+- **Amount**: See grant page
+- **Deadline**: 12/09/2026
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Strategic support for human resources for health for the Ministry of Health and Social Services (MOHSS) to sustain HIV epidemic control in Namibia under the U.S. President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0167)
+#### [Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants](https://www.grants.gov/search-results-detail/363222)
 
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Organization**: Administration for Children and Families
+- **Amount**: See grant page
+- **Deadline**: 03/05/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Strengthening government capacity for implementation and management of public health systems for quality improvement, monitoring and evaluation, survey/surveillance and health information system for program sustainability in Nigeria under PEPFAR](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0169)
+#### [Small Business Transition Grant for New Entrepreneurs (Parent R43/R44 Clinical Trial Optional)](https://www.grants.gov/search-results-detail/362576)
 
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 09/05/2029
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Improving quality of care and health outcomes through innovative systems and technologies in Malawi under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0155)
+#### [Single Source: Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium (U24 Clinical Trial Not Allowed)](https://www.grants.gov/search-results-detail/361606)
 
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Organization**: National Institutes of Health
+- **Amount**: See grant page
+- **Deadline**: 01/25/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Building capacity for sustainable and integrated HIV/AIDS prevention, care, and treatment programs in the Republic of Mozambique under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0161)
+#### [FSIS FERN Cooperative Agreement Program - Proficiency Testing](https://www.grants.gov/search-results-detail/364329)
 
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Organization**: Food Safety Inspection Service
+- **Amount**: See grant page
+- **Deadline**: 01/22/2027
+- **Description**: See grant page
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Strengthening comprehensive HIV and TB services and health systems in high-burden areas of Namibia under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0166)
 
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+### From NIH (XML)
 
-#### [Strengthening the technical and organizational capacity of the Ministry of Health to deliver an efficient, resilient and self-reliant HIV/TB response and mitigate related public health threats in the Kingdom of Eswatini under PEPFAR](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0189)
+**1 opportunities**
 
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+#### [Notice of Early Expiration of PAR-27-082, "NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)"](http://grants.nih.gov/grants/guide/notice-files/NOT-AI-27-001.html)
 
-#### [Empowering Laboratory systems Towards Sustainability (ELTOS): Best practices and innovations in Lesotho under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0152)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Supporting sustainable HIV patient and program monitoring systems in Zambia under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0180)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Supporting technical assistance and capacity building for public health care services in the Republic of Mozambique under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0162)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Technical Assistance and Training Grant Program](https://www.grants.gov/search-results-detail/TAT-FY26)
-
-- **Organization**: Rural Utilities Service
-- **Amount**: Variable
-- **Deadline**: 12/31/2025
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Rural Decentralized Water System Grant Program](https://www.grants.gov/search-results-detail/RDRUS-26-DWS)
-
-- **Organization**: Rural Utilities Service
-- **Amount**: Variable
-- **Deadline**: 12/01/2025
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Biological Technologies](https://www.grants.gov/search-results-detail/HR001126S0003)
-
-- **Organization**: DARPA - Biological Technologies Office
-- **Amount**: Variable
-- **Deadline**: 09/30/2026
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Supporting sustainable health systems and laboratory services in Cote d'Ivoire under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0123)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Strengthening tuberculosis (TB) prevention, diagnosis, and treatment in Southeast Asia to end TB](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0125)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Targeted strengthening of Botswana's national data, performance management and health security systems for a sustainable and government-led HIV/TB and related public health threat response under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0126)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Solid Waste Management Grant Program](https://www.grants.gov/search-results-detail/SWMFY26)
-
-- **Organization**: Rural Utilities Service
-- **Amount**: Variable
-- **Deadline**: 12/31/2025
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Enhancing sustainable HIV health systems and networks for quality detection, management, and monitoring to end HIV as a public health threat in India under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0143)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Support Government of Kenya in accelerated transition of oversight and implementation of comprehensive HIV prevention and treatment programs for sustained epidemic control in the Republic of Kenya under PEPFAR](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0144)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Sustaining HIV and TB epidemic control in Lesotho through health system strengthening and technical assistance under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0151)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Support Government of Kenya to sustain integrated digital health and surveillance systems for disease monitoring in the Republic of Kenya under the US President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0145)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Strengthen integrated, resilient, and sustainable health, laboratory, and information systems for HIV and tuberculosis (TB) epidemic control in Kenya under the US President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0146)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Ending HIV as a public health threat through an accelerated and sustained comprehensive response in India under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0142)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Health information systems strengthening for improved public health care and program management in Haiti under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0140)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Organization**: National Institutes of Health
+- **Description**: Notice NOT-AI-27-001 from the NIH Guide for Grants and Contracts
+- **Collected**: December 07, 2026 at 18:50 UTC
 
 
 ### From NSF (RSS)
 
 **20 opportunities**
 
-#### [NSF National Innovation Corps Teams (NSF National I-Corps (TM) Teams) program](https://www.nsf.gov/funding/opportunities/nsf-national-innovation-corps-teams-nsf-national-i-corps-tm)
+#### [Designing Materials to Revolutionize and Engineer our Future (DMREF)](https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future)
 
 - **Organization**: National Science Foundation
-- **Description**: Supports NSF-funded researchers with entrepreneurial training, mentoring and funding to accelerate the translation of technologies from foundational research into emerging products, processes and serv...
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Description**: The U.S. National Science Foundation Designing Materials to Revolutionize and Engineer our Future (DMREF) program invests in the design, discovery, and development of materials. The program accelerate...
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Accelerating Research Translation (ART)](https://www.nsf.gov/funding/opportunities/art-accelerating-research-translation)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports institutions of higher education in building capacity, infrastructure and training to accelerate research translation, strengthen technology transfer and create sustained economic and societa...
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [NSF-UKRI/EPSRC Lead Agency Opportunity on Understanding and Exploiting Quantum Information in Chemical Systems](https://www.nsf.gov/funding/opportunities/dcl-nsf-ukriepsrc-lead-agency-opportunity-understanding-0)
+#### [Accelerated Bachelor's to PhD (AccelPhD)](https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd)
 
 - **Organization**: National Science Foundation
-- **Description**: Invites collaborative U.S.-U.K. research proposals focused on advancing quantum information science in chemical systems, promoting transatlantic partnerships by allowing a single submission and merit ...
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Description**: The Nation is entering a new Golden Age of Science, marked by unprecedented opportunities to address the complex scientific and technological challenges of our time. To cultivate the next generation o...
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [U.S.-UK Center-to-Centre Collaboration Opportunities for Artificial Intelligence and Quantum Information Science and Technology](https://www.nsf.gov/funding/opportunities/dcl-us-uk-center-centre-collaboration-opportunities-artificial)
+#### [Physics Frontiers Centers (PFC)](https://www.nsf.gov/funding/opportunities/pfc-physics-frontiers-centers)
 
 - **Organization**: National Science Foundation
-- **Description**: Encourages supplemental funding requests from current awardees of large-scale NSF investments in the areas of AI and quantum information science and technology (QIST) to facilitate collaboration with ...
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Description**: Supports ambitious and complex research requiring concentrated effort by large teams with multiple areas of expertise and specialized infrastructure.Supports ambitious and complex research requiring c...
+- **Collected**: December 07, 2026 at 18:50 UTC
+
+#### [Foundational Research in Robotics (FRR)](https://www.nsf.gov/funding/opportunities/frr-foundational-research-robotics)
+
+- **Organization**: National Science Foundation
+- **Description**: Supports foundational research to advance robotic systems that can perceive, learn, adapt, and operate reliably and intelligently in real-world environments, enabling new capabilities across a range o...
+- **Collected**: December 07, 2026 at 18:50 UTC
+
+#### [Major Research Instrumentation Program (MRI)](https://www.nsf.gov/funding/opportunities/mri-major-research-instrumentation-program)
+
+- **Organization**: National Science Foundation
+- **Description**: Supports the acquisition and development of advanced, shared scientific and engineering research instruments to expand research capabilities, advance scientific discovery, and provide hands-on trainin...
+- **Collected**: December 07, 2026 at 18:50 UTC
+
+#### [Supplemental Funding Requests to Support Super Intelligence (SI) Innovation in the Presidential SI Challenge](https://www.nsf.gov/funding/opportunities/dcl-supplemental-funding-requests-support-super-intelligence-si)
+
+- **Organization**: National Science Foundation
+- **Description**: Invites supplemental funding requests from current awardees in the STEM Education (EDU) and Technology, Innovation and Partnerships (TIP) Directorates to support the Presidential SI Challenge.Invites ...
+- **Collected**: December 07, 2026 at 18:50 UTC
+
+#### [Astronomical Sciences Innovations (Astro-Innovations)](https://www.nsf.gov/funding/opportunities/astro-innovations-astronomical-sciences-innovations)
+
+- **Organization**: National Science Foundation
+- **Description**: Supports large-scale astronomical science projects, research facilities, and infrastructure development, as well as expanded access to telescopes, scientific instruments, observing time, and data reso...
+- **Collected**: December 07, 2026 at 18:50 UTC
+
+#### [Astronomical Sciences Core Research (Astro-Core)](https://www.nsf.gov/funding/opportunities/astro-core-astronomical-sciences-core-research)
+
+- **Organization**: National Science Foundation
+- **Description**: Supports individual investigators and collaborative research groups. Includes observational, theoretical, laboratory, and archival data studies in astronomy and astrophysics.Supports individual invest...
+- **Collected**: December 07, 2026 at 18:50 UTC
+
+#### [Astronomical Sciences Technology and Instrumentation (ATI)](https://www.nsf.gov/funding/opportunities/ati-astronomical-sciences-technology-instrumentation)
+
+- **Organization**: National Science Foundation
+- **Description**: Supports the development of advanced technologies and instrumentation for use in ground-based astronomy and astrophysics.Supports the development of advanced technologies and instrumentation for use i...
+- **Collected**: December 07, 2026 at 18:50 UTC
 
 #### [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program)
 
 - **Organization**: National Science Foundation
-- **Description**: Supports fellowships for outstanding graduate students who are pursuing full-time, research-based masters and doctoral degrees in science, technology, engineering or math (STEM), including education.S...
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Description**: Supports outstanding graduate students in NSF-supported science, technology, engineering, and mathematics (STEM) disciplines who are pursuing research-based master's and doctoral degrees at accredited...
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Foundations for Operating the National Artificial Intelligence Research Resource: the NAIRR Operations Center (NAIRR-OC)](https://www.nsf.gov/funding/opportunities/nairr-oc-foundations-operating-national-artificial-intelligence)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports the creation of an operations center to manage and expand the National AI Research Resource, providing U.S. researchers and educators sustained access to advanced AI tools, data and expertise...
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Supplemental Funding Requests to Support K-12 Artificial Intelligence Teams for the Presidential AI Challenge through Community-based Partnerships](https://www.nsf.gov/funding/opportunities/dcl-supplemental-funding-requests-support-k-12-artificial)
+#### [Condensed Matter and Materials Theory (CMMT)](https://www.nsf.gov/funding/opportunities/cmmt-condensed-matter-materials-theory)
 
 - **Organization**: National Science Foundation
-- **Description**: Invites supplemental funding requests from current awardees in the Directorate for STEM Education to support the Presidential Initiative on Advancing Artificial Intelligence Education for American You...
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Description**: Supports foundational theoretical research on hard and soft materials and related phenomena; the development of associated analytical, computational and data-centric techniques; and develops predictiv...
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Expanding K-12 Resources For AI Education](https://www.nsf.gov/funding/opportunities/dcl-expanding-k-12-resources-ai-education)
-
-- **Organization**: National Science Foundation
-- **Description**: Invites supplemental funding requests to current NSF awardees in certain NSF directorates to support the expansion of K-12 resources for AI education.Invites supplemental funding requests to current N...
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [ExLENT and ATE Supplement Opportunity “Expanding AI Career and Skilled Technical Workforce Opportunities in Support of High School Students”](https://www.nsf.gov/funding/opportunities/dcl-exlent-ate-supplement-opportunity-expanding-ai-career)
+#### [Mathematical Sciences Focused Research Groups (MS-FRG)](https://www.nsf.gov/funding/opportunities/ms-frg-mathematical-sciences-focused-research-groups)
 
 - **Organization**: National Science Foundation
-- **Description**: Invites supplemental funding requests from current ExLENT and ATE awardees for education-industry collaboration supporting AI-focused career and skill building learning opportunities for high school s...
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Description**: Supports projects submitted by collaborative groups proposing to employ innovative methods to solve specific, major challenges in mathematics and statistics.Supports projects submitted by collaborativ...
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [NSF STEM K-12 (STEM K-12)](https://www.nsf.gov/funding/opportunities/stem-k-12-nsf-stem-k-12)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports research and development to advance STEM teaching and learning in K-12 formal and informal settings, leveraging AI and emerging technologies to build knowledge, create tools and strengthen th...
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Integrated Data Systems & Services (IDSS)](https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services)
+#### [Mathematical Sciences Research Training Groups (MS-RTG)](https://www.nsf.gov/funding/opportunities/ms-rtg-mathematical-sciences-research-training-groups)
 
 - **Organization**: National Science Foundation
-- **Description**: Supports national-scale data infrastructure that powers open, data-intensive and AI-driven research and education by funding the development, expansion and planning of integrated systems and services ...
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Description**: Supports efforts to strengthen the STEM workforce by improving graduate student research training and professional development.Supports efforts to strengthen the STEM workforce by improving graduate s...
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Cyber-Physical System Foundations and Connected Communities (CPS)](https://www.nsf.gov/funding/opportunities/cps-cyber-physical-system-foundations-connected-communities)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports foundational and community-driven research that integrates computation, physical systems and human interaction to create reliable, resilient cyber-physical systems that enhance quality of lif...
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Computing Education Research](https://www.nsf.gov/funding/opportunities/computing-education-research)
+#### [Bioinnovation and Infrastructure (BI)](https://www.nsf.gov/funding/opportunities/bi-bioinnovation-infrastructure)
 
 - **Organization**: National Science Foundation
-- **Description**: Supports innovative research and community efforts to improve computing and AI education at all levels, strengthen pathways to the future workforce and build sustainable research communities.Supports ...
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Description**: Supports investigations into the functional genomic complexity of life and the development of tools, data and technologies to drive biological discovery.Supports investigations into the functional gen...
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Computer and Information Science and Engineering : Future Computing Research (Future CoRe)](https://www.nsf.gov/funding/opportunities/future-core-computer-information-science-engineering-future-computing)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports foundational and interdisciplinary research across all aspects of computing, communication and information science and engineering to advance the future of technology, systems and human-cente...
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Smart Health and Biomedical Research in the Era of Artificial Intelligence and Advanced Data Science (SCH)](https://www.nsf.gov/funding/opportunities/sch-smart-health-biomedical-research-era-artificial-intelligence)
+#### [Foundations of Life (FL)](https://www.nsf.gov/funding/opportunities/fl-foundations-life)
 
 - **Organization**: National Science Foundation
-- **Description**: Supports high-risk, high-reward interdisciplinary research that combines computing, engineering, data science and behavioral and cognitive sciences to tackle biomedical and public health challenges an...
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Description**: Supports fundamental research to understand the natural and synthetic molecules, cells and physiology that build living things.Supports fundamental research to understand the natural and synthetic mol...
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Test Bed: Toward a Network of Programmable Cloud Laboratories (PCL Test Bed)](https://www.nsf.gov/funding/opportunities/pcl-test-bed-test-bed-toward-network-programmable-cloud-laboratories)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports the development and operation of a national network of AI-powered, remotely accessible laboratories to accelerate scientific discovery, enhance reproducibility and improve access to advanced ...
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [National Science Foundation Translation to Practice (NSF TTP)](https://www.nsf.gov/funding/opportunities/nsf-ttp-national-science-foundation-translation-practice)
+#### [Living Systems (LS)](https://www.nsf.gov/funding/opportunities/ls-living-systems)
 
 - **Organization**: National Science Foundation
-- **Description**: Supports use-inspired research, translational activities and partnerships that turn scientific discoveries into real-world solutions. Researchers can gain market insights, launch commercial applicatio...
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Description**: Supports investigation of how species evolve, interact and shape Earth's biodiverse ecosystems.Supports investigation of how species evolve, interact and shape Earth's biodiverse ecosystems.
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Verticals-enabling Intelligent Network Systems (VINES)](https://www.nsf.gov/funding/opportunities/vines-verticals-enabling-intelligent-network-systems)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports research and innovation to enhance wireless communications and intelligent network systems for faster, more reliable user-to-cloud connections, while promoting U.S. leadership in telecommunic...
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [The Research on Research Security Program (RoRS)](https://www.nsf.gov/funding/opportunities/rors-research-research-security-program)
+#### [Expeditions in Computing (Expeditions)](https://www.nsf.gov/funding/opportunities/expeditions-expeditions-computing)
 
 - **Organization**: National Science Foundation
-- **Description**: Supports interdisciplinary, evidence-based research to enhance understanding of security risks, practices and policies to safeguard the U.S. research enterprise and foster a strong academic field in r...
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Description**: Supports large, multidisciplinary teams pursuing ambitious, long-term foundational research to drive transformative advances in computing, information science and engineering.Supports large, multidisc...
+- **Collected**: December 07, 2026 at 18:50 UTC
 
-#### [Incorporating Human Behavior in Epidemiological Models (IHBEM)](https://www.nsf.gov/funding/opportunities/ihbem-incorporating-human-behavior-epidemiological-models)
+#### [EMERGING FRONTIERS IN RESEARCH AND INNOVATION (EFRI): Wave-Based Computing (WBC) ( EFRI-WBC)](https://www.nsf.gov/funding/opportunities/efri-wbc-emerging-frontiers-research-innovation-efri-wave-based)
 
 - **Organization**: National Science Foundation
-- **Description**: Supports interdisciplinary research that integrates human behavior and social processes into mathematical epidemiological models to improve the accuracy and usefulness of public health interventions a...
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **Description**: Supports foundational and transformative research to develop new computing approaches that harness wave dynamics, from exploratory concepts to larger multidisciplinary projects.Supports foundational a...
+- **Collected**: December 07, 2026 at 18:50 UTC
+
+#### [MPS Physics Research Programs (MPS Physics)](https://www.nsf.gov/funding/opportunities/mps-physics-mps-physics-research-programs)
+
+- **Organization**: National Science Foundation
+- **Description**: Supports multiple research programs at the frontiers of discovery in physics.Supports multiple research programs at the frontiers of discovery in physics.
+- **Collected**: December 07, 2026 at 18:50 UTC
+
+#### [MPS Astronomical Sciences Research Programs (MPS Astro)](https://www.nsf.gov/funding/opportunities/mps-astro-mps-astronomical-sciences-research-programs)
+
+- **Organization**: National Science Foundation
+- **Description**: Supports individual investigators and collaborative research groups. Includes observational, theoretical, laboratory and archival data studies in astronomy and astrophysics. Supports individual invest...
+- **Collected**: December 07, 2026 at 18:50 UTC
 
 
 

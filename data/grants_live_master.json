@@ -1,22 +1,17 @@
 {
   "collection_info": {
-    "scraped_at": "2025-11-16T07:18:37.799492",
-    "total_grants": 70,
+    "scraped_at": "2026-12-07T18:50:53.221367",
+    "total_grants": 71,
     "successful_sources": [
       "NSF RSS Feed",
-      "Grants.gov API"
+      "Grants.gov API",
+      "NIH"
     ],
-    "failed_sources": [
-      "Sloan Foundation",
-      "Mozilla Foundation",
-      "NLnet",
-      "Prototype Fund",
-      "Wellcome Trust"
-    ],
+    "failed_sources": [],
     "grants_by_source": {
       "NSF RSS Feed": 20,
       "Grants.gov API": 50,
-      "NIH": 0,
+      "NIH": 1,
       "Sloan Foundation": 0,
       "Mozilla Foundation": 0,
       "NLnet": 0,
@@ -26,1014 +21,1171 @@
   },
   "grants": [
     {
-      "name": "NSF National Innovation Corps Teams (NSF National I-Corps (TM) Teams) program",
+      "name": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
       "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/nsf-national-innovation-corps-teams-nsf-national-i-corps-tm",
-      "description": "Supports NSF-funded researchers with entrepreneurial training, mentoring and funding to accelerate the translation of technologies from foundational research into emerging products, processes and services.Supports NSF-funded researchers with entrepreneurial training, mentoring and funding to accelerate the translation of technologies from foundational research into emerging products, processes and services.",
+      "url": "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future",
+      "description": "The U.S. National Science Foundation Designing Materials to Revolutionize and Engineer our Future (DMREF) program invests in the design, discovery, and development of materials. The program accelerates discovery and deployment of materials for applications that strengthen the U.S. economy, national security, and enhance quality of life. DMREF is a partnership between NSF and other U.S. and international science agencies and organizations.DMREF supports interdisciplinary teams of researchers. The program requires a deeply collaborative integration and iterative process between predictive theory, simulations, materials synthesis, and characterization. It promotes the effective use of super intelligence and digital data in materials development, from discovery to demonstration. DMREF projects provide access to materials data through findable, accessible, interoperable, and reusable practices.",
       "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996439"
+      "scraped_at": "2026-12-07T18:50:35.062452"
     },
     {
-      "name": "Accelerating Research Translation (ART)",
+      "name": "Accelerated Bachelor's to PhD (AccelPhD)",
       "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/art-accelerating-research-translation",
-      "description": "Supports institutions of higher education in building capacity, infrastructure and training to accelerate research translation, strengthen technology transfer and create sustained economic and societal impacts across the U.S.Supports institutions of higher education in building capacity, infrastructure and training to accelerate research translation, strengthen technology transfer and create sustained economic and societal impacts across the U.S.",
+      "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+      "description": "The Nation is entering a new Golden Age of Science, marked by unprecedented opportunities to address the complex scientific and technological challenges of our time. To cultivate the next generation of scientific leaders and innovators with the skills and ingenuity to meet those challenges, we need to rethink how we develop the STEM research workforce. The traditional pathway to the PhD is often lengthy and has not kept pace with the changing landscape of STEM careers. New accelerated pathways that offer training in advanced research skills in applied settings are needed to better prepare students for the full range of careers. The Accelerated Bachelor's to PhD (AccelPhD) program invests in pilots that innovate training pathways enabling students to earn STEM bachelor's and PhD degrees in six years and enter the STEM workforce faster than ever before.This program seeks proposals to:Provide direct support to students enrolled in accelerated Bachelor's to PhD programs in STEM fields that underpin American leadership in strategic technologies; andStreamline training for talented undergraduates to attain PhDs and enter the STEM workforce at an accelerated pace.AccelPhD provides stipend, cost of education, and professional skill development for undergraduate students looking to earn dual BS/PhD degrees in cutting-edge interdisciplinary research in areas of national priority.",
       "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996470"
+      "scraped_at": "2026-12-07T18:50:35.062494"
     },
     {
-      "name": "NSF-UKRI/EPSRC Lead Agency Opportunity on Understanding and Exploiting Quantum Information in Chemical Systems",
+      "name": "Physics Frontiers Centers (PFC)",
       "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/dcl-nsf-ukriepsrc-lead-agency-opportunity-understanding-0",
-      "description": "Invites collaborative U.S.-U.K. research proposals focused on advancing quantum information science in chemical systems, promoting transatlantic partnerships by allowing a single submission and merit review through a lead agency opportunity.Invites collaborative U.S.-U.K. research proposals focused on advancing quantum information science in chemical systems, promoting transatlantic partnerships by allowing a single submission and merit review through a lead agency opportunity.",
+      "url": "https://www.nsf.gov/funding/opportunities/pfc-physics-frontiers-centers",
+      "description": "Supports ambitious and complex research requiring concentrated effort by large teams with multiple areas of expertise and specialized infrastructure.Supports ambitious and complex research requiring concentrated effort by large teams with multiple areas of expertise and specialized infrastructure.",
       "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996491"
+      "scraped_at": "2026-12-07T18:50:35.062504"
     },
     {
-      "name": "U.S.-UK Center-to-Centre Collaboration Opportunities for Artificial Intelligence and Quantum Information Science and Technology",
+      "name": "Foundational Research in Robotics (FRR)",
       "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/dcl-us-uk-center-centre-collaboration-opportunities-artificial",
-      "description": "Encourages supplemental funding requests from current awardees of large-scale NSF investments in the areas of AI and quantum information science and technology (QIST) to facilitate collaboration with UKRI AI Hubs and UKRI Quantum Technology Research Hubs.Encourages supplemental funding requests from current awardees of large-scale NSF investments in the areas of AI and quantum information science and technology (QIST) to facilitate collaboration with UKRI AI Hubs and UKRI Quantum Technology Research Hubs.",
+      "url": "https://www.nsf.gov/funding/opportunities/frr-foundational-research-robotics",
+      "description": "Supports foundational research to advance robotic systems that can perceive, learn, adapt, and operate reliably and intelligently in real-world environments, enabling new capabilities across a range of applications.Supports foundational research to advance robotic systems that can perceive, learn, adapt, and operate reliably and intelligently in real-world environments, enabling new capabilities across a range of applications.",
       "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996516"
+      "scraped_at": "2026-12-07T18:50:35.062518"
+    },
+    {
+      "name": "Major Research Instrumentation Program (MRI)",
+      "organization": "National Science Foundation",
+      "url": "https://www.nsf.gov/funding/opportunities/mri-major-research-instrumentation-program",
+      "description": "Supports the acquisition and development of advanced, shared scientific and engineering research instruments to expand research capabilities, advance scientific discovery, and provide hands-on training opportunities.Supports the acquisition and development of advanced, shared scientific and engineering research instruments to expand research capabilities, advance scientific discovery, and provide hands-on training opportunities.",
+      "source": "NSF (RSS)",
+      "scraped_at": "2026-12-07T18:50:35.062529"
+    },
+    {
+      "name": "Supplemental Funding Requests to Support Super Intelligence (SI) Innovation in the Presidential SI Challenge",
+      "organization": "National Science Foundation",
+      "url": "https://www.nsf.gov/funding/opportunities/dcl-supplemental-funding-requests-support-super-intelligence-si",
+      "description": "Invites supplemental funding requests from current awardees in the STEM Education (EDU) and Technology, Innovation and Partnerships (TIP) Directorates to support the Presidential SI Challenge.Invites supplemental funding requests from current awardees in the STEM Education (EDU) and Technology, Innovation and Partnerships (TIP) Directorates to support the Presidential SI Challenge.",
+      "source": "NSF (RSS)",
+      "scraped_at": "2026-12-07T18:50:35.062541"
+    },
+    {
+      "name": "Astronomical Sciences Innovations (Astro-Innovations)",
+      "organization": "National Science Foundation",
+      "url": "https://www.nsf.gov/funding/opportunities/astro-innovations-astronomical-sciences-innovations",
+      "description": "Supports large-scale astronomical science projects, research facilities, and infrastructure development, as well as expanded access to telescopes, scientific instruments, observing time, and data resources for the U.S. astronomical research community.Supports large-scale astronomical science projects, research facilities, and infrastructure development, as well as expanded access to telescopes, scientific instruments, observing time, and data resources for the U.S. astronomical research community.",
+      "source": "NSF (RSS)",
+      "scraped_at": "2026-12-07T18:50:35.062554"
+    },
+    {
+      "name": "Astronomical Sciences Core Research (Astro-Core)",
+      "organization": "National Science Foundation",
+      "url": "https://www.nsf.gov/funding/opportunities/astro-core-astronomical-sciences-core-research",
+      "description": "Supports individual investigators and collaborative research groups. Includes observational, theoretical, laboratory, and archival data studies in astronomy and astrophysics.Supports individual investigators and collaborative research groups. Includes observational, theoretical, laboratory, and archival data studies in astronomy and astrophysics.",
+      "source": "NSF (RSS)",
+      "scraped_at": "2026-12-07T18:50:35.062566"
+    },
+    {
+      "name": "Astronomical Sciences Technology and Instrumentation (ATI)",
+      "organization": "National Science Foundation",
+      "url": "https://www.nsf.gov/funding/opportunities/ati-astronomical-sciences-technology-instrumentation",
+      "description": "Supports the development of advanced technologies and instrumentation for use in ground-based astronomy and astrophysics.Supports the development of advanced technologies and instrumentation for use in ground-based astronomy and astrophysics.",
+      "source": "NSF (RSS)",
+      "scraped_at": "2026-12-07T18:50:35.062574"
     },
     {
       "name": "NSF Graduate Research Fellowship Program (GRFP)",
       "organization": "National Science Foundation",
       "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program",
-      "description": "Supports fellowships for outstanding graduate students who are pursuing full-time, research-based masters and doctoral degrees in science, technology, engineering or math (STEM), including education.Supports fellowships for outstanding graduate students who are pursuing full-time, research-based masters and doctoral degrees in science, technology, engineering or math (STEM), including education.",
+      "description": "Supports outstanding graduate students in NSF-supported science, technology, engineering, and mathematics (STEM) disciplines who are pursuing research-based master's and doctoral degrees at accredited, nonprofit U.S. institutions of higher education.Supports outstanding graduate students in NSF-supported science, technology, engineering, and mathematics (STEM) disciplines who are pursuing research-based master's and doctoral degrees at accredited, nonprofit U.S. institutions of higher education.",
       "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996534"
+      "scraped_at": "2026-12-07T18:50:35.062594"
     },
     {
-      "name": "Foundations for Operating the National Artificial Intelligence Research Resource: the NAIRR Operations Center (NAIRR-OC)",
+      "name": "Condensed Matter and Materials Theory (CMMT)",
       "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/nairr-oc-foundations-operating-national-artificial-intelligence",
-      "description": "Supports the creation of an operations center to manage and expand the National AI Research Resource, providing U.S. researchers and educators sustained access to advanced AI tools, data and expertise for innovation, workforce development and competitiveness.Supports the creation of an operations center to manage and expand the National AI Research Resource, providing U.S. researchers and educators sustained access to advanced AI tools, data and expertise for innovation, workforce development and competitiveness.",
+      "url": "https://www.nsf.gov/funding/opportunities/cmmt-condensed-matter-materials-theory",
+      "description": "Supports foundational theoretical research on hard and soft materials and related phenomena; the development of associated analytical, computational and data-centric techniques; and develops predictive materials-specific theory, simulation, and modeling.Supports foundational theoretical research on hard and soft materials and related phenomena; the development of associated analytical, computational and data-centric techniques; and develops predictive materials-specific theory, simulation, and modeling.",
       "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996555"
+      "scraped_at": "2026-12-07T18:50:35.062607"
     },
     {
-      "name": "Supplemental Funding Requests to Support K-12 Artificial Intelligence Teams for the Presidential AI Challenge through Community-based Partnerships",
+      "name": "Mathematical Sciences Focused Research Groups (MS-FRG)",
       "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/dcl-supplemental-funding-requests-support-k-12-artificial",
-      "description": "Invites supplemental funding requests from current awardees in the Directorate for STEM Education to support the Presidential Initiative on Advancing Artificial Intelligence Education for American Youth.Invites supplemental funding requests from current awardees in the Directorate for STEM Education to support the Presidential Initiative on Advancing Artificial Intelligence Education for American Youth.",
+      "url": "https://www.nsf.gov/funding/opportunities/ms-frg-mathematical-sciences-focused-research-groups",
+      "description": "Supports projects submitted by collaborative groups proposing to employ innovative methods to solve specific, major challenges in mathematics and statistics.Supports projects submitted by collaborative groups proposing to employ innovative methods to solve specific, major challenges in mathematics and statistics.",
       "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996574"
+      "scraped_at": "2026-12-07T18:50:35.062616"
     },
     {
-      "name": "Expanding K-12 Resources For AI Education",
+      "name": "Mathematical Sciences Research Training Groups (MS-RTG)",
       "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/dcl-expanding-k-12-resources-ai-education",
-      "description": "Invites supplemental funding requests to current NSF awardees in certain NSF directorates to support the expansion of K-12 resources for AI education.Invites supplemental funding requests to current NSF awardees in certain NSF directorates to support the expansion of K-12 resources for AI education.",
+      "url": "https://www.nsf.gov/funding/opportunities/ms-rtg-mathematical-sciences-research-training-groups",
+      "description": "Supports efforts to strengthen the STEM workforce by improving graduate student research training and professional development.Supports efforts to strengthen the STEM workforce by improving graduate student research training and professional development.",
       "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996591"
+      "scraped_at": "2026-12-07T18:50:35.062624"
     },
     {
-      "name": "ExLENT and ATE Supplement Opportunity “Expanding AI Career and Skilled Technical Workforce Opportunities in Support of High School Students”",
+      "name": "Bioinnovation and Infrastructure (BI)",
       "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/dcl-exlent-ate-supplement-opportunity-expanding-ai-career",
-      "description": "Invites supplemental funding requests from current ExLENT and ATE awardees for education-industry collaboration supporting AI-focused career and skill building learning opportunities for high school students. Invites supplemental funding requests from current ExLENT and ATE awardees for education-industry collaboration supporting AI-focused career and skill building learning opportunities for high school students.",
+      "url": "https://www.nsf.gov/funding/opportunities/bi-bioinnovation-infrastructure",
+      "description": "Supports investigations into the functional genomic complexity of life and the development of tools, data and technologies to drive biological discovery.Supports investigations into the functional genomic complexity of life and the development of tools, data and technologies to drive biological discovery.",
       "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996615"
+      "scraped_at": "2026-12-07T18:50:35.062633"
     },
     {
-      "name": "NSF STEM K-12 (STEM K-12)",
+      "name": "Foundations of Life (FL)",
       "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/stem-k-12-nsf-stem-k-12",
-      "description": "Supports research and development to advance STEM teaching and learning in K-12 formal and informal settings, leveraging AI and emerging technologies to build knowledge, create tools and strengthen the U.S. STEM education and workforce.Supports research and development to advance STEM teaching and learning in K-12 formal and informal settings, leveraging AI and emerging technologies to build knowledge, create tools and strengthen the U.S. STEM education and workforce.",
+      "url": "https://www.nsf.gov/funding/opportunities/fl-foundations-life",
+      "description": "Supports fundamental research to understand the natural and synthetic molecules, cells and physiology that build living things.Supports fundamental research to understand the natural and synthetic molecules, cells and physiology that build living things.",
       "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996635"
+      "scraped_at": "2026-12-07T18:50:35.062641"
     },
     {
-      "name": "Integrated Data Systems & Services (IDSS)",
+      "name": "Living Systems (LS)",
       "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services",
-      "description": "Supports national-scale data infrastructure that powers open, data-intensive and AI-driven research and education by funding the development, expansion and planning of integrated systems and services for the scientific community.Supports national-scale data infrastructure that powers open, data-intensive and AI-driven research and education by funding the development, expansion and planning of integrated systems and services for the scientific community.",
+      "url": "https://www.nsf.gov/funding/opportunities/ls-living-systems",
+      "description": "Supports investigation of how species evolve, interact and shape Earth's biodiverse ecosystems.Supports investigation of how species evolve, interact and shape Earth's biodiverse ecosystems.",
       "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996652"
+      "scraped_at": "2026-12-07T18:50:35.062649"
     },
     {
-      "name": "Cyber-Physical System Foundations and Connected Communities (CPS)",
+      "name": "Expeditions in Computing (Expeditions)",
       "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/cps-cyber-physical-system-foundations-connected-communities",
-      "description": "Supports foundational and community-driven research that integrates computation, physical systems and human interaction to create reliable, resilient cyber-physical systems that enhance quality of life and community well-being.Supports foundational and community-driven research that integrates computation, physical systems and human interaction to create reliable, resilient cyber-physical systems that enhance quality of life and community well-being.",
+      "url": "https://www.nsf.gov/funding/opportunities/expeditions-expeditions-computing",
+      "description": "Supports large, multidisciplinary teams pursuing ambitious, long-term foundational research to drive transformative advances in computing, information science and engineering.Supports large, multidisciplinary teams pursuing ambitious, long-term foundational research to drive transformative advances in computing, information science and engineering.",
       "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996670"
+      "scraped_at": "2026-12-07T18:50:35.062658"
     },
     {
-      "name": "Computing Education Research",
+      "name": "EMERGING FRONTIERS IN RESEARCH AND INNOVATION (EFRI): Wave-Based Computing (WBC) ( EFRI-WBC)",
       "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/computing-education-research",
-      "description": "Supports innovative research and community efforts to improve computing and AI education at all levels, strengthen pathways to the future workforce and build sustainable research communities.Supports innovative research and community efforts to improve computing and AI education at all levels, strengthen pathways to the future workforce and build sustainable research communities.",
+      "url": "https://www.nsf.gov/funding/opportunities/efri-wbc-emerging-frontiers-research-innovation-efri-wave-based",
+      "description": "Supports foundational and transformative research to develop new computing approaches that harness wave dynamics, from exploratory concepts to larger multidisciplinary projects.Supports foundational and transformative research to develop new computing approaches that harness wave dynamics, from exploratory concepts to larger multidisciplinary projects.",
       "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996826"
+      "scraped_at": "2026-12-07T18:50:35.062668"
     },
     {
-      "name": "Computer and Information Science and Engineering : Future Computing Research (Future CoRe)",
+      "name": "MPS Physics Research Programs (MPS Physics)",
       "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/future-core-computer-information-science-engineering-future-computing",
-      "description": "Supports foundational and interdisciplinary research across all aspects of computing, communication and information science and engineering to advance the future of technology, systems and human-centered innovation.Supports foundational and interdisciplinary research across all aspects of computing, communication and information science and engineering to advance the future of technology, systems and human-centered innovation.",
+      "url": "https://www.nsf.gov/funding/opportunities/mps-physics-mps-physics-research-programs",
+      "description": "Supports multiple research programs at the frontiers of discovery in physics.Supports multiple research programs at the frontiers of discovery in physics.",
       "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996844"
+      "scraped_at": "2026-12-07T18:50:35.062674"
     },
     {
-      "name": "Smart Health and Biomedical Research in the Era of Artificial Intelligence and Advanced Data Science (SCH)",
+      "name": "MPS Astronomical Sciences Research Programs (MPS Astro)",
       "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/sch-smart-health-biomedical-research-era-artificial-intelligence",
-      "description": "Supports high-risk, high-reward interdisciplinary research that combines computing, engineering, data science and behavioral and cognitive sciences to tackle biomedical and public health challenges and drive transformative health innovations.Supports high-risk, high-reward interdisciplinary research that combines computing, engineering, data science and behavioral and cognitive sciences to tackle biomedical and public health challenges and drive transformative health innovations.",
+      "url": "https://www.nsf.gov/funding/opportunities/mps-astro-mps-astronomical-sciences-research-programs",
+      "description": "Supports individual investigators and collaborative research groups. Includes observational, theoretical, laboratory and archival data studies in astronomy and astrophysics. Supports individual investigators and collaborative research groups. Includes observational, theoretical, laboratory and archival data studies in astronomy and astrophysics.",
       "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996867"
+      "scraped_at": "2026-12-07T18:50:35.062683"
     },
     {
-      "name": "Test Bed: Toward a Network of Programmable Cloud Laboratories (PCL Test Bed)",
-      "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/pcl-test-bed-test-bed-toward-network-programmable-cloud-laboratories",
-      "description": "Supports the development and operation of a national network of AI-powered, remotely accessible laboratories to accelerate scientific discovery, enhance reproducibility and improve access to advanced research tools in science and engineering.Supports the development and operation of a national network of AI-powered, remotely accessible laboratories to accelerate scientific discovery, enhance reproducibility and improve access to advanced research tools in science and engineering.",
-      "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996899"
-    },
-    {
-      "name": "National Science Foundation Translation to Practice (NSF TTP)",
-      "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/nsf-ttp-national-science-foundation-translation-practice",
-      "description": "Supports use-inspired research, translational activities and partnerships that turn scientific discoveries into real-world solutions. Researchers can gain market insights, launch commercial applications and/or facilitate industry adoption.Supports use-inspired research, translational activities and partnerships that turn scientific discoveries into real-world solutions. Researchers can gain market insights, launch commercial applications and/or facilitate industry adoption.",
-      "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996918"
-    },
-    {
-      "name": "Verticals-enabling Intelligent Network Systems (VINES)",
-      "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/vines-verticals-enabling-intelligent-network-systems",
-      "description": "Supports research and innovation to enhance wireless communications and intelligent network systems for faster, more reliable user-to-cloud connections, while promoting U.S. leadership in telecommunications and emerging potential NextG vertical industries.Supports research and innovation to enhance wireless communications and intelligent network systems for faster, more reliable user-to-cloud connections, while promoting U.S. leadership in telecommunications and emerging potential NextG vertical industries.",
-      "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996936"
-    },
-    {
-      "name": "The Research on Research Security Program (RoRS)",
-      "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/rors-research-research-security-program",
-      "description": "Supports interdisciplinary, evidence-based research to enhance understanding of security risks, practices and policies to safeguard the U.S. research enterprise and foster a strong academic field in research security.Supports interdisciplinary, evidence-based research to enhance understanding of security risks, practices and policies to safeguard the U.S. research enterprise and foster a strong academic field in research security.",
-      "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996959"
-    },
-    {
-      "name": "Incorporating Human Behavior in Epidemiological Models (IHBEM)",
-      "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/ihbem-incorporating-human-behavior-epidemiological-models",
-      "description": "Supports interdisciplinary research that integrates human behavior and social processes into mathematical epidemiological models to improve the accuracy and usefulness of public health interventions and policymaking during pandemics and other health crises.Supports interdisciplinary research that integrates human behavior and social processes into mathematical epidemiological models to improve the accuracy and usefulness of public health interventions and policymaking during pandemics and other health crises.",
-      "source": "NSF (RSS)",
-      "scraped_at": "2025-11-16T07:18:30.996977"
-    },
-    {
-      "name": "Infrastructure Investment and Jobs Act (IIJA): Mine of the Future - Proving Ground Initiative",
-      "organization": "National Energy Technology Laboratory",
-      "url": "https://www.grants.gov/search-results-detail/DE-FOA-0003390",
-      "opportunity_number": "DE-FOA-0003390",
-      "amount": "Variable",
-      "deadline": "12/15/2025",
-      "description": "",
+      "name": "BRAIN Initiative: Brain Behavior Quantification and Synchronization – Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/361205",
+      "opportunity_number": "RFA-DA-28-014",
+      "amount": "See grant page",
+      "deadline": "10/13/2028",
+      "description": "See grant page",
       "category": [
-        "81.089"
+        "93.AGR",
+        "93.473",
+        "93.BZ1",
+        "93.DA1",
+        "93.00S",
+        "93.24R",
+        "93.543"
       ],
-      "eligibility": [],
-      "agency_code": "DOE-NETL",
-      "posted_date": "11/14/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/07/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391686"
+      "scraped_at": "2026-12-07T18:50:37.514181"
     },
     {
-      "name": "Infrastructure Investment and Jobs Act (IIJA) &ndash; Mines &amp; Metals Capacity Expansion &ndash; Piloting Byproduct Critical Minerals and Materials Recovery at Domestic Industrial Facilities",
-      "organization": "National Energy Technology Laboratory",
-      "url": "https://www.grants.gov/search-results-detail/DE-FOA-0003583",
-      "opportunity_number": "DE-FOA-0003583",
-      "amount": "Variable",
-      "deadline": "12/15/2025",
-      "description": "",
+      "name": "NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System (U01 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/362313",
+      "opportunity_number": "RFA-DA-28-015",
+      "amount": "See grant page",
+      "deadline": "02/09/2027",
+      "description": "See grant page",
       "category": [
-        "81.089"
+        "93.AGR",
+        "93.24R",
+        "93.DE1",
+        "93.BZ1",
+        "93.DA1",
+        "93.ESR",
+        "93.543"
       ],
-      "eligibility": [],
-      "agency_code": "DOE-NETL",
-      "posted_date": "11/14/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/07/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391700"
+      "scraped_at": "2026-12-07T18:50:37.514202"
     },
     {
-      "name": "FY 2025 Continuum of Care Competition and Youth Homeless Demonstration Program Grants NOFO",
-      "organization": "Department of Housing and Urban Development",
-      "url": "https://www.grants.gov/search-results-detail/FR-6900-N-25",
-      "opportunity_number": "FR-6900-N-25",
-      "amount": "Variable",
-      "deadline": "01/14/2026",
-      "description": "",
+      "name": "Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/359073",
+      "opportunity_number": "PAR-28-102",
+      "amount": "See grant page",
+      "deadline": "10/15/2029",
+      "description": "See grant page",
       "category": [
-        "14.267"
+        "93.AR1",
+        "93.ADR",
+        "93.HG1",
+        "93.DC1",
+        "93.ESR",
+        "93.NR1",
+        "93.HL2",
+        "93.00S",
+        "93.8RP",
+        "93.AGR"
       ],
-      "eligibility": [],
-      "agency_code": "HUD",
-      "posted_date": "11/13/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/07/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391703"
+      "scraped_at": "2026-12-07T18:50:37.514208"
     },
     {
-      "name": "Office of Postsecondary Education (OPE): Fund for the Improvement of Postsecondary Education (FIPSE): Special Projects;  Assistance Listing Number (ALN) 84.116J",
-      "organization": "Department of Education",
-      "url": "https://www.grants.gov/search-results-detail/ED-GRANTS-111225-001",
-      "opportunity_number": "ED-GRANTS-111225-001",
-      "amount": "Variable",
-      "deadline": "12/03/2025",
-      "description": "",
+      "name": "NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/362276",
+      "opportunity_number": "PAR-28-069",
+      "amount": "See grant page",
+      "deadline": "02/15/2029",
+      "description": "See grant page",
       "category": [
-        "84.116"
+        "93.CA5"
       ],
-      "eligibility": [],
-      "agency_code": "ED",
-      "posted_date": "11/12/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/07/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391706"
+      "scraped_at": "2026-12-07T18:50:37.514214"
     },
     {
-      "name": "2026 Tribal Transportation Program Safety Fund",
-      "organization": "DOT Federal Highway Administration ",
-      "url": "https://www.grants.gov/search-results-detail/2026TTPSF",
-      "opportunity_number": "2026TTPSF",
-      "amount": "Variable",
-      "deadline": "01/15/2026",
-      "description": "",
+      "name": "F27AS00018 Sea Duck Joint Venture FY27 Competitive Grants",
+      "organization": "Fish and Wildlife Service",
+      "url": "https://www.grants.gov/search-results-detail/364351",
+      "opportunity_number": "F27AS00018",
+      "amount": "See grant page",
+      "deadline": "03/13/2027",
+      "description": "See grant page",
       "category": [
-        "20.205"
+        "15.637"
       ],
-      "eligibility": [],
-      "agency_code": "DOT-FHWA",
-      "posted_date": "11/07/2025",
+      "agency_code": "DOI-FWS",
+      "posted_date": "12/07/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391708"
+      "scraped_at": "2026-12-07T18:50:37.514218"
     },
     {
-      "name": "Counter-Unmanned Aircraft Systems (C-UAS) Grant Program",
-      "organization": "Department of Homeland Security - FEMA",
-      "url": "https://www.grants.gov/search-results-detail/DHS-FEMA-C-UAS-161",
-      "opportunity_number": "DHS-FEMA-C-UAS-161",
-      "amount": "Variable",
-      "deadline": "12/05/2025",
-      "description": "",
+      "name": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Data Coordinating Center (U24 Clinical Trial Optional)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/360622",
+      "opportunity_number": "RFA-DK-28-215",
+      "amount": "See grant page",
+      "deadline": "02/10/2027",
+      "description": "See grant page",
       "category": [
-        "97.161"
+        "93.KRC"
       ],
-      "eligibility": [],
-      "agency_code": "DHS-DHS",
-      "posted_date": "11/07/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/07/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391710"
+      "scraped_at": "2026-12-07T18:50:37.514224"
     },
     {
-      "name": "FIFA World Cup Grant Program (FWCGP)",
-      "organization": "Department of Homeland Security - FEMA",
-      "url": "https://www.grants.gov/search-results-detail/DHS-FEMA-FWCGP-160",
-      "opportunity_number": "DHS-FEMA-FWCGP-160",
-      "amount": "Variable",
-      "deadline": "12/05/2025",
-      "description": "",
+      "name": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers (U01 Clinical Trial Optional)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/360621",
+      "opportunity_number": "RFA-DK-28-212",
+      "amount": "See grant page",
+      "deadline": "03/05/2027",
+      "description": "See grant page",
       "category": [
-        "97.160"
+        "93.KRC"
       ],
-      "eligibility": [],
-      "agency_code": "DHS-DHS",
-      "posted_date": "11/07/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/07/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391712"
+      "scraped_at": "2026-12-07T18:50:37.514229"
     },
     {
-      "name": "Strengthening and modernizing sustainable public health systems and workforce in Uganda for data science, informatics, implementation science and surveys, and surveillance for timely, accurate, and integrated data for action under PEPFAR",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0156",
-      "opportunity_number": "CDC-RFA-JG-26-0156",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Molecular Phenotypes of Null Alleles in Cells (MorPhiC) Data Production Center (U01 Clinical trials not allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/364349",
+      "opportunity_number": "RFA-HG-28-009",
+      "amount": "See grant page",
+      "deadline": "See website",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "93.HG1"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "11/06/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/07/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391720"
+      "scraped_at": "2026-12-07T18:50:37.514239"
     },
     {
-      "name": "Improving Efficiency, Reliability, and Flexibility of Coal-Based Power Plants",
-      "organization": "National Energy Technology Laboratory",
-      "url": "https://www.grants.gov/search-results-detail/DE-FOA-0003606",
-      "opportunity_number": "DE-FOA-0003606",
-      "amount": "Variable",
-      "deadline": "01/07/2026",
-      "description": "",
+      "name": "Molecular Phenotypes of Null Alleles in Cells (MorPhiC) data resource and administrative coordinating center (U24 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/364350",
+      "opportunity_number": "RFA-HG-28-010",
+      "amount": "See grant page",
+      "deadline": "See website",
+      "description": "See grant page",
       "category": [
-        "81.089"
+        "93.HG3"
       ],
-      "eligibility": [],
-      "agency_code": "DOE-NETL",
-      "posted_date": "10/31/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/07/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391728"
+      "scraped_at": "2026-12-07T18:50:37.514245"
     },
     {
-      "name": "FY24 Port of Rosedale Multimodal Expansion: Great River Railroad Restoration Project",
-      "organization": "DOT - Federal Railroad Administration",
-      "url": "https://www.grants.gov/search-results-detail/FR-CCD-24-010",
-      "opportunity_number": "FR-CCD-24-010",
-      "amount": "Variable",
-      "deadline": "11/21/2025",
-      "description": "",
+      "name": "Centers without Walls for mechanisms of neurodegeneration in Alzheimer's disease-related dementias (ADRD) (RM1 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/361452",
+      "opportunity_number": "RFA-NS-28-015",
+      "amount": "See grant page",
+      "deadline": "02/19/2027",
+      "description": "See grant page",
       "category": [
-        "20.337"
+        "93.AGR",
+        "93.NS1"
       ],
-      "eligibility": [],
-      "agency_code": "DOT-FRA",
-      "posted_date": "10/31/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/07/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391731"
+      "scraped_at": "2026-12-07T18:50:37.514251"
     },
     {
-      "name": "FY26-Northeast Corridor IIJA Supplemental Cooperative Agreement to the National Railroad Passenger Corporation",
-      "organization": "DOT - Federal Railroad Administration",
-      "url": "https://www.grants.gov/search-results-detail/FR-AMT-26-001",
-      "opportunity_number": "FR-AMT-26-001",
-      "amount": "Variable",
-      "deadline": "11/18/2025",
-      "description": "",
+      "name": "Exposomic Contributions to ADRD Pathology and Resilience (R61/R33 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/361451",
+      "opportunity_number": "RFA-NS-28-018",
+      "amount": "See grant page",
+      "deadline": "10/21/2027",
+      "description": "See grant page",
       "category": [
-        "20.315"
+        "93.AGR",
+        "93.NS1"
       ],
-      "eligibility": [],
-      "agency_code": "DOT-FRA",
-      "posted_date": "10/29/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/07/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391733"
+      "scraped_at": "2026-12-07T18:50:37.514256"
     },
     {
-      "name": "FY26-National Network IIJA Supplemental Cooperative Agreement to the National Railroad Passenger Corporation",
-      "organization": "DOT - Federal Railroad Administration",
-      "url": "https://www.grants.gov/search-results-detail/FR-AMT-26-002",
-      "opportunity_number": "FR-AMT-26-002",
-      "amount": "Variable",
-      "deadline": "11/18/2025",
-      "description": "",
+      "name": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/358821",
+      "opportunity_number": "RFA-AA-28-005",
+      "amount": "See grant page",
+      "deadline": "02/10/2027",
+      "description": "See grant page",
       "category": [
-        "20.315"
+        "93.AA5"
       ],
-      "eligibility": [],
-      "agency_code": "DOT-FRA",
-      "posted_date": "10/29/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/07/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391734"
+      "scraped_at": "2026-12-07T18:50:37.514261"
     },
     {
-      "name": "Improving HIV treatment in the Dominican Republic (DR) under the President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0185",
-      "opportunity_number": "CDC-RFA-JG-26-0185",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/358827",
+      "opportunity_number": "RFA-AA-28-007",
+      "amount": "See grant page",
+      "deadline": "02/10/2027",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "93.AA1"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/23/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/07/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391736"
+      "scraped_at": "2026-12-07T18:50:37.514267"
     },
     {
-      "name": "Request for Information (RFI): Accelerating Speed to Power/Winning the Artificial Intelligence Race: Federal Action to Rapidly Expand Grid Capacity and Enable Electricity Demand Growth",
-      "organization": "National Energy Technology Laboratory",
-      "url": "https://www.grants.gov/search-results-detail/DE-FOA-0003574",
-      "opportunity_number": "DE-FOA-0003574",
-      "amount": "Variable",
-      "deadline": "11/21/2025",
-      "description": "",
+      "name": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/358826",
+      "opportunity_number": "RFA-AA-28-006",
+      "amount": "See grant page",
+      "deadline": "02/10/2027",
+      "description": "See grant page",
       "category": [
-        "81.254"
+        "93.AA5"
       ],
-      "eligibility": [],
-      "agency_code": "DOE-NETL",
-      "posted_date": "10/21/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/07/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391738"
+      "scraped_at": "2026-12-07T18:50:37.514271"
     },
     {
-      "name": "State Recreational Boating Safety (RBS) Grant Program",
-      "organization": "United States Coast Guard ",
-      "url": "https://www.grants.gov/search-results-detail/DHS-USCG-STATE-2026",
-      "opportunity_number": "DHS-USCG-STATE-2026",
-      "amount": "Variable",
-      "deadline": "12/17/2025",
-      "description": "",
+      "name": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/360385",
+      "opportunity_number": "RFA-NS-28-017",
+      "amount": "See grant page",
+      "deadline": "09/28/2028",
+      "description": "See grant page",
       "category": [
-        "97.012"
+        "93.CA1",
+        "93.AGR",
+        "93.HEA",
+        "93.DE1",
+        "93.HDR",
+        "93.KRP",
+        "93.HL2",
+        "93.473",
+        "93.AA1",
+        "93.AR1"
       ],
-      "eligibility": [],
-      "agency_code": "DHS-USCG",
-      "posted_date": "10/17/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/07/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391740"
+      "scraped_at": "2026-12-07T18:50:37.514277"
     },
     {
-      "name": "Innovation in Behavioral Health (IBH)",
-      "organization": "Centers for Medicare & Medicaid Services",
-      "url": "https://www.grants.gov/search-results-detail/CMS-2Q2-26-001",
-      "opportunity_number": "CMS-2Q2-26-001",
-      "amount": "Variable",
-      "deadline": "06/03/2026",
-      "description": "",
+      "name": "Fiscal Year (FY) 2027 AmeriCorps State and National Native Nations Grants",
+      "organization": "AmeriCorps",
+      "url": "https://www.grants.gov/search-results-detail/364241",
+      "opportunity_number": "AC-12-04-2026",
+      "amount": "See grant page",
+      "deadline": "04/09/2027",
+      "description": "See grant page",
       "category": [
-        "93.610"
+        "94.006"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CMS",
-      "posted_date": "10/16/2025",
+      "agency_code": "AC",
+      "posted_date": "12/04/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391741"
+      "scraped_at": "2026-12-07T18:50:37.514281"
     },
     {
-      "name": "Strengthening the HIV treatment and care program in Sierra Leone to accelerate progress to achieve epidemic control under the President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0176",
-      "opportunity_number": "CDC-RFA-JG-26-0176",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Annual Program Statement (APS) for Fiscal Year 2027",
+      "organization": "U.S. Mission to Tunisia",
+      "url": "https://www.grants.gov/search-results-detail/364343",
+      "opportunity_number": "PDS-TUNIS-FY2027-01",
+      "amount": "See grant page",
+      "deadline": "01/08/2027",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "19.040"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/16/2025",
+      "agency_code": "DOS-TUN",
+      "posted_date": "12/04/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391743"
+      "scraped_at": "2026-12-07T18:50:37.514285"
     },
     {
-      "name": "Strengthening community engagement and quality improvement of HIV/AIDS services in Sierra Leone under the President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0177",
-      "opportunity_number": "CDC-RFA-JG-26-0177",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 Clinical Trial Required)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/361522",
+      "opportunity_number": "PAR-28-087",
+      "amount": "See grant page",
+      "deadline": "11/07/2029",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "93.8RP",
+        "93.NS1",
+        "93.1RP",
+        "93.DA1",
+        "93.WHR",
+        "93.HL2",
+        "93.AGR",
+        "93.CA1",
+        "93.HG1",
+        "93.HDR",
+        "93.543",
+        "93.NR1"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/16/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/04/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391745"
+      "scraped_at": "2026-12-07T18:50:37.514289"
     },
     {
-      "name": "Enhancing sustainable and integrated health, strategic information, and laboratory systems for quality comprehensive HIV services through technical assistance to the Republic of Rwanda under the President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0170",
-      "opportunity_number": "CDC-RFA-JG-26-0170",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/362108",
+      "opportunity_number": "PAR-28-010",
+      "amount": "See grant page",
+      "deadline": "11/09/2029",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "93.NS1",
+        "93.543",
+        "93.HDR",
+        "93.HL2",
+        "93.AGR",
+        "93.HG1",
+        "93.AA1",
+        "93.DA1",
+        "93.NR1",
+        "93.CA1",
+        "93.1RP",
+        "93.313",
+        "93.DC1",
+        "93.KRP",
+        "93.8RP",
+        "93.310",
+        "93.473",
+        "93.ESR"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/16/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/04/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391749"
+      "scraped_at": "2026-12-07T18:50:37.514294"
     },
     {
-      "name": "Strengthening Ghana Health Service laboratory systems activities under the President&rsquo;s Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0178",
-      "opportunity_number": "CDC-RFA-JG-26-0178",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/361448",
+      "opportunity_number": "RFA-MH-28-100",
+      "amount": "See grant page",
+      "deadline": "06/26/2029",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "93.543",
+        "93.24X",
+        "93.DA4",
+        "93.AG3",
+        "93.BZ1",
+        "93.NS4",
+        "93.474"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/16/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/04/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391751"
+      "scraped_at": "2026-12-07T18:50:37.514298"
     },
     {
-      "name": "Implement and sustain a comprehensive response to HIV and technical assistance to strengthen the capacity of regional authorities in the United Republic of Tanzania under PEPFAR",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0174",
-      "opportunity_number": "CDC-RFA-JG-26-0174",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Recovery and Recycling of Critical Minerals from Waste Materials",
+      "organization": "Environmental Protection Agency",
+      "url": "https://www.grants.gov/search-results-detail/364345",
+      "opportunity_number": "EPA-OA-OASES-26-12",
+      "amount": "See grant page",
+      "deadline": "02/03/2027",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "66.509"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/16/2025",
+      "agency_code": "EPA",
+      "posted_date": "12/04/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391755"
+      "scraped_at": "2026-12-07T18:50:37.514302"
     },
     {
-      "name": "Strengthening national laboratory and HIV epidemiologic monitoring capacities and systems to enhance an efficient, resilient and self-reliant response to HIV, TB and related public health threats in the Kingdom of Eswatini under PEPFAR",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0188",
-      "opportunity_number": "CDC-RFA-JG-26-0188",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence",
+      "organization": "Environmental Protection Agency",
+      "url": "https://www.grants.gov/search-results-detail/364346",
+      "opportunity_number": "EPA-OA-OASES-26-13",
+      "amount": "See grant page",
+      "deadline": "02/03/2027",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "66.521"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/16/2025",
+      "agency_code": "EPA",
+      "posted_date": "12/04/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391756"
+      "scraped_at": "2026-12-07T18:50:37.514309"
     },
     {
-      "name": "Sustaining HIV services in Ukraine through targeted testing, treatment, prevention, and differentiated services under the President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0172",
-      "opportunity_number": "CDC-RFA-JG-26-0172",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
+      "organization": "Environmental Protection Agency",
+      "url": "https://www.grants.gov/search-results-detail/364344",
+      "opportunity_number": "EPA-OA-OASES-26-11",
+      "amount": "See grant page",
+      "deadline": "02/03/2027",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "66.511"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/16/2025",
+      "agency_code": "EPA",
+      "posted_date": "12/04/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391758"
+      "scraped_at": "2026-12-07T18:50:37.514315"
     },
     {
-      "name": "Supporting life-saving HIV services and related health systems in Zambia on a pathway to self-reliance under the President&rsquo;s Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0179",
-      "opportunity_number": "CDC-RFA-JG-26-0179",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
+      "organization": "U.S. National Science Foundation",
+      "url": "https://www.grants.gov/search-results-detail/364347",
+      "opportunity_number": "27-504",
+      "amount": "See grant page",
+      "deadline": "02/01/2027",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "47.049",
+        "12.800",
+        "47.041"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/16/2025",
+      "agency_code": "NSF",
+      "posted_date": "12/04/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391760"
+      "scraped_at": "2026-12-07T18:50:37.514319"
     },
     {
-      "name": "Promoting World Trade Center Health Program Youth Research Cohort Recruitment and Retention Using Principles of Community Engaged Research (CEnR) to Build Community Participation (U01)",
-      "organization": "Centers for Disease Control and Prevention - ERA",
-      "url": "https://www.grants.gov/search-results-detail/RFA-OH-26-010",
-      "opportunity_number": "RFA-OH-26-010",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "OJJDP FY 2026 Invited to Apply - Regional Children’s Advocacy Centers Program",
+      "organization": "Office of Juvenile Justice Delinquency Prevention",
+      "url": "https://www.grants.gov/search-results-detail/364348",
+      "opportunity_number": "O-OJJDP-2026-172835",
+      "amount": "See grant page",
+      "deadline": "12/15/2026",
+      "description": "See grant page",
       "category": [
-        "93.262"
+        "16.758"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-HHSCDCERA",
-      "posted_date": "10/15/2025",
+      "agency_code": "USDOJ-OJP-OJJDP",
+      "posted_date": "12/04/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391761"
+      "scraped_at": "2026-12-07T18:50:37.514327"
     },
     {
-      "name": "Exploratory/Developmental Grants Related to the World Trade Center Health Program (R21)",
-      "organization": "Centers for Disease Control and Prevention - ERA",
-      "url": "https://www.grants.gov/search-results-detail/RFA-OH-26-015",
-      "opportunity_number": "RFA-OH-26-015",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/363861",
+      "opportunity_number": "RFA-ES-27-009",
+      "amount": "See grant page",
+      "deadline": "02/03/2027",
+      "description": "See grant page",
       "category": [
-        "93.262"
+        "93.NS1",
+        "93.ESR",
+        "93.8RP",
+        "93.AR1",
+        "93.HDR"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-HHSCDCERA",
-      "posted_date": "10/15/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/04/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391763"
+      "scraped_at": "2026-12-07T18:50:37.514333"
     },
     {
-      "name": "Restoring Reliability: Coal Recommissioning and Modernization",
-      "organization": "Golden Field Office",
-      "url": "https://www.grants.gov/search-results-detail/DE-FOA-0003605",
-      "opportunity_number": "DE-FOA-0003605",
-      "amount": "Variable",
-      "deadline": "12/08/2025",
-      "description": "",
+      "name": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/361369",
+      "opportunity_number": "PAR-28-054",
+      "amount": "See grant page",
+      "deadline": "10/01/2029",
+      "description": "See grant page",
       "category": [
-        "81.255"
+        "93.AGR",
+        "93.8RP",
+        "93.HEA",
+        "93.TR4",
+        "93.CA1",
+        "93.DE1",
+        "93.TR3",
+        "93.NS1",
+        "93.24R",
+        "93.473",
+        "93.AA1"
       ],
-      "eligibility": [],
-      "agency_code": "DOE-GFO",
-      "posted_date": "10/03/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391765"
+      "scraped_at": "2026-12-07T18:50:37.514339"
     },
     {
-      "name": "Strategic support for human resources for health for the Ministry of Health and Social Services (MOHSS) to sustain HIV epidemic control in Namibia under the U.S. President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0167",
-      "opportunity_number": "CDC-RFA-JG-26-0167",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Characterization and Data Analysis Centers for the Clinical Proteomic Tumor Analysis Consortium (U24 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/364339",
+      "opportunity_number": "RFA-CA-28-010",
+      "amount": "See grant page",
+      "deadline": "See website",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "93.394",
+        "93.395"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/02/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391767"
+      "scraped_at": "2026-12-07T18:50:37.514344"
     },
     {
-      "name": "Strengthening government capacity for implementation and management of public health systems for quality improvement, monitoring and evaluation, survey/surveillance and health information system for program sustainability in Nigeria under PEPFAR",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0169",
-      "opportunity_number": "CDC-RFA-JG-26-0169",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Translational Centers for the Clinical Proteomic Tumor Analysis Consortium (U01 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/364338",
+      "opportunity_number": "RFA-CA-28-009",
+      "amount": "See grant page",
+      "deadline": "See website",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "93.394",
+        "93.395"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/02/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391771"
+      "scraped_at": "2026-12-07T18:50:37.514350"
     },
     {
-      "name": "Improving quality of care and health outcomes through innovative systems and technologies in Malawi under the President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0155",
-      "opportunity_number": "CDC-RFA-JG-26-0155",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Seamless Early-Stage Clinical Drug Development (Phase 1 to 2a) for Novel therapeutic Agents for the Spectrum of Alzheimer's Disease (AD) and AD-related Dementias (ADRD) (UG3/UH3 Clinical Trial Required)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/364337",
+      "opportunity_number": "PAR-28-078",
+      "amount": "See grant page",
+      "deadline": "See website",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "93.866"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/02/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391773"
+      "scraped_at": "2026-12-07T18:50:37.514358"
     },
     {
-      "name": "Building capacity for sustainable and integrated HIV/AIDS prevention, care, and treatment programs in the Republic of Mozambique under the President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0161",
-      "opportunity_number": "CDC-RFA-JG-26-0161",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/362278",
+      "opportunity_number": "PAR-28-018",
+      "amount": "See grant page",
+      "deadline": "01/25/2028",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "93.HL6",
+        "93.3RC",
+        "93.8RC"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/02/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391775"
+      "scraped_at": "2026-12-07T18:50:37.514364"
     },
     {
-      "name": "Strengthening comprehensive HIV and TB services and health systems in high-burden areas of Namibia under the President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0166",
-      "opportunity_number": "CDC-RFA-JG-26-0166",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Morris K. Udall Discovery Centers without Walls (DCWoW) for Parkinson's Disease Research (RM1 Clinical Trial Optional)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/356204",
+      "opportunity_number": "RFA-NS-28-016",
+      "amount": "See grant page",
+      "deadline": "01/26/2027",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "93.NS1"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/02/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391776"
+      "scraped_at": "2026-12-07T18:50:37.514369"
     },
     {
-      "name": "Strengthening the technical and organizational capacity of the Ministry of Health to deliver an efficient, resilient and self-reliant HIV/TB response and mitigate related public health threats in the Kingdom of Eswatini under PEPFAR",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0189",
-      "opportunity_number": "CDC-RFA-JG-26-0189",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/361394",
+      "opportunity_number": "PAR-28-068",
+      "amount": "See grant page",
+      "deadline": "09/25/2029",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "93.543"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/02/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391778"
+      "scraped_at": "2026-12-07T18:50:37.514375"
     },
     {
-      "name": "Empowering Laboratory systems Towards Sustainability (ELTOS): Best practices and innovations in Lesotho under the President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0152",
-      "opportunity_number": "CDC-RFA-JG-26-0152",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Early-Stage Investigator Visionary Award (DP2 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/360646",
+      "opportunity_number": "PAR-28-066",
+      "amount": "See grant page",
+      "deadline": "01/25/2030",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "93.AGR",
+        "93.8RP",
+        "93.1RP",
+        "93.637",
+        "93.989"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/02/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391780"
+      "scraped_at": "2026-12-07T18:50:37.514380"
     },
     {
-      "name": "Supporting sustainable HIV patient and program monitoring systems in Zambia under the President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0180",
-      "opportunity_number": "CDC-RFA-JG-26-0180",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "NEI Center Core Grant for Vision Research (P30 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/361426",
+      "opportunity_number": "PAR-28-067",
+      "amount": "See grant page",
+      "deadline": "09/25/2029",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "93.675"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/02/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391782"
+      "scraped_at": "2026-12-07T18:50:37.514385"
     },
     {
-      "name": "Supporting technical assistance and capacity building for public health care services in the Republic of Mozambique under the President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0162",
-      "opportunity_number": "CDC-RFA-JG-26-0162",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "English Speakers Job Fair – Third Edition",
+      "organization": "U.S. Mission to Morocco",
+      "url": "https://www.grants.gov/search-results-detail/364333",
+      "opportunity_number": "PAS-MOROCCO-FY27-01",
+      "amount": "See grant page",
+      "deadline": "02/02/2027",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "19.040"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/02/2025",
+      "agency_code": "DOS-MAR",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391783"
+      "scraped_at": "2026-12-07T18:50:37.514390"
     },
     {
-      "name": "Technical Assistance and Training Grant Program",
-      "organization": "Rural Utilities Service",
-      "url": "https://www.grants.gov/search-results-detail/TAT-FY26",
-      "opportunity_number": "TAT-FY26",
-      "amount": "Variable",
-      "deadline": "12/31/2025",
-      "description": "",
+      "name": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Therapeutic Agent Characterization and Preclinical Efficacy Studies (R61/R33 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/361370",
+      "opportunity_number": "PAR-28-053",
+      "amount": "See grant page",
+      "deadline": "10/01/2029",
+      "description": "See grant page",
       "category": [
-        "10.761"
+        "93.AGR",
+        "93.8RP",
+        "93.HEA",
+        "93.TR4",
+        "93.CA1",
+        "93.DE1",
+        "93.TR3",
+        "93.NS1",
+        "93.24R",
+        "93.473",
+        "93.AA1"
       ],
-      "eligibility": [],
-      "agency_code": "USDA-RUS",
-      "posted_date": "10/01/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391785"
+      "scraped_at": "2026-12-07T18:50:37.514396"
     },
     {
-      "name": "Rural Decentralized Water System Grant Program",
-      "organization": "Rural Utilities Service",
-      "url": "https://www.grants.gov/search-results-detail/RDRUS-26-DWS",
-      "opportunity_number": "RDRUS-26-DWS",
-      "amount": "Variable",
-      "deadline": "12/01/2025",
-      "description": "",
+      "name": "ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/359827",
+      "opportunity_number": "PAR-28-030",
+      "amount": "See grant page",
+      "deadline": "05/25/2029",
+      "description": "See grant page",
       "category": [
-        "10.862"
+        "93.853",
+        "93.543",
+        "93.TR7",
+        "93.HDT",
+        "93.TR3",
+        "93.242",
+        "93.393",
+        "93.846"
       ],
-      "eligibility": [],
-      "agency_code": "USDA-RUS",
-      "posted_date": "10/01/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391787"
+      "scraped_at": "2026-12-07T18:50:37.514400"
     },
     {
-      "name": "Biological Technologies",
-      "organization": "DARPA - Biological Technologies Office",
-      "url": "https://www.grants.gov/search-results-detail/HR001126S0003",
-      "opportunity_number": "HR001126S0003",
-      "amount": "Variable",
-      "deadline": "09/30/2026",
-      "description": "",
+      "name": "Feasibility Studies to Inform the Design of Future Clinical Trials (R34 Clinical Trial Required)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/362101",
+      "opportunity_number": "PAR-28-011",
+      "amount": "See grant page",
+      "deadline": "03/16/2030",
+      "description": "See grant page",
       "category": [
-        "12.910"
+        "93.THR",
+        "93.310",
+        "93.GM7",
+        "93.HL2",
+        "93.AA1",
+        "93.HG1",
+        "93.543",
+        "93.DA1",
+        "93.NR1",
+        "93.AGR",
+        "93.1RP",
+        "93.EB1",
+        "93.KRP",
+        "93.WHR",
+        "93.473",
+        "93.24R",
+        "93.ESR"
       ],
-      "eligibility": [],
-      "agency_code": "DOD-DARPA-BTO",
-      "posted_date": "10/01/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391808"
+      "scraped_at": "2026-12-07T18:50:37.514405"
     },
     {
-      "name": "Supporting sustainable health systems and laboratory services in Cote d'Ivoire under the President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0123",
-      "opportunity_number": "CDC-RFA-JG-26-0123",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Research Council of Finland (RCF) – National Institutes of Health (NIH) Partnership Program (R01 Clinical Trial Optional)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/360639",
+      "opportunity_number": "PA-28-023",
+      "amount": "See grant page",
+      "deadline": "03/05/2030",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "93.393",
+        "93.AGR",
+        "93.KRP",
+        "93.396",
+        "93.DE1",
+        "93.395",
+        "93.846",
+        "93.TR4",
+        "93.399",
+        "93.242",
+        "93.8RP",
+        "93.TR3",
+        "93.394",
+        "93.286",
+        "93.989"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/01/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391810"
+      "scraped_at": "2026-12-07T18:50:37.514414"
     },
     {
-      "name": "Strengthening tuberculosis (TB) prevention, diagnosis, and treatment in Southeast Asia to end TB",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0125",
-      "opportunity_number": "CDC-RFA-JG-26-0125",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Single Source: Resource Center for the Support for Research Excellence (SuRE) Program (R24 - Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/362575",
+      "opportunity_number": "PAR-28-025",
+      "amount": "See grant page",
+      "deadline": "05/25/2027",
+      "description": "See grant page",
       "category": [
-        "93.494"
+        "93.859"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/01/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391814"
+      "scraped_at": "2026-12-07T18:50:37.514421"
     },
     {
-      "name": "Targeted strengthening of Botswana's national data, performance management and health security systems for a sustainable and government-led HIV/TB and related public health threat response under the President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0126",
-      "opportunity_number": "CDC-RFA-JG-26-0126",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Port of Colombo Digitalization Project",
+      "organization": "Bureau of South and Central Asian Affairs",
+      "url": "https://www.grants.gov/search-results-detail/364308",
+      "opportunity_number": "DFOP0020022",
+      "amount": "See grant page",
+      "deadline": "02/01/2027",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "19.108"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/01/2025",
+      "agency_code": "DOS-SA",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391816"
+      "scraped_at": "2026-12-07T18:50:37.514425"
     },
     {
-      "name": "Solid Waste Management Grant Program",
-      "organization": "Rural Utilities Service",
-      "url": "https://www.grants.gov/search-results-detail/SWMFY26",
-      "opportunity_number": "SWMFY26",
-      "amount": "Variable",
-      "deadline": "12/31/2025",
-      "description": "",
+      "name": "Data Driven Approaches to Crime and Traffic Safety (“DDACTS”) 2.0",
+      "organization": "National Highway Traffic Safety Administration",
+      "url": "https://www.grants.gov/search-results-detail/364340",
+      "opportunity_number": "NHTSA-693JJ927R000014-FY27",
+      "amount": "See grant page",
+      "deadline": "01/07/2027",
+      "description": "See grant page",
       "category": [
-        "10.762"
+        "20.614"
       ],
-      "eligibility": [],
-      "agency_code": "USDA-RUS",
-      "posted_date": "10/01/2025",
+      "agency_code": "DOT-NHTSA",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391817"
+      "scraped_at": "2026-12-07T18:50:37.514435"
     },
     {
-      "name": "Enhancing sustainable HIV health systems and networks for quality detection, management, and monitoring to end HIV as a public health threat in India under the President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0143",
-      "opportunity_number": "CDC-RFA-JG-26-0143",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Accelerated Bachelor's to PhD (AccelPhD)",
+      "organization": "U.S. National Science Foundation",
+      "url": "https://www.grants.gov/search-results-detail/364341",
+      "opportunity_number": "27-503",
+      "amount": "See grant page",
+      "deadline": "03/03/2027",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "47.075",
+        "47.070",
+        "47.083",
+        "47.050",
+        "47.074",
+        "47.079",
+        "47.084",
+        "47.041",
+        "47.076",
+        "47.078",
+        "47.049"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/01/2025",
+      "agency_code": "NSF",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391819"
+      "scraped_at": "2026-12-07T18:50:37.514438"
     },
     {
-      "name": "Support Government of Kenya in accelerated transition of oversight and implementation of comprehensive HIV prevention and treatment programs for sustained epidemic control in the Republic of Kenya under PEPFAR",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0144",
-      "opportunity_number": "CDC-RFA-JG-26-0144",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "NASA Innovative Advanced Concepts (NIAC) Phase III",
+      "organization": "NASA Headquarters",
+      "url": "https://www.grants.gov/search-results-detail/364332",
+      "opportunity_number": "NNH26ZTR001N-27NIAC-A3",
+      "amount": "See grant page",
+      "deadline": "04/22/2027",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "43.012"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/01/2025",
+      "agency_code": "NASA-HQ",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391821"
+      "scraped_at": "2026-12-07T18:50:37.514442"
     },
     {
-      "name": "Sustaining HIV and TB epidemic control in Lesotho through health system strengthening and technical assistance under the President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0151",
-      "opportunity_number": "CDC-RFA-JG-26-0151",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "BJA FY 2026 Bridging Immigration-Related Deficits Experienced Nationwide Program: Memphis Safe Initiative Invitation to Apply (Tennessee Bureau of Investigation)",
+      "organization": "Bureau of Justice Assistance",
+      "url": "https://www.grants.gov/search-results-detail/364342",
+      "opportunity_number": "O-BJA-2026-172834",
+      "amount": "See grant page",
+      "deadline": "12/09/2026",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "16.076"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/01/2025",
+      "agency_code": "USDOJ-OJP-BJA",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391825"
+      "scraped_at": "2026-12-07T18:50:37.514448"
     },
     {
-      "name": "Support Government of Kenya to sustain integrated digital health and surveillance systems for disease monitoring in the Republic of Kenya under the US President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0145",
-      "opportunity_number": "CDC-RFA-JG-26-0145",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants",
+      "organization": "Administration for Children and Families",
+      "url": "https://www.grants.gov/search-results-detail/363222",
+      "opportunity_number": "HHS-2027-ACF-ECD-TH-0003",
+      "amount": "See grant page",
+      "deadline": "03/05/2027",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "93.872"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/01/2025",
+      "agency_code": "HHS-ACF",
+      "posted_date": "12/03/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391827"
+      "scraped_at": "2026-12-07T18:50:37.514453"
     },
     {
-      "name": "Strengthen integrated, resilient, and sustainable health, laboratory, and information systems for HIV and tuberculosis (TB) epidemic control in Kenya under the US President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0146",
-      "opportunity_number": "CDC-RFA-JG-26-0146",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Small Business Transition Grant for New Entrepreneurs (Parent R43/R44 Clinical Trial Optional)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/362576",
+      "opportunity_number": "PAR-27-039",
+      "amount": "See grant page",
+      "deadline": "09/05/2029",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "93.859",
+        "93.865",
+        "93.136",
+        "93.172",
+        "93.840",
+        "93.394",
+        "93.TR5",
+        "93.847",
+        "93.113",
+        "93.351",
+        "93.879",
+        "93.273",
+        "93.286",
+        "93.326",
+        "93.838",
+        "93.867",
+        "93.837",
+        "93.233",
+        "93.083",
+        "93.LM5",
+        "93.ESS",
+        "93.480",
+        "93.350",
+        "93.625",
+        "93.866",
+        "93.393",
+        "93.213",
+        "93.GM2",
+        "93.173",
+        "93.HL3",
+        "93.DE6",
+        "93.395",
+        "93.279",
+        "93.084",
+        "93.313",
+        "93.DC2",
+        "93.396",
+        "93.HG6",
+        "93.1SB",
+        "93.853",
+        "93.846",
+        "93.143",
+        "93.DA2",
+        "93.361",
+        "93.121",
+        "93.839",
+        "93.NR4",
+        "93.HDS",
+        "93.KSB",
+        "93.SRS",
+        "93.AG7"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/01/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/02/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391828"
+      "scraped_at": "2026-12-07T18:50:37.514457"
     },
     {
-      "name": "Ending HIV as a public health threat through an accelerated and sustained comprehensive response in India under the President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0142",
-      "opportunity_number": "CDC-RFA-JG-26-0142",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "Single Source: Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium (U24 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/361606",
+      "opportunity_number": "PAR-28-032",
+      "amount": "See grant page",
+      "deadline": "01/25/2027",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "93.396",
+        "93.394",
+        "93.395"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/01/2025",
+      "agency_code": "HHS-NIH11",
+      "posted_date": "12/02/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391832"
+      "scraped_at": "2026-12-07T18:50:37.514462"
     },
     {
-      "name": "Health information systems strengthening for improved public health care and program management in Haiti under the President's Emergency Plan for AIDS Relief (PEPFAR)",
-      "organization": "Centers for Disease Control-GHC",
-      "url": "https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0140",
-      "opportunity_number": "CDC-RFA-JG-26-0140",
-      "amount": "Variable",
-      "deadline": "",
-      "description": "",
+      "name": "FSIS FERN Cooperative Agreement Program - Proficiency Testing",
+      "organization": "Food Safety Inspection Service",
+      "url": "https://www.grants.gov/search-results-detail/364329",
+      "opportunity_number": "12022026",
+      "amount": "See grant page",
+      "deadline": "01/22/2027",
+      "description": "See grant page",
       "category": [
-        "93.067"
+        "10.479"
       ],
-      "eligibility": [],
-      "agency_code": "HHS-CDC-GHC",
-      "posted_date": "10/01/2025",
+      "agency_code": "USDA-FSIS",
+      "posted_date": "12/02/2026",
       "source": "Grants.gov (API)",
-      "scraped_at": "2025-11-16T07:18:33.391834"
+      "scraped_at": "2026-12-07T18:50:37.514466"
+    },
+    {
+      "name": "Notice of Early Expiration of PAR-27-082, \"NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)\"",
+      "organization": "National Institutes of Health",
+      "url": "http://grants.nih.gov/grants/guide/notice-files/NOT-AI-27-001.html",
+      "description": "Notice NOT-AI-27-001 from the NIH Guide for Grants and Contracts",
+      "source": "NIH (XML)",
+      "scraped_at": "2026-12-07T18:50:39.724323"
     }
   ]
 }
