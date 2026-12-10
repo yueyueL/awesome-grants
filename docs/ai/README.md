@@ -147,6 +147,7 @@ This page collects funding, fellowships, research awards, and free compute/API c
 | [Modal Startups](https://modal.com/startups) | Startup Program | Up to $50,000 in serverless GPU credits | Indie builders / microgrants | Serverless GPU credits for pre-seed through Series A AI/ML startups with a live product or strong technical team |
 | [Together AI Startup Accelerator](https://www.together.ai/startup-accelerator) | Startup Program | Up to $50,000 in platform credits | Indie builders / microgrants | Non-dilutive credits for AI-native startups building on open-source models, plus engineering support and go-to-market perks |
 | [Vast.ai Startup Program](https://vast.ai/startup) | Startup Program | $2,500 in GPU credits + dollar-for-dollar spend matching | Indie builders / microgrants | Free GPU marketplace credits plus credit-matching for startups migrating compute workloads to Vast.ai's global GPU network |
+| [Templar Community Grants](https://www.tplr.ai/grants) | Compute Credits | Up to $20,000 in Templar Compute credits + early access to Templar Training | Students / PhD, Postdocs / ECRs, Faculty / PI, Indie builders / microgrants | Compute credits (H100/A100 rentals or serverless endpoints, billed by the minute) for unfunded research on low-bandwidth pre-training, distributed post-training, fault tolerance and other LLM training and inference topics; rolling review until January 15, 2027, results shared openly |
 
 ## AI Safety & Alignment
 
