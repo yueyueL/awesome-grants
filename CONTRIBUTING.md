@@ -165,7 +165,7 @@ We typically exclude:
 ❌ One-time competitions
 ❌ Institution-specific internal funding
 ❌ Prizes without application process
-❌ New tools, newsletters, and services, paid or free (the list focuses on funding programs; [External Resources](docs/reference/resources.md) keeps a short, maintainer-picked list of established search platforms)
+❌ Paid-only tools and services (free tools and newsletters that help people find funding are welcome in the resource tables; say in your PR if you run one)
 ❌ Links with referral or tracking parameters (for example `?ref=` or `utm_`)
 
 ## 🔄 Pull Request Process
