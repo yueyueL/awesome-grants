@@ -7,7 +7,7 @@ permalink: /docs/by-organization
 
 # 🏛️ Browse by Organization
 
-All 182 curated grants, grouped by the 139 organizations that fund them (A–Z). Looking for something specific? [Search all grants](../search/README.md) instead.
+All 182 curated grants, grouped by the 132 organizations that fund them (A–Z). Looking for something specific? [Search all grants](../search/README.md) instead.
 {: .ag-section-intro }
 
 [0–9](#num) · [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w)
@@ -200,16 +200,22 @@ All 182 curated grants, grouped by the 139 organizations that fund them (A–Z).
 
 - **[Packard Fellowships for Science and Engineering](https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/)** — $875,000 over 5 years · Deadline: Nomination-based · For: Faculty / PI
 
+### Department of Defense
+
+- **[Vannevar Bush Faculty Fellowship (VBFF)](https://basicresearch.defense.gov/Programs/Vannevar-Bush-Faculty-Fellowship/)** — Up to $3M over 5 years · Deadline: Annual (white paper stage typically fall) · For: Faculty / PI
+
 ### Department of Energy
 
+- **[DOE Computational Science Graduate Fellowship (DOE CSGF)](https://www.krellinst.org/csgf/)** — $45,000/year stipend + full tuition & fees, up to 4 years · Deadline: Mid-January (annually) · For: Students / PhD
 - **[DOE Early Career Research Program](https://science.osti.gov/early-career)** — $750,000 over 5 years · Deadline: Typically May (annually) · For: Faculty / PI
+
+### Department of State
+
+- **[Fulbright U.S. Student Program](https://us.fulbrightonline.org/fulbright-us-student-program)** — Full funding: living + travel stipend, health benefits (varies by country) · Deadline: October (annually) · For: Students / PhD
 
 ### Deutsche Forschungsgemeinschaft (DFG)
 
 - **[DFG Emmy Noether Programme](https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/emmy-noether)** — Salary + research costs, ~€1-1.5M over 6 years · Deadline: Rolling · For: Postdocs / ECRs
-
-### Deutsche Forschungsgemeinschaft (German Research Foundation)
-
 - **[DFG Heisenberg Programme](https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/heisenberg)** — Full salary + project costs (or fellowship), up to 5 years · Deadline: Rolling · For: Postdocs / ECRs, Faculty / PI
 
 ### DigitalOcean
@@ -248,17 +254,11 @@ All 182 curated grants, grouped by the 139 organizations that fund them (A–Z).
 
 - **[Horizon Europe Research and Innovation Actions](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en)** — Variable (€3-10 million typical) · Deadline: Multiple calls throughout year · For: Faculty / PI
 - **[Marie Skłodowska-Curie Individual Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)** — €5,000/month + mobility allowance · Deadline: September (annually) · For: Postdocs / ECRs
-
-### European Commission (Horizon Europe / European Research Executive Agency)
-
 - **[MSCA Doctoral Networks](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks)** — ~€3-4M per network; €593M total for 2026 call · Deadline: November (annually) · For: Students / PhD, Faculty / PI
 
-### European Innovation Council (EIC), European Commission
+### European Innovation Council (EIC)
 
 - **[EIC Accelerator](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en)** — Grant up to €2.5M + equity €1–10M (blended finance) · Deadline: Bimonthly cut-offs (Jan, Mar, May, Jul, Sep, Nov) · For: Indie builders / microgrants, Faculty / PI
-
-### European Innovation Council (European Commission)
-
 - **[EIC Pathfinder](https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en)** — Up to €4M per project · Deadline: Open: 12 May 2026; Challenges: 28 October 2026 (annual) · For: Faculty / PI, Postdocs / ECRs
 
 ### European Research Council
@@ -311,12 +311,9 @@ All 182 curated grants, grouped by the 139 organizations that fund them (A–Z).
 
 ### Google
 
+- **[Gemini for Research (Gemini API credits)](https://ai.google.dev/gemini-api/docs/gemini-for-research)** — Gemini API credits + higher rate limits (amount unspecified) · Deadline: Rolling (reviewed monthly) · For: Faculty / PI, Postdocs / ECRs, Students / PhD
 - **[Google Season of Docs](https://developers.google.com/season-of-docs)** — Variable (project-based) · Deadline: Varies annually · For: OSS maintainers
 - **[Google Summer of Code](https://summerofcode.withgoogle.com/)** — $1,500-$3,000 (stipends) · Deadline: March-April (annually) · For: Students / PhD
-
-### Google (Google AI for Developers)
-
-- **[Gemini for Research (Gemini API credits)](https://ai.google.dev/gemini-api/docs/gemini-for-research)** — Gemini API credits + higher rate limits (amount unspecified) · Deadline: Rolling (reviewed monthly) · For: Faculty / PI, Postdocs / ECRs, Students / PhD
 
 ### Google Cloud / Google for Startups
 
@@ -371,7 +368,7 @@ All 182 curated grants, grouped by the 139 organizations that fund them (A–Z).
 
 - **[Internet Archive Scholar Program](https://blog.archive.org/category/books-archive/internet-archive-scholar/)** — Free access to resources · Deadline: Rolling applications · For: Students / PhD, Faculty / PI
 
-### Israel Science Foundation (administered by the Israel Academy of Sciences and Humanities)
+### Israel Science Foundation (ISF)
 
 - **[Israel Science Foundation (ISF) Research Grants](https://www.isf.org.il/)** — ~ILS 180,000–198,000/year per grant (field-dependent) · Deadline: November (annual competition, pre-registration ~Nov) · For: Faculty / PI, Postdocs / ECRs
 
@@ -429,16 +426,13 @@ All 182 curated grants, grouped by the 139 organizations that fund them (A–Z).
 
 - **[Emergent Ventures](https://www.mercatus.org/emergent-ventures)** — $1,000-$100,000 · Deadline: Rolling applications · For: Indie builders / microgrants, Students / PhD
 
-### Meta (Llama)
+### Meta
 
 - **[Llama Impact Accelerator](https://about.fb.com/news/2025/06/accelerating-open-source-innovation-across-sub-saharan-africa-introducing-the-llama-impact-accelerator-program/)** — Up to $25,000 equity-free per startup · Deadline: Annual cohort (varies) · For: Indie builders / microgrants
 - **[Llama Impact Grants](https://www.llama.com/llama-impact-grants/)** — Up to $500,000 per recipient · Deadline: Annual (varies) · For: Indie builders / microgrants, Faculty / PI
 - **[Llama Impact Innovation Awards](https://www.llama.com/impact-innovation-awards/)** — Up to $35,000 per award + in-kind ad credits (up to $100K/region) · Deadline: Annual (varies) · For: Indie builders / microgrants
 - **[Llama LLM Evaluation Research Grant](https://www.llama.com/llm-evaluation-research-grant/)** — Up to 4 awards of $200,000 each · Deadline: Annual (varies) · For: Faculty / PI
 - **[Llama Startup Program](https://www.llama.com/programs/startups/)** — Up to $6,000/month API reimbursement for up to 6 months · Deadline: Rolling · For: Indie builders / microgrants
-
-### Meta (Meta Research / FAIR)
-
 - **[Meta Research Awards / Requests for Proposals](https://research.facebook.com/research-awards/)** — Varies by RFP (typically $25K-$200K per award) · Deadline: Rolling (per-RFP deadlines) · For: Faculty / PI
 
 ### Microsoft
@@ -504,6 +498,7 @@ All 182 curated grants, grouped by the 139 organizations that fund them (A–Z).
 ### National Science Foundation
 
 - **[NSF CAREER Award](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503214)** — $400,000 - $500,000 over 5 years · Deadline: July (annually) · For: Faculty / PI
+- **[NSF CISE Research Initiation Initiative (CRII)](https://www.nsf.gov/funding/opportunities/crii-computer-information-science-engineering-research-initiation/504952/nsf23-576)** — Up to $175,000 over 24 months · Deadline: September (annually) · For: Faculty / PI, Postdocs / ECRs
 - **[NSF Graduate Research Fellowship Program (GRFP)](https://www.nsfgrfp.org/)** — $37,000/year stipend + $12,000 cost of education · Deadline: October (annually) · For: Students / PhD
 - **[NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/education.jsp?fund_type=3)** — $69,000/year salary + $10,000 research · Deadline: Varies by program · For: Postdocs / ECRs
 
@@ -564,7 +559,7 @@ All 182 curated grants, grouped by the 139 organizations that fund them (A–Z).
 
 - **[Royal Society University Research Fellowships](https://royalsociety.org/grants-schemes-awards/grants/university-research/)** — Up to 8 years of salary + research costs · Deadline: September (annually) · For: Postdocs / ECRs
 
-### Royal Society Te Apārangi (funded by MBIE / Research Funding New Zealand)
+### Royal Society Te Apārangi
 
 - **[Marsden Fund](https://www.royalsociety.org.nz/what-we-do/funds-and-opportunities/marsden)** — Fast-Start: NZ$120,000/year for 3 years; Standard: flexible, 3 years · Deadline: Annual round (EOIs typically early year); 2026 is the final round · For: Students / PhD, Postdocs / ECRs, Faculty / PI
 
@@ -643,22 +638,6 @@ All 182 curated grants, grouped by the 139 organizations that fund them (A–Z).
 
 ## U
 {: #letter-u }
-
-### U.S. Department of Defense, Basic Research Office (managed by Office of Naval Research)
-
-- **[Vannevar Bush Faculty Fellowship (VBFF)](https://basicresearch.defense.gov/Programs/Vannevar-Bush-Faculty-Fellowship/)** — Up to $3M over 5 years · Deadline: Annual (white paper stage typically fall) · For: Faculty / PI
-
-### U.S. Department of Energy (administered by the Krell Institute)
-
-- **[DOE Computational Science Graduate Fellowship (DOE CSGF)](https://www.krellinst.org/csgf/)** — $45,000/year stipend + full tuition & fees, up to 4 years · Deadline: Mid-January (annually) · For: Students / PhD
-
-### U.S. Department of State (Bureau of Educational and Cultural Affairs)
-
-- **[Fulbright U.S. Student Program](https://us.fulbrightonline.org/fulbright-us-student-program)** — Full funding: living + travel stipend, health benefits (varies by country) · Deadline: October (annually) · For: Students / PhD
-
-### U.S. National Science Foundation (CISE Directorate)
-
-- **[NSF CISE Research Initiation Initiative (CRII)](https://www.nsf.gov/funding/opportunities/crii-computer-information-science-engineering-research-initiation/504952/nsf23-576)** — Up to $175,000 over 24 months · Deadline: September (annually) · For: Faculty / PI, Postdocs / ECRs
 
 ### UK Research and Innovation
 

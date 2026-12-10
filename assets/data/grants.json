@@ -1,5 +1,5 @@
 {
-  "generated_at": "2025-11-16T06:20:40.115705",
+  "generated_at": "2026-12-10T07:57:13+00:00",
   "total_grants": 182,
   "grants": [
     {
@@ -39,7 +39,7 @@
         "US"
       ],
       "type": [
-        "Research project grants"
+        "Research Project Grants"
       ],
       "domains": [
         "Computer Science & AI",
@@ -65,7 +65,7 @@
         "US"
       ],
       "type": [
-        "Research project grants"
+        "Research Project Grants"
       ],
       "domains": [
         "Life Sciences & Biomedicine"
@@ -125,7 +125,7 @@
         "US"
       ],
       "type": [
-        "Research project grants"
+        "Research Project Grants"
       ],
       "domains": [
         "Engineering & Physical Sciences",
@@ -169,7 +169,7 @@
         "US"
       ],
       "type": [
-        "Research project grants"
+        "Research Project Grants"
       ],
       "domains": [
         "Computer Science & AI",
@@ -234,10 +234,10 @@
         "Postdocs / ECRs"
       ],
       "region": [
-        "EU / Horizon"
+        "EU"
       ],
       "type": [
-        "Research project grants"
+        "Research Project Grants"
       ],
       "domains": [
         "Computer Science & AI",
@@ -260,10 +260,10 @@
         "Faculty / PI"
       ],
       "region": [
-        "EU / Horizon"
+        "EU"
       ],
       "type": [
-        "Research project grants"
+        "Research Project Grants"
       ],
       "domains": [
         "Computer Science & AI",
@@ -286,10 +286,10 @@
         "Faculty / PI"
       ],
       "region": [
-        "EU / Horizon"
+        "EU"
       ],
       "type": [
-        "Research project grants"
+        "Research Project Grants"
       ],
       "domains": [
         "Computer Science & AI",
@@ -312,7 +312,7 @@
         "Postdocs / ECRs"
       ],
       "region": [
-        "EU / Horizon",
+        "EU",
         "Global"
       ],
       "type": [
@@ -339,10 +339,10 @@
         "Faculty / PI"
       ],
       "region": [
-        "EU / Horizon"
+        "EU"
       ],
       "type": [
-        "Research project grants"
+        "Research Project Grants"
       ],
       "domains": [
         "Computer Science & AI",
@@ -363,7 +363,7 @@
         "Postdocs / ECRs"
       ],
       "region": [
-        "EU / Horizon",
+        "EU",
         "Global"
       ],
       "type": [
@@ -385,7 +385,7 @@
         "Faculty / PI"
       ],
       "region": [
-        "EU / Horizon"
+        "EU"
       ],
       "type": [
         "Fellowships"
@@ -411,7 +411,7 @@
         "Postdocs / ECRs"
       ],
       "region": [
-        "EU / Horizon"
+        "EU"
       ],
       "type": [
         "Fellowships"
@@ -433,7 +433,7 @@
         "Faculty / PI"
       ],
       "region": [
-        "UK (UKRI, Wellcome, etc.)"
+        "UK"
       ],
       "type": [
         "Fellowships"
@@ -459,7 +459,7 @@
         "Postdocs / ECRs"
       ],
       "region": [
-        "UK (UKRI, Wellcome, etc.)"
+        "UK"
       ],
       "type": [
         "Fellowships"
@@ -479,7 +479,7 @@
         "Faculty / PI"
       ],
       "region": [
-        "UK (UKRI, Wellcome, etc.)"
+        "UK"
       ],
       "type": [
         "Fellowships"
@@ -499,7 +499,7 @@
         "Postdocs / ECRs"
       ],
       "region": [
-        "UK (UKRI, Wellcome, etc.)"
+        "UK"
       ],
       "type": [
         "Fellowships"
@@ -522,7 +522,7 @@
         "Postdocs / ECRs"
       ],
       "region": [
-        "UK (UKRI, Wellcome, etc.)"
+        "UK"
       ],
       "type": [
         "Fellowships"
@@ -544,7 +544,7 @@
         "Postdocs / ECRs"
       ],
       "region": [
-        "UK (UKRI, Wellcome, etc.)"
+        "UK"
       ],
       "type": [
         "Fellowships"
@@ -570,10 +570,10 @@
         "Faculty / PI"
       ],
       "region": [
-        "UK (UKRI, Wellcome, etc.)"
+        "UK"
       ],
       "type": [
-        "Research project grants"
+        "Research Project Grants"
       ],
       "domains": [
         "Computer Science & AI",
@@ -593,7 +593,7 @@
         "Postdocs / ECRs"
       ],
       "region": [
-        "Asia-Pacific (Singapore, Australia, etc.)"
+        "Asia-Pacific"
       ],
       "type": [
         "Fellowships"
@@ -616,7 +616,7 @@
         "Postdocs / ECRs"
       ],
       "region": [
-        "Asia-Pacific (Singapore, Australia, etc.)"
+        "Asia-Pacific"
       ],
       "type": [
         "Fellowships"
@@ -642,7 +642,7 @@
         "Faculty / PI"
       ],
       "region": [
-        "Asia-Pacific (Singapore, Australia, etc.)"
+        "Asia-Pacific"
       ],
       "type": [
         "Fellowships"
@@ -668,7 +668,7 @@
         "Postdocs / ECRs"
       ],
       "region": [
-        "Asia-Pacific (Singapore, Australia, etc.)"
+        "Asia-Pacific"
       ],
       "type": [
         "Fellowships"
@@ -694,10 +694,10 @@
         "Faculty / PI"
       ],
       "region": [
-        "Asia-Pacific (Singapore, Australia, etc.)"
+        "Asia-Pacific"
       ],
       "type": [
-        "Research project grants"
+        "Research Project Grants"
       ],
       "domains": [
         "Computer Science & AI",
@@ -717,7 +717,7 @@
         "Postdocs / ECRs"
       ],
       "region": [
-        "Asia-Pacific (Singapore, Australia, etc.)"
+        "Asia-Pacific"
       ],
       "type": [
         "Fellowships"
@@ -856,7 +856,7 @@
         "Global"
       ],
       "type": [
-        "Research project grants"
+        "Research Project Grants"
       ],
       "domains": [
         "Life Sciences & Biomedicine",
@@ -877,7 +877,7 @@
         "US"
       ],
       "type": [
-        "Research project grants"
+        "Research Project Grants"
       ],
       "domains": [
         "Life Sciences & Biomedicine"
@@ -898,7 +898,7 @@
         "Global"
       ],
       "type": [
-        "Research project grants"
+        "Research Project Grants"
       ],
       "domains": [
         "Data & Math",
@@ -922,7 +922,7 @@
         "Global"
       ],
       "type": [
-        "OSS grants"
+        "OSS Grants"
       ],
       "domains": [
         "Open Tech / OSS / Internet",
@@ -943,7 +943,7 @@
         "Global"
       ],
       "type": [
-        "OSS grants"
+        "OSS Grants"
       ],
       "domains": [
         "Open Tech / OSS / Internet",
@@ -965,7 +965,7 @@
         "Global"
       ],
       "type": [
-        "OSS grants",
+        "OSS Grants",
         "Microgrants"
       ],
       "domains": [
@@ -987,7 +987,7 @@
         "Global"
       ],
       "type": [
-        "OSS grants"
+        "OSS Grants"
       ],
       "domains": [
         "Open Tech / OSS / Internet",
@@ -1009,7 +1009,7 @@
         "Global"
       ],
       "type": [
-        "OSS grants"
+        "OSS Grants"
       ],
       "domains": [
         "Open Tech / OSS / Internet"
@@ -1027,10 +1027,10 @@
         "Indie builders / microgrants"
       ],
       "region": [
-        "EU / Horizon"
+        "EU"
       ],
       "type": [
-        "OSS grants"
+        "OSS Grants"
       ],
       "domains": [
         "Open Tech / OSS / Internet",
@@ -1072,7 +1072,7 @@
         "Global"
       ],
       "type": [
-        "OSS grants"
+        "OSS Grants"
       ],
       "domains": [
         "Open Tech / OSS / Internet"
@@ -1114,7 +1114,7 @@
       ],
       "type": [
         "Microgrants",
-        "OSS grants"
+        "OSS Grants"
       ],
       "domains": [
         "Open Tech / OSS / Internet",
@@ -1137,7 +1137,7 @@
         "Global"
       ],
       "type": [
-        "OSS grants"
+        "OSS Grants"
       ],
       "domains": [
         "Open Tech / OSS / Internet"
@@ -1178,7 +1178,7 @@
         "Global"
       ],
       "type": [
-        "OSS grants"
+        "OSS Grants"
       ],
       "domains": [
         "Open Tech / OSS / Internet",
@@ -1199,7 +1199,7 @@
         "Global"
       ],
       "type": [
-        "OSS grants"
+        "OSS Grants"
       ],
       "domains": [
         "Open Tech / OSS / Internet",
@@ -1223,7 +1223,7 @@
       ],
       "type": [
         "Microgrants",
-        "Research project grants"
+        "Research Project Grants"
       ],
       "domains": [
         "Life Sciences & Biomedicine"
@@ -1355,7 +1355,7 @@
         "Global"
       ],
       "type": [
-        "Travel grants / conference grants"
+        "Travel & Conference Grants"
       ],
       "domains": [
         "Computer Science & AI"
@@ -1375,7 +1375,7 @@
         "Global"
       ],
       "type": [
-        "Travel grants / conference grants"
+        "Travel & Conference Grants"
       ],
       "domains": [
         "Computer Science & AI"
@@ -1464,7 +1464,7 @@
         "Global"
       ],
       "type": [
-        "OSS grants"
+        "OSS Grants"
       ],
       "domains": [
         "Open Tech / OSS / Internet",
@@ -1485,7 +1485,7 @@
         "Global"
       ],
       "type": [
-        "Travel grants / conference grants"
+        "Travel & Conference Grants"
       ],
       "domains": [
         "Computer Science & AI"
@@ -1568,7 +1568,7 @@
     },
     {
       "name": "Marsden Fund",
-      "organization": "Royal Society Te Apārangi (funded by MBIE / Research Funding New Zealand)",
+      "organization": "Royal Society Te Apārangi",
       "url": "https://www.royalsociety.org.nz/what-we-do/funds-and-opportunities/marsden",
       "amount": "Fast-Start: NZ$120,000/year for 3 years; Standard: flexible, 3 years",
       "audience": [
@@ -1671,7 +1671,7 @@
     },
     {
       "name": "DFG Heisenberg Programme",
-      "organization": "Deutsche Forschungsgemeinschaft (German Research Foundation)",
+      "organization": "Deutsche Forschungsgemeinschaft (DFG)",
       "url": "https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/heisenberg",
       "amount": "Full salary + project costs (or fellowship), up to 5 years",
       "audience": [
@@ -1699,7 +1699,7 @@
     },
     {
       "name": "EIC Accelerator",
-      "organization": "European Innovation Council (EIC), European Commission",
+      "organization": "European Innovation Council (EIC)",
       "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
       "amount": "Grant up to €2.5M + equity €1–10M (blended finance)",
       "audience": [
@@ -1722,7 +1722,7 @@
     },
     {
       "name": "EIC Pathfinder",
-      "organization": "European Innovation Council (European Commission)",
+      "organization": "European Innovation Council (EIC)",
       "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en",
       "amount": "Up to €4M per project",
       "audience": [
@@ -1746,7 +1746,7 @@
     },
     {
       "name": "MSCA Doctoral Networks",
-      "organization": "European Commission (Horizon Europe / European Research Executive Agency)",
+      "organization": "European Commission",
       "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
       "amount": "~€3-4M per network; €593M total for 2026 call",
       "audience": [
@@ -2167,7 +2167,7 @@
     },
     {
       "name": "Israel Science Foundation (ISF) Research Grants",
-      "organization": "Israel Science Foundation (administered by the Israel Academy of Sciences and Humanities)",
+      "organization": "Israel Science Foundation (ISF)",
       "url": "https://www.isf.org.il/",
       "amount": "~ILS 180,000–198,000/year per grant (field-dependent)",
       "audience": [
@@ -2299,7 +2299,7 @@
     },
     {
       "name": "DOE Computational Science Graduate Fellowship (DOE CSGF)",
-      "organization": "U.S. Department of Energy (administered by the Krell Institute)",
+      "organization": "Department of Energy",
       "url": "https://www.krellinst.org/csgf/",
       "amount": "$45,000/year stipend + full tuition & fees, up to 4 years",
       "audience": [
@@ -2321,7 +2321,7 @@
     },
     {
       "name": "Fulbright U.S. Student Program",
-      "organization": "U.S. Department of State (Bureau of Educational and Cultural Affairs)",
+      "organization": "Department of State",
       "url": "https://us.fulbrightonline.org/fulbright-us-student-program",
       "amount": "Full funding: living + travel stipend, health benefits (varies by country)",
       "audience": [
@@ -2346,7 +2346,7 @@
     },
     {
       "name": "NSF CISE Research Initiation Initiative (CRII)",
-      "organization": "U.S. National Science Foundation (CISE Directorate)",
+      "organization": "National Science Foundation",
       "url": "https://www.nsf.gov/funding/opportunities/crii-computer-information-science-engineering-research-initiation/504952/nsf23-576",
       "amount": "Up to $175,000 over 24 months",
       "audience": [
@@ -2367,7 +2367,7 @@
     },
     {
       "name": "Vannevar Bush Faculty Fellowship (VBFF)",
-      "organization": "U.S. Department of Defense, Basic Research Office (managed by Office of Naval Research)",
+      "organization": "Department of Defense",
       "url": "https://basicresearch.defense.gov/Programs/Vannevar-Bush-Faculty-Fellowship/",
       "amount": "Up to $3M over 5 years",
       "audience": [
@@ -2391,7 +2391,7 @@
     },
     {
       "name": "Gemini for Research (Gemini API credits)",
-      "organization": "Google (Google AI for Developers)",
+      "organization": "Google",
       "url": "https://ai.google.dev/gemini-api/docs/gemini-for-research",
       "amount": "Gemini API credits + higher rate limits (amount unspecified)",
       "audience": [
@@ -2779,7 +2779,7 @@
     },
     {
       "name": "Meta Research Awards / Requests for Proposals",
-      "organization": "Meta (Meta Research / FAIR)",
+      "organization": "Meta",
       "url": "https://research.facebook.com/research-awards/",
       "amount": "Varies by RFP (typically $25K-$200K per award)",
       "audience": [
@@ -2800,7 +2800,7 @@
     },
     {
       "name": "Llama Impact Grants",
-      "organization": "Meta (Llama)",
+      "organization": "Meta",
       "url": "https://www.llama.com/llama-impact-grants/",
       "amount": "Up to $500,000 per recipient",
       "audience": [
@@ -2821,7 +2821,7 @@
     },
     {
       "name": "Llama Impact Innovation Awards",
-      "organization": "Meta (Llama)",
+      "organization": "Meta",
       "url": "https://www.llama.com/impact-innovation-awards/",
       "amount": "Up to $35,000 per award + in-kind ad credits (up to $100K/region)",
       "audience": [
@@ -2841,7 +2841,7 @@
     },
     {
       "name": "Llama Impact Accelerator",
-      "organization": "Meta (Llama)",
+      "organization": "Meta",
       "url": "https://about.fb.com/news/2025/06/accelerating-open-source-innovation-across-sub-saharan-africa-introducing-the-llama-impact-accelerator-program/",
       "amount": "Up to $25,000 equity-free per startup",
       "audience": [
@@ -2861,7 +2861,7 @@
     },
     {
       "name": "Llama Startup Program",
-      "organization": "Meta (Llama)",
+      "organization": "Meta",
       "url": "https://www.llama.com/programs/startups/",
       "amount": "Up to $6,000/month API reimbursement for up to 6 months",
       "audience": [
@@ -2882,7 +2882,7 @@
     },
     {
       "name": "Llama LLM Evaluation Research Grant",
-      "organization": "Meta (Llama)",
+      "organization": "Meta",
       "url": "https://www.llama.com/llm-evaluation-research-grant/",
       "amount": "Up to 4 awards of $200,000 each",
       "audience": [
