@@ -69,6 +69,7 @@ A comprehensive collection of resources for grant seekers including researchers,
 | **Grant Gopher** | $9/month | U.S.-based nonprofit grants | Budget-conscious nonprofits | Contact |
 | **GrantStation** | $699/year | 7,000+ funders including Canadian opportunities | Diverse funding needs | Contact |
 | **GrantWatch** | $200/year | 8,000+ grants from foundations, corporations, government | Small nonprofits | Contact |
+| **Lantern Grants** | Free (optional paid plans) | Open calls from US federal agencies, the EU, UKRI, research councils and foundations; no account needed to search; free deadline reminders | Academic researchers | [Visit](https://lanterngrants.com/) |
 
 ### Free Government Portals
 
