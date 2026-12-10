@@ -108,7 +108,7 @@ permalink: /docs/quick-reference
 
 | Grant | Organization | Amount | Focus | Application | Success Info |
 |-------|--------------|--------|-------|-------------|--------------|
-| [Sovereign Tech Fund](https://www.sovereigntechfund.de/) | Germany | €50K-€300K | Critical infrastructure | Rolling | Selective |
+| [Sovereign Tech Fund](https://www.sovereign.tech/programs/fund) | Germany | Over €50K | Critical infrastructure | Rolling | Selective |
 | [NLnet](https://nlnet.nl/propose/) | Netherlands | €5K-€50K | Internet tech | Continuous | ~20-30% |
 | [Mozilla MOSS](https://www.mozilla.org/en-US/moss/) | Mozilla | $10K-$250K | Open source | RFP-based | Varies by call |
 | [Prototype Fund](https://prototypefund.de/en/) | Germany | Up to €47.5K | Civic tech | Multiple rounds | ~10-15% |
@@ -125,9 +125,9 @@ permalink: /docs/quick-reference
 | Project Stage | Recommended Grants | Amount Range | Timeline |
 |---------------|-------------------|--------------|----------|
 | **Idea/Prototype** | Prototype Fund, NLnet | €5K-€50K | 6-12 months |
-| **Active Development** | Mozilla MOSS, GitHub Sponsors | $10K-$100K | Ongoing |
-| **Critical Infrastructure** | Sovereign Tech Fund, OpenSSF | €50K-€300K | 1-2 years |
-| **Established Project** | Mozilla, CZI, Sloan | $50K-$500K | Multi-year |
+| **Active Development** | FLOSS/fund, GitHub Sponsors | FLOSS/fund: $10K-$100K a year | Ongoing |
+| **Critical Infrastructure** | Sovereign Tech Fund, Alpha-Omega | Sovereign Tech Fund: from €50K | Varies |
+| **Established Project** | Open Technology Fund, FUTO | OTF: $10K-$900K | OTF: up to 24 months |
 
 ---
 

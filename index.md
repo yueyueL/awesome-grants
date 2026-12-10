@@ -132,7 +132,7 @@ Prefer a classic wiki index? Try the [Wiki Home](./docs/Home.md) — and the [Se
 
 - [**NSF Graduate Research Fellowship (GRFP)**](https://www.nsfgrfp.org/) — flagship US PhD fellowship <span class="ag-pill">Annual · October</span>
 - [**ERC Starting Grant**](https://erc.europa.eu/apply-grant/starting-grant) — up to €1.5M for early-career PIs in Europe <span class="ag-pill">Annual · October</span>
-- [**NLnet Foundation Open Call**](https://nlnet.nl/propose/) — open-source and open-internet projects <span class="ag-pill">Every ~2 months</span>
+- [**NLnet Foundation Open Call**](https://nlnet.nl/propose/) — open-source and open-internet projects <span class="ag-pill">Recurring calls</span>
 - [**Google PhD Fellowship**](https://research.google/programs-and-events/phd-fellowship/) — funding plus a Google research mentor <span class="ag-pill">Annual</span>
 
 [Search all grants →](./docs/search/README.md) or [browse by organization](./docs/organizations/README.md).

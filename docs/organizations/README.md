@@ -7,10 +7,10 @@ permalink: /docs/by-organization
 
 # 🏛️ Browse by Organization
 
-All 182 curated grants, grouped by the 132 organizations that fund them (A–Z). Looking for something specific? [Search all grants](../search/README.md) instead.
+All 183 curated grants, grouped by the 133 organizations that fund them (A–Z). Looking for something specific? [Search all grants](../search/README.md) instead.
 {: .ag-section-intro }
 
-[0–9](#num) · [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w)
+[0–9](#num) · [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w) · [Z](#letter-z)
 
 {: .note }
 > Amounts and deadlines change. Always confirm the details on the funder's official page before applying.
@@ -20,7 +20,7 @@ All 182 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### 1517 Fund
 
-- **[1517 Fund](https://www.1517fund.com/)** — Variable (equity investment) · Deadline: Rolling applications · For: Students / PhD, Indie builders / microgrants
+- **[1517 Fund Medici Project](https://www.1517fund.com/medici)** — Minimum $1,000 grant · Deadline: Rolling applications · For: Students / PhD, Indie builders / microgrants
 
 ## A
 {: #letter-a }
@@ -51,7 +51,7 @@ All 182 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### AI Grant
 
-- **[AI Grant](https://aigrant.org/)** — $2,500-$5,000 · Deadline: Varies · For: Indie builders / microgrants, Students / PhD
+- **[AI Grant](https://aigrant.org/)** — $5,000-$50,000 (open source projects) · Deadline: Varies · For: Indie builders / microgrants, Students / PhD
 
 ### AI Safety Camp
 
@@ -236,7 +236,7 @@ All 182 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### Effective Altruism Funds
 
-- **[Long-Term Future Fund (EA Funds)](https://funds.effectivealtruism.org/funds/far-future)** — Typically $5K-$200K (range $1K to $500K+) · Deadline: Rolling · For: Students / PhD, Postdocs / ECRs, Indie builders / microgrants
+- **[Transformative AI Fund (EA Funds)](https://funds.effectivealtruism.org/funds/transformative-ai)** — Typically $10K-$150K (rarely above $300K) · Deadline: Always open · For: Students / PhD, Postdocs / ECRs, Indie builders / microgrants
 
 ### EMBL
 
@@ -274,10 +274,6 @@ All 182 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 - **[FAR.AI Grantmaking](https://www.far.ai/programs/grantmaking)** — Backed by a $12M grant from Coefficient Giving; grant sizes vary · Deadline: Nomination-only now; public RFPs planned · For: Faculty / PI, Postdocs / ECRs
 
-### Fast Grants
-
-- **[Fast Grants](https://fastgrants.org/)** — $10,000-$500,000 · Deadline: Rolling (rapid decisions) · For: Faculty / PI, Postdocs / ECRs, Indie builders / microgrants
-
 ### Fireworks AI
 
 - **[Fireworks for Startups](https://fireworks.ai/startup-program)** — Up to $10,000 in credits · Deadline: Rolling · For: Indie builders / microgrants
@@ -292,28 +288,24 @@ All 182 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### FUTO
 
-- **[FUTO Grants](https://futo.org/)** — Variable · Deadline: Rolling · For: OSS maintainers, Indie builders / microgrants
+- **[FUTO Grants](https://futo.tech/grants)** — $1,000-$5,000 microgrants; larger grants for established projects · Deadline: Rolling · For: OSS maintainers, Indie builders / microgrants
 
 ## G
 {: #letter-g }
 
-### German Federal Government
-
-- **[Sovereign Tech Fund](https://www.sovereigntechfund.de/)** — Variable (€50,000-€300,000 typical) · Deadline: Rolling applications · For: OSS maintainers
-
 ### German Federal Ministry of Education and Research
 
-- **[Prototype Fund (Germany)](https://prototypefund.de/en/)** — €47,500 over 6 months · Deadline: Twice yearly · For: OSS maintainers, Indie builders / microgrants
+- **[Prototype Fund (Germany)](https://prototypefund.de/en/)** — Up to €47,500 per person (€95,000 per team) over 6 months · Deadline: Funding rounds announced on the website · For: OSS maintainers, Indie builders / microgrants
 
 ### GitHub
 
+- **[GitHub Secure Open Source Fund](https://github.com/open-source/github-secure-open-source-fund)** — $10,000 per project, paid in tranches · Deadline: Rolling · For: OSS maintainers
 - **[GitHub Sponsors](https://github.com/sponsors)** — Variable (community-funded) · Deadline: Rolling applications · For: OSS maintainers, Indie builders / microgrants
 
 ### Google
 
 - **[Gemini for Research (Gemini API credits)](https://ai.google.dev/gemini-api/docs/gemini-for-research)** — Gemini API credits + higher rate limits (amount unspecified) · Deadline: Rolling (reviewed monthly) · For: Faculty / PI, Postdocs / ECRs, Students / PhD
-- **[Google Season of Docs](https://developers.google.com/season-of-docs)** — Variable (project-based) · Deadline: Varies annually · For: OSS maintainers
-- **[Google Summer of Code](https://summerofcode.withgoogle.com/)** — $1,500-$3,000 (stipends) · Deadline: March-April (annually) · For: Students / PhD
+- **[Google Summer of Code](https://summerofcode.withgoogle.com/)** — $750-$6,600 (stipends) · Deadline: March-April (annually) · For: Students / PhD
 
 ### Google Cloud / Google for Startups
 
@@ -408,8 +400,7 @@ All 182 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### Linux Foundation
 
-- **[Core Infrastructure Initiative](https://www.coreinfrastructure.org/)** — Variable · Deadline: Rolling · For: OSS maintainers
-- **[Open Source Security Foundation (OpenSSF)](https://openssf.org/)** — Variable · Deadline: Varies by initiative · For: OSS maintainers
+- **[Alpha-Omega (OpenSSF)](https://alpha-omega.dev/grants/how-to-apply/)** — Variable · Deadline: Quarterly intake · For: OSS maintainers
 
 ## M
 {: #letter-m }
@@ -424,7 +415,7 @@ All 182 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### Mercatus Center
 
-- **[Emergent Ventures](https://www.mercatus.org/emergent-ventures)** — $1,000-$100,000 · Deadline: Rolling applications · For: Indie builders / microgrants, Students / PhD
+- **[Emergent Ventures](https://www.mercatus.org/emergent-ventures)** — Project-specific (no typical range) · Deadline: Rolling applications · For: Indie builders / microgrants, Students / PhD
 
 ### Meta
 
@@ -464,7 +455,7 @@ All 182 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### Mozilla Foundation
 
-- **[Mozilla Grants](https://foundation.mozilla.org/en/what-we-fund/)** — $10,000-$50,000 (Common Awards) · Deadline: Varies by program · For: OSS maintainers, Indie builders / microgrants
+- **[Mozilla Foundation Grants](https://www.mozillafoundation.org/en/what-we-do/grantmaking/)** — Varies by program · Deadline: Varies by program · For: OSS maintainers, Indie builders / microgrants
 
 ## N
 {: #letter-n }
@@ -500,15 +491,16 @@ All 182 curated grants, grouped by the 132 organizations that fund them (A–Z).
 - **[NSF CAREER Award](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503214)** — $400,000 - $500,000 over 5 years · Deadline: July (annually) · For: Faculty / PI
 - **[NSF CISE Research Initiation Initiative (CRII)](https://www.nsf.gov/funding/opportunities/crii-computer-information-science-engineering-research-initiation/504952/nsf23-576)** — Up to $175,000 over 24 months · Deadline: September (annually) · For: Faculty / PI, Postdocs / ECRs
 - **[NSF Graduate Research Fellowship Program (GRFP)](https://www.nsfgrfp.org/)** — $37,000/year stipend + $12,000 cost of education · Deadline: October (annually) · For: Students / PhD
+- **[NSF Pathways to Enable Secure Open-Source Ecosystems (PESOSE)](https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506)** — Up to $300,000 (Track 1) or $1,500,000 (Tracks 2 and 3) · Deadline: See solicitation NSF 26-506 · For: Faculty / PI, OSS maintainers
 - **[NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/education.jsp?fund_type=3)** — $69,000/year salary + $10,000 research · Deadline: Varies by program · For: Postdocs / ECRs
 
 ### NLnet Foundation
 
-- **[NLnet Foundation Grants](https://nlnet.nl/propose/)** — €5,000-€50,000 · Deadline: Rolling (8 calls per year) · For: OSS maintainers, Indie builders / microgrants
+- **[NLnet Foundation Grants](https://nlnet.nl/propose/)** — €5,000-€50,000 for a first grant · Deadline: Recurring open calls (see site for the next deadline) · For: OSS maintainers, Indie builders / microgrants
 
 ### NumFOCUS
 
-- **[NumFOCUS Small Development Grants](https://numfocus.org/programs/small-development-grants)** — $2,000-$10,000 · Deadline: Twice yearly · For: OSS maintainers
+- **[NumFOCUS Small Development Grants](https://numfocus.org/programs/small-development-grants)** — Up to $10,000 (NumFOCUS-sponsored or affiliated projects) · Deadline: Three cycles a year · For: OSS maintainers
 
 ### NVIDIA
 
@@ -521,7 +513,7 @@ All 182 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### O'Shaughnessy Ventures
 
-- **[O'Shaughnessy Fellowships](https://www.osv.llc/fellowships)** — $100,000 · Deadline: Rolling applications · For: Indie builders / microgrants, Students / PhD
+- **[O'Shaughnessy Fellowships](https://www.osvfellowship.com/)** — Up to $100,000 (equity-free) · Deadline: Annual application window · For: Indie builders / microgrants, Students / PhD
 
 ### OpenAI
 
@@ -532,6 +524,10 @@ All 182 curated grants, grouped by the 132 organizations that fund them (A–Z).
 ### OpenAI Foundation
 
 - **[OpenAI Foundation People-First AI Fund](https://openaifoundation.org/news/2026-people-first-ai-fund)** — $50M total; unrestricted grants up to 10% of org annual budget (up to ~$500K) · Deadline: Annual (2026 round closed Jul 15, 2026) · For: Indie builders / microgrants
+
+### OpenSats
+
+- **[OpenSats Grants](https://opensats.org/apply)** — Varies · Deadline: Open except in March, June, September and December · For: OSS maintainers, Indie builders / microgrants
 
 ### OTF
 
@@ -546,10 +542,14 @@ All 182 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### Python Software Foundation
 
-- **[Python Software Foundation Grants](https://www.python.org/psf/grants/)** — Typically $500-$5,000 · Deadline: Rolling applications · For: OSS maintainers
+- **[Python Software Foundation Grants](https://www.python.org/psf/grants/)** — Up to $2,000 (conferences) or $1,500 (workshops) · Deadline: Two funding rounds a year · For: OSS maintainers
 
 ## R
 {: #letter-r }
+
+### R Consortium
+
+- **[R Consortium ISC Grant Program](https://r-consortium.org/all-projects/callforproposals.html)** — Varies · Deadline: Periodic calls for proposals · For: OSS maintainers
 
 ### Research Grants Council of Hong Kong (RGC)
 
@@ -562,10 +562,6 @@ All 182 curated grants, grouped by the 132 organizations that fund them (A–Z).
 ### Royal Society Te Apārangi
 
 - **[Marsden Fund](https://www.royalsociety.org.nz/what-we-do/funds-and-opportunities/marsden)** — Fast-Start: NZ$120,000/year for 3 years; Standard: flexible, 3 years · Deadline: Annual round (EOIs typically early year); 2026 is the final round · For: Students / PhD, Postdocs / ECRs, Faculty / PI
-
-### Rust Foundation
-
-- **[Rust Foundation Grants](https://foundation.rust-lang.org/grants/)** — Variable · Deadline: Varies · For: OSS maintainers
 
 ## S
 {: #letter-s }
@@ -603,6 +599,10 @@ All 182 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 - **[Sony Research Award Program (Faculty Innovation & Focused Research Awards)](https://www.sony.com/en/SonyInfo/research-award-program/)** — Up to $100K (Faculty Innovation) / up to $150K (Focused Research) · Deadline: Annual (opens mid-July) · For: Faculty / PI
 
+### Sovereign Tech Agency
+
+- **[Sovereign Tech Fund](https://www.sovereign.tech/programs/fund)** — Projects costing more than €50,000 · Deadline: Rolling applications · For: OSS maintainers
+
 ### Survival and Flourishing Fund
 
 - **[Survival and Flourishing Fund (SFF) — S-Process Grant Round](https://survivalandflourishing.fund/2026/application)** — $20M-$40M distributed across all 2026 rounds · Deadline: Main round due Apr 22, 2026; Speculation Grants rolling · For: Faculty / PI, Indie builders / microgrants
@@ -625,7 +625,7 @@ All 182 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### Thiel Foundation
 
-- **[Thiel Fellowship](https://thielfellowship.org/)** — $100,000 over 2 years · Deadline: Typically summer · For: Students / PhD
+- **[Thiel Fellowship](https://thielfellowship.org/)** — $250,000 over 2 years · Deadline: Typically summer · For: Students / PhD
 
 ### Together AI
 
@@ -643,9 +643,9 @@ All 182 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 - **[UKRI Future Leaders Fellowships](https://www.ukri.org/opportunity/future-leaders-fellowships/)** — £1-1.5 million over 4-7 years · Deadline: Varies (typically biannual) · For: Postdocs / ECRs, Faculty / PI
 
-### Unitary Fund
+### Unitary Foundation
 
-- **[Unitary Fund Microgrants](https://unitary.fund/)** — $4,000 · Deadline: Rolling applications · For: OSS maintainers, Indie builders / microgrants
+- **[Unitary Foundation Microgrants](https://unitary.foundation/)** — $4,000 · Deadline: Rolling applications · For: OSS maintainers, Indie builders / microgrants
 
 ## V
 {: #letter-v }
@@ -661,6 +661,13 @@ All 182 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 - **[Wellcome Trust Career Development Awards](https://wellcome.org/grant-funding/schemes/career-development-awards)** — £1-2 million over 5 years · Deadline: Rolling · For: Postdocs / ECRs
 - **[Wellcome Trust Senior Research Fellowships](https://wellcome.org/grant-funding/schemes/senior-research-fellowships)** — Up to £3 million over 5-8 years · Deadline: Rolling · For: Faculty / PI
+
+## Z
+{: #letter-z }
+
+### Zerodha
+
+- **[FLOSS/fund](https://floss.fund/)** — Up to $100,000 per project per year (minimum $10,000) · Deadline: Rolling (apply by publishing a funding.json manifest) · For: OSS maintainers
 
 ---
 

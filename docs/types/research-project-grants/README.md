@@ -128,13 +128,6 @@ Research project grants support specific research questions and programs. Unlike
 - Domains: Math, physics, computer science, life sciences
 - Description: Support for outstanding theoretical scientists
 
-**[Fast Grants](https://fastgrants.org/)**
-- Amount: $10,000-$500,000
-- Deadline: Rolling (rapid decisions)
-- Audience: Researchers at any level
-- Domains: COVID, science (availability varies)
-- Description: Rapid funding for urgent science projects
-
 ---
 
 ## Grants by Career Stage

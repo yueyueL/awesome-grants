@@ -48,7 +48,7 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 
 ### Students / PhD
 
-**Graduate Fellowships (4 programs)**
+**Graduate Fellowships**
 - [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsfgrfp.org/) - $37,000/year stipend + $12,000 education costs (US)
 - [NIH F31 Predoctoral Fellowship](https://grants.nih.gov/funding/activity-codes/F31) - $25,000-$27,000 stipend + tuition (US)
 - [Marie Skłodowska-Curie Individual Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) - €5,000/month + mobility (EU/Global)
@@ -122,11 +122,11 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 - [GEM Fellowship](https://www.gemfellowship.org/gem-fellowship-program/) - $16K/year + full tuition for up to 5 years (Underrepresented minorities, engineering/science)
 - [Hertz Foundation Fellowship](https://hertzfoundation.org/) - Up to $250,000 over 5 years (U.S. citizens/PRs, 1.5% acceptance rate)
 
-**Summer Programs & Internships (2 programs)**
-- [Google Summer of Code](https://summerofcode.withgoogle.com/) - $1,500-$3,000 stipend for OSS contributions
+**Summer Programs & Internships**
+- [Google Summer of Code](https://summerofcode.withgoogle.com/) - $750-$6,600 stipend for OSS contributions (depends on project size and country)
 - [Outreachy](https://www.outreachy.org/) - $7,000 stipend for underrepresented groups in tech
 
-**Travel Grants (11 programs)**
+**Travel Grants**
 - [Microsoft Research India Travel Grants](https://cmtint.research.microsoft.com/User/Login?ReturnUrl=/TravelGrants/) - Up to $2,500 USD (Indian students, top-tier CS conferences)
 - [Google Conference and Travel Scholarships](https://buildyourfuture.withgoogle.com/scholarships/google-travel-scholarships/) - $1,000-$3,000 USD (Students in India, Africa, APAC regions)
 - [ACM India-IARCS Travel Grants](https://www.iarcs.org.in/activities/grants.php) - ₹60,000-₹1,00,000 INR (Students/faculty at Indian institutions)
@@ -139,9 +139,9 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 - [NBHM Travel Grant](https://nbhm.dae.gov.in/travel.html) - Partial/Full travel support (Mathematicians in India)
 - [IEEE WIE Travel Grants](https://wie.ieee.org/grants-scholarships/travel-grants/) - Varies (IEEE WIE members, women, any IEEE-sponsored conference)
 
-**Alternative Paths (2 programs)**
-- [Thiel Fellowship](https://thielfellowship.org/) - $100,000 over 2 years to pursue ideas outside traditional education
-- [1517 Fund](https://www.1517fund.com/) - Equity investment for young founders
+**Alternative Paths**
+- [Thiel Fellowship](https://thielfellowship.org/) - $250,000 over 2 years to pursue ideas outside traditional education
+- [1517 Fund Medici Project](https://www.1517fund.com/medici) - Grants of at least $1,000 for young makers in high school or college (North America)
 
 [📚 See all grants for Students/PhD →](./docs/audience/students/README.md)
 
@@ -149,20 +149,20 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 
 ### Postdocs / ECRs
 
-**Postdoctoral Fellowships (5 programs)**
+**Postdoctoral Fellowships**
 - [Marie Skłodowska-Curie Individual Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) - €5,000/month + mobility allowance (EU/Global)
 - [NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/education.jsp?fund_type=3) - $69,000/year + $10,000 research (US)
 - [EMBO Long-Term Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/) - ~€5,000/month + allowances (EU/Global, life sciences)
 - [Schmidt Science Fellows](https://schmidtsciencefellows.org/) - $100,000/year for 2 years (Global, interdisciplinary STEM)
 - [Canada Postdoctoral Research Award (CPRA)](https://www.nserc-crsng.gc.ca/Students-Etudiants/PD-NP/cpra-bprc_eng.asp) - CAD $70,000/year for 2 years (Canada, replaces Banting)
 
-**Transition to Independence (4 programs)**
+**Transition to Independence**
 - [NIH K99/R00 Pathway to Independence](https://www.niddk.nih.gov/research-funding/process/apply/funding-mechanisms/k-awards/k99-r00) - Up to $249,000 (K99) + $249,000/year (R00) (US)
 - [UKRI Future Leaders Fellowships](https://www.ukri.org/what-we-do/developing-people-and-skills/future-leaders-fellowships/) - £1-1.5 million over 4-7 years (UK)
 - [Royal Society University Research Fellowships](https://royalsociety.org/grants/university-research/) - Up to £1.87M over 8 years (UK, 3-8 years post-PhD)
 - [ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant) - €1.5 million over 5 years (EU, 2-7 years post-PhD)
 
-**Regional Programs (6 programs)**
+**Regional Programs**
 - [NASA Postdoctoral Program](https://npp.orau.org/) - $60,000-$80,000/year at NASA centers (US)
 - [Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship) - €2,670-€3,170/month (Germany)
 - [JSPS Postdoctoral Fellowship](https://www.jsps.go.jp/english/e-fellow/) - ¥362,000/month + research allowance (Japan)
@@ -176,17 +176,17 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 
 ### Faculty / PI
 
-**Early Career Awards (4 programs)**
+**Early Career Awards**
 - [NSF CAREER Award](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503214) - $400,000-$500,000 over 5 years (US)
 - [ERC Starting Grant](https://erc.europa.eu/funding/starting-grants) - €1.5 million over 5 years (EU, 2-7 years post-PhD)
 - [DOE Early Career Research Program](https://science.osti.gov/early-career) - $750,000 over 5 years (US, energy research)
 - [DARPA Young Faculty Award](https://www.darpa.mil/work-with-us/communities/academia/young-faculty-award) - $500,000 over 2 years (US)
 
-**Mid-Career Programs (2 programs)**
+**Mid-Career Programs**
 - [ERC Consolidator Grant](https://erc.europa.eu/funding/consolidator-grants) - €2 million over 5 years (EU, 7-12 years post-PhD)
 - [ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes) - A$1.1 million over 4 years (Australia)
 
-**Senior & Prestigious Awards (8 programs)**
+**Senior & Prestigious Awards**
 - [ERC Advanced Grant](https://erc.europa.eu/funding/advanced-grants) - €2.5 million over 5 years (EU)
 - [HHMI Investigators](https://www.hhmi.org/programs/investigators) - ~$9-11 million over 7 years (US, nomination-based)
 - [Sloan Research Fellowships](https://sloan.org/fellowships) - $75,000 over 2 years (US/Global, early career)
@@ -196,7 +196,7 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 - [Pew Biomedical Scholars](https://www.pewtrusts.org/en/projects/pew-biomedical-scholars) - $300,000 over 4 years (US, biomedical, nomination-based)
 - [Kavli Foundation Programs](https://www.kavlifoundation.org/) - Variable, major institute funding (Astrophysics, Nanoscience, Neuroscience, Theoretical Physics)
 
-**Research Project Grants (3 programs)**
+**Research Project Grants**
 - [NIH R01](https://grants.nih.gov/funding/activity-codes/R01) - Average ~$460,000/year (US, health-related research)
 - [ARC Discovery Projects](https://www.arc.gov.au/funding-research/discovery-linkage/discovery-program/discovery-projects) - $30,000-$500,000/year for up to 5 years (Australia)
 - [Horizon Europe Research & Innovation](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en) - €3-10 million typical (EU, collaborative projects)
@@ -207,27 +207,26 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 
 ### OSS Maintainers
 
-**Infrastructure & Security (3 programs)**
-- [Sovereign Tech Fund](https://www.sovereigntechfund.de/) - €50,000-€300,000 for critical open source infrastructure (Global)
-- [Open Source Security Foundation (OpenSSF)](https://openssf.org/) - Variable amounts for security improvements (Global)
-- [Core Infrastructure Initiative](https://www.coreinfrastructure.org/) - Support for critical OSS projects (Global)
+**Infrastructure & Security**
+- [Sovereign Tech Fund](https://www.sovereign.tech/programs/fund) - Commissions work costing more than €50,000 on critical open source infrastructure (Global)
+- [Alpha-Omega (OpenSSF)](https://alpha-omega.dev/grants/how-to-apply/) - Grants for security work on critical open source software; quarterly intake (Global)
+- [GitHub Secure Open Source Fund](https://github.com/open-source/github-secure-open-source-fund) - $10,000 per project, paid to maintainers invited into its security program; rolling applications (Global)
+- [NSF PESOSE](https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506) - Up to $300,000 (Track 1) or $1.5M (Tracks 2-3) to build secure, sustainable open source ecosystems (US organizations)
 
-**Development Grants (6 programs)**
-- [NLnet Foundation](https://nlnet.nl/propose/) - €5,000-€50,000, rolling calls (Global, 8 calls/year)
-- [Prototype Fund](https://prototypefund.de/en/) - €47,500 over 6 months (Germany, public interest tech)
-- [Mozilla Grants](https://foundation.mozilla.org/en/what-we-fund/) - $10,000-$50,000 for open internet projects (Global)
+**Development Grants**
+- [NLnet Foundation](https://nlnet.nl/propose/) - €5,000-€50,000 for a first grant; recurring open calls (Global)
+- [FLOSS/fund](https://floss.fund/) - $10,000-$100,000 a year for widely used free and open source projects (Global)
+- [Prototype Fund](https://prototypefund.de/en/) - Up to €47,500 per person (€95,000 per team) over 6 months (Germany, public interest tech)
+- [Mozilla Foundation Grants](https://www.mozillafoundation.org/en/what-we-do/grantmaking/) - Grants and fellowships; amounts vary by program (Global)
 - [Open Technology Fund](https://www.opentech.fund/) - $10,000-$900,000 for internet freedom tools (Global)
-- [CZI Essential OSS for Science](https://chanzuckerberg.com/science/) - $50,000-$250,000 for scientific computing tools (Global)
-- [Protocol Labs Grants](https://research.protocol.ai/outreach/) - $5,000-$200,000 per RFP (Distributed systems, IPFS, Filecoin)
 
-**Community & Ecosystem (7 programs)**
+**Community & Ecosystem**
 - [GitHub Sponsors](https://github.com/sponsors) - Community-funded support (Global)
-- [GitHub Accelerator](https://accelerator.github.com/) - $40,000 + $350,000 Azure/OpenAI credits (10-week program)
-- [Sequoia Capital OSS Fellowship](https://www.sequoiacap.com/oss/) - $100,000 equity-free for 12 months (Global)
-- [NumFOCUS Small Development Grants](https://numfocus.org/programs/small-development-grants) - $2,000-$10,000 for scientific computing (Global)
-- [Python Software Foundation Grants](https://www.python.org/psf/grants/) - $500-$5,000 for Python projects (Global)
-- [Rust Foundation Grants](https://foundation.rust-lang.org/grants/) - Support for Rust ecosystem (Global)
-- [Google Season of Docs](https://developers.google.com/season-of-docs) - Project-based funding for documentation (Global)
+- [Sequoia Capital OSS Fellowship](https://www.sequoiacap.com/oss/) - Equity-free support covering living expenses for 6-12 months (Global)
+- [NumFOCUS Small Development Grants](https://numfocus.org/programs/small-development-grants) - Up to $10,000 for NumFOCUS-sponsored and affiliated projects (Global)
+- [Python Software Foundation Grants](https://www.python.org/psf/grants/) - Up to $2,000 for Python conferences or $1,500 for workshops; two rounds a year (Global)
+- [R Consortium ISC Grants](https://r-consortium.org/all-projects/callforproposals.html) - Funds projects that strengthen the R ecosystem; periodic calls (Global)
+- [OpenSats](https://opensats.org/apply) - Grants for Bitcoin, Nostr and related open source work; closed in March, June, September and December (Global)
 
 [📚 See all grants for OSS Maintainers →](./docs/audience/oss/README.md)
 
@@ -235,23 +234,21 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 
 ### Indie Builders / Microgrants
 
-**Microgrants (6 programs)**
-- [Emergent Ventures](https://www.mercatus.org/emergent-ventures) - $1,000-$50,000 (median $15-20K) for moonshot ideas (Global, rolling)
+**Microgrants**
+- [Emergent Ventures](https://www.mercatus.org/emergent-ventures) - Project-specific grants for ambitious ideas (Global, rolling)
 - [Awesome Foundation](https://www.awesomefoundation.org/) - $1,000 monthly microgrants (Global, by chapter)
-- [AI Grant](https://aigrant.org/) - $2,500-$5,000 for AI projects (Global)
-- [Unitary Fund](https://unitary.fund/) - $4,000 for quantum tech OSS (Global)
+- [AI Grant](https://aigrant.org/) - $5,000-$50,000 grants for open source AI projects (Global)
+- [Unitary Foundation](https://unitary.foundation/) - $4,000 microgrants for quantum technology projects (Global)
 - [OpenAI Researcher Access Program](https://openai.smapply.org/prog/openai_researcher_access_program/) - Up to $1,000 API credits (Quarterly reviews)
-- [Long-Term Future Fund](https://funds.effectivealtruism.org/funds/far-future) - $10K-$100K+ for AI safety/alignment (~19% acceptance rate)
+- [Transformative AI Fund (EA Funds)](https://funds.effectivealtruism.org/funds/transformative-ai) - Typically $10K-$150K for work on reducing catastrophic risks from advanced AI (always open)
 
-**Fellowships (3 programs)**
-- [O'Shaughnessy Fellowships](https://www.osv.llc/fellowships) - $100,000 for breakthrough ideas (Global)
-- [1517 Fund - Medici Project](https://www.1517fund.com/medici) - Minimum $1,000 grant for young makers (High school/college students)
+**Fellowships**
+- [O'Shaughnessy Fellowships](https://www.osvfellowship.com/) - Up to $100,000 equity-free for a one-year fellowship (Global)
+- [1517 Fund - Medici Project](https://www.1517fund.com/medici) - Minimum $1,000 grant for young makers in high school or college (North America)
 - [Anthropic Fellows Program](https://alignment.anthropic.com/2024/anthropic-fellows-program/) - $2,100/week stipend + ~$10,000/month research budget (6-month AI safety program)
 
-**Domain-Specific (3 programs)**
-- [Fast Grants](https://fastgrants.org/) - $10,000-$500,000 with rapid decisions (Global, varies by availability)
-- [FUTO Grants](https://futo.org/) - Support for people-controlled technology (Global)
-- [Gates Grand Challenges - AI Use](https://gcgh.grandchallenges.org/) - Up to $100,000 for 3-month projects (LMIC priority)
+**Domain-Specific**
+- [FUTO Grants](https://futo.tech/grants) - $1,000-$5,000 microgrants, plus larger grants for established open source projects (Global)
 
 [📚 See all grants for Indie Builders →](./docs/audience/indie/README.md)
 
@@ -286,7 +283,7 @@ Support for underrepresented researchers across all career stages - from high sc
 
 ### Researchers with Disabilities
 
-**Federal Supplements (2 programs)**
+**Federal Supplements**
 - [NIH Research Supplements to Promote Diversity](https://grants.nih.gov/grants/guide/pa-files/PA-23-189.html) - Variable (accommodations for active NIH grants)
 - [NSF FASED (Facilitation Awards)](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5482) - Variable (assistive technology, accommodations)
 
@@ -301,7 +298,7 @@ Support for underrepresented researchers across all career stages - from high sc
 
 ### First-Generation & Low-Income Scholars
 
-**High School to College (3 programs)**
+**High School to College**
 - [The Gates Scholarship](https://www.thegatesscholarship.org/) - Full cost of attendance (300 scholars annually)
 - [Dell Scholars Program](https://www.dellscholars.org/) - $20,000 + laptop + textbook credits (500 scholars/year)
 - [Horatio Alger Scholarships](https://scholars.horatioalger.org/) - $25,000 National / $10,000 State (105 National + state awards)
@@ -327,8 +324,8 @@ Support for underrepresented researchers across all career stages - from high sc
 - Schmidt Science Fellows ($100,000/year for 2 years)
 - GitHub Sponsors (community-funded)
 - NLnet Foundation (€5,000-€50,000)
-- Mozilla Grants ($10,000-$50,000)
-- Emergent Ventures ($1,000-$100,000)
+- Mozilla Foundation (grants and fellowships)
+- Emergent Ventures (project-specific amounts)
 
 [📚 See all global grants →](./docs/regions/global/README.md)
 
@@ -377,7 +374,7 @@ Support for underrepresented researchers across all career stages - from high sc
 
 **Germany**
 - [Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship) - €2,670-€3,170/month
-- [Prototype Fund](https://prototypefund.de/en/) - €47,500 over 6 months
+- [Prototype Fund](https://prototypefund.de/en/) - Up to €47,500 per person (€95,000 per team) over 6 months
 
 [📚 See all European grants →](./docs/regions/eu/README.md)
 
@@ -433,18 +430,18 @@ Funding for specific research projects and teams
 ### OSS Grants
 Support for open source software
 - Infrastructure funding (Sovereign Tech Fund)
-- Development grants (NLnet, Mozilla)
-- Security initiatives (OpenSSF)
-- Ecosystem support (Python, Rust foundations)
+- Development grants (NLnet, FLOSS/fund)
+- Security work (Alpha-Omega, GitHub Secure Open Source Fund)
+- Ecosystem support (Python Software Foundation, NumFOCUS)
 
 [📚 View all OSS grants →](./docs/types/README.md#oss-grants)
 
 ### Microgrants
 Smaller awards (<$50,000) for early-stage projects
-- Emergent Ventures ($1,000-$50,000)
+- Emergent Ventures (project-specific amounts)
 - Awesome Foundation ($1,000)
-- AI Grant ($2,500-$5,000)
-- Unitary Fund ($4,000)
+- AI Grant ($5,000-$50,000)
+- Unitary Foundation ($4,000)
 
 [📚 View all microgrants →](./docs/types/README.md#microgrants)
 
@@ -500,8 +497,8 @@ Statistics, data science, applied math
 
 ### Open Tech / OSS / Internet
 Open source, web, digital rights, infrastructure
-- Infrastructure: Sovereign Tech Fund, OpenSSF
-- Development: NLnet, Prototype Fund, Mozilla
+- Infrastructure: Sovereign Tech Fund, Alpha-Omega
+- Development: NLnet, Prototype Fund, FLOSS/fund
 - Community: GitHub Sponsors, NumFOCUS
 
 [📚 View all open tech grants →](./docs/domains/open-tech-oss/README.md)
@@ -573,10 +570,10 @@ A hand-picked directory from our curated dataset, organized by funding organizat
 | [Marie Skłodowska-Curie Individual Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) | €5,000/month + mobility allowance | Postdocs / ECRs |
 | [MSCA Doctoral Networks](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks) | ~€3-4M per network; €593M total for 2026 call | Students / PhD, Faculty / PI |
 | [NWO Talent Programme (Veni, Vidi, Vici)](https://www.nwo.nl/en/researchprogrammes/nwo-talent-programme) | Veni up to €320K (3 yrs); Vidi up to €850K (5 yrs); Vici up to €1.5M (5 yrs) | Postdocs / ECRs, Faculty / PI |
-| [Prototype Fund (Germany)](https://prototypefund.de/en/) | €47,500 over 6 months | OSS maintainers, Indie builders / microgrants |
+| [Prototype Fund (Germany)](https://prototypefund.de/en/) | Up to €47,500 per person (€95,000 per team) | OSS maintainers, Indie builders / microgrants |
 | [SNSF Ambizione](https://www.snf.ch/en/N18L3oGWomTSSGkF/funding/careers/ambizione) | Salary + up to CHF 250,000 project funds over 4 years | Postdocs / ECRs |
 | [SNSF Starting Grants](https://www.snf.ch/en/w728UqT1Yw256Mz2/funding/careers/snsf-starting-grants) | Up to CHF 1M project funds + salary over 5 years | Postdocs / ECRs, Faculty / PI |
-| [Sovereign Tech Fund](https://www.sovereigntechfund.de/) | Variable (€50,000-€300,000 typical) | OSS maintainers |
+| [Sovereign Tech Fund](https://www.sovereign.tech/programs/fund) | Projects costing more than €50,000 | OSS maintainers |
 | [Wallenberg Academy Fellows](https://kaw.wallenberg.org/en/wallenberg-academy-fellows) | SEK 5-15.6M over 5 years | Postdocs / ECRs, Faculty / PI |
 
 ### 🇬🇧 UK Programs
@@ -636,33 +633,34 @@ A hand-picked directory from our curated dataset, organized by funding organizat
 
 | Grant Name | Amount | Audience |
 |------------|--------|----------|
-| [Core Infrastructure Initiative](https://www.coreinfrastructure.org/) | Variable | OSS maintainers |
-| [FUTO Grants](https://futo.org/) | Variable | OSS maintainers, Indie builders / microgrants |
+| [Alpha-Omega (OpenSSF)](https://alpha-omega.dev/grants/how-to-apply/) | Variable | OSS maintainers |
+| [FLOSS/fund](https://floss.fund/) | $10,000-$100,000 a year | OSS maintainers |
+| [FUTO Grants](https://futo.tech/grants) | $1,000-$5,000 microgrants; larger grants for established projects | OSS maintainers, Indie builders / microgrants |
+| [GitHub Secure Open Source Fund](https://github.com/open-source/github-secure-open-source-fund) | $10,000 per project | OSS maintainers |
 | [GitHub Sponsors](https://github.com/sponsors) | Variable (community-funded) | OSS maintainers, Indie builders / microgrants |
 | [Google DeepMind Academic Fellowship Programme](https://deepmind.google/education/) | Salary + research funding via host university (undisclosed) | Postdocs / ECRs |
-| [Google Season of Docs](https://developers.google.com/season-of-docs) | Variable (project-based) | OSS maintainers |
-| [Google Summer of Code](https://summerofcode.withgoogle.com/) | $1,500-$3,000 (stipends) | Students / PhD |
-| [Mozilla Grants](https://foundation.mozilla.org/en/what-we-fund/) | $10,000-$50,000 (Common Awards) | OSS maintainers, Indie builders / microgrants |
+| [Google Summer of Code](https://summerofcode.withgoogle.com/) | $750-$6,600 (stipends) | Students / PhD |
+| [Mozilla Foundation Grants](https://www.mozillafoundation.org/en/what-we-do/grantmaking/) | Varies by program | OSS maintainers, Indie builders / microgrants |
 | [NLnet Foundation Grants](https://nlnet.nl/propose/) | €5,000-€50,000 | OSS maintainers, Indie builders / microgrants |
-| [NumFOCUS Small Development Grants](https://numfocus.org/programs/small-development-grants) | $2,000-$10,000 | OSS maintainers |
-| [Open Source Security Foundation (OpenSSF)](https://openssf.org/) | Variable | OSS maintainers |
+| [NSF Pathways to Enable Secure Open-Source Ecosystems (PESOSE)](https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506) | Up to $300,000 (Track 1) or $1,500,000 (Tracks 2-3) | Faculty / PI, OSS maintainers |
+| [NumFOCUS Small Development Grants](https://numfocus.org/programs/small-development-grants) | Up to $10,000 (NumFOCUS projects) | OSS maintainers |
 | [Open Technology Fund](https://www.opentech.fund/) | Variable (typically $10,000-$900,000) | OSS maintainers, Indie builders / microgrants |
+| [OpenSats Grants](https://opensats.org/apply) | Varies | OSS maintainers, Indie builders / microgrants |
 | [Outreachy Internships](https://www.outreachy.org/) | $7,000 stipend | Students / PhD |
-| [Python Software Foundation Grants](https://www.python.org/psf/grants/) | Typically $500-$5,000 | OSS maintainers |
-| [Rust Foundation Grants](https://foundation.rust-lang.org/grants/) | Variable | OSS maintainers |
+| [Python Software Foundation Grants](https://www.python.org/psf/grants/) | Up to $2,000 (conferences), $1,500 (workshops) | OSS maintainers |
+| [R Consortium ISC Grant Program](https://r-consortium.org/all-projects/callforproposals.html) | Varies | OSS maintainers |
 
 ### 🚀 Microgrants & Indie
 
 | Grant Name | Amount | Audience |
 |------------|--------|----------|
-| [1517 Fund](https://www.1517fund.com/) | Variable (equity investment) | Students / PhD, Indie builders / microgrants |
-| [AI Grant](https://aigrant.org/) | $2,500-$5,000 | Indie builders / microgrants, Students / PhD |
+| [1517 Fund Medici Project](https://www.1517fund.com/medici) | Minimum $1,000 grant | Students / PhD, Indie builders / microgrants |
+| [AI Grant](https://aigrant.org/) | $5,000-$50,000 (open source projects) | Indie builders / microgrants, Students / PhD |
 | [Awesome Foundation Microgrants](https://www.awesomefoundation.org/) | $1,000 | Indie builders / microgrants |
-| [Fast Grants](https://fastgrants.org/) | $10,000-$500,000 | Faculty / PI, Postdocs / ECRs, Indie builders / microgrants |
-| [Emergent Ventures](https://www.mercatus.org/emergent-ventures) | $1,000-$100,000 | Indie builders / microgrants, Students / PhD |
-| [O'Shaughnessy Fellowships](https://www.osv.llc/fellowships) | $100,000 | Indie builders / microgrants, Students / PhD |
-| [Thiel Fellowship](https://thielfellowship.org/) | $100,000 over 2 years | Students / PhD |
-| [Unitary Fund Microgrants](https://unitary.fund/) | $4,000 | OSS maintainers, Indie builders / microgrants |
+| [Emergent Ventures](https://www.mercatus.org/emergent-ventures) | Project-specific (no typical range) | Indie builders / microgrants, Students / PhD |
+| [O'Shaughnessy Fellowships](https://www.osvfellowship.com/) | Up to $100,000 (equity-free) | Indie builders / microgrants, Students / PhD |
+| [Thiel Fellowship](https://thielfellowship.org/) | $250,000 over 2 years | Students / PhD |
+| [Unitary Foundation Microgrants](https://unitary.foundation/) | $4,000 | OSS maintainers, Indie builders / microgrants |
 
 ### 📚 Other
 
@@ -920,7 +918,7 @@ A fast-growing set of fellowships, research awards, and free compute/API credits
 | [Safeguarded AI](https://aria.org.uk/opportunity-spaces/mathematics-for-safe-ai/safeguarded-ai/funding) | ARIA (UK) | Up to £3.5M per team |
 | [MATS (ML Alignment & Theory Scholars)](https://www.matsprogram.org/) | MATS Research | ~$12.5K stipend + housing / compute |
 | [Survival and Flourishing Fund](https://survivalandflourishing.fund/2026/application) | SFF | $20M–$40M distributed across 2026 rounds |
-| [Long-Term Future Fund](https://funds.effectivealtruism.org/funds/far-future) | EA Funds | Typically $5K–$200K |
+| [Transformative AI Fund (EA Funds)](https://funds.effectivealtruism.org/funds/transformative-ai) | EA Funds | Typically $10K–$150K |
 | [OpenAI Safety Fellowship](https://openai.com/index/introducing-openai-safety-fellowship/) | OpenAI | Monthly stipend + compute + mentorship |
 | [Bloomberg Data Science Ph.D. Fellowship](https://www.bloomberg.com/company/values/tech-at-bloomberg/data-science/academic-engagement-programs/data-science-ph-d-fellowship/) | Bloomberg | Full tuition + $45K stipend |
 | [Sony Research Award Program](https://www.sony.com/en/SonyInfo/research-award-program/) | Sony | Up to $100K–$150K per award |

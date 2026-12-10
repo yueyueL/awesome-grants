@@ -32,14 +32,6 @@ Postdoctoral program for STEM PhDs to pivot to new fields
 
 Recognition and support for women scientists
 
-### [Fast Grants](https://fastgrants.org/)
-
-**Organization**: Fast Grants | **Amount**: $10,000-$500,000 | **Deadline**: Rolling (rapid decisions)
-
-**Domains**: Life Sciences & Biomedicine
-
-Rapid funding for COVID and science projects (varies by availability)
-
 ### [Chan Zuckerberg Initiative - Science](https://chanzuckerberg.com/science/)
 
 **Organization**: Chan Zuckerberg Initiative | **Amount**: Variable (typically millions) | **Deadline**: Varies by program

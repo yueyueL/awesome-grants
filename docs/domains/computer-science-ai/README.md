@@ -50,7 +50,7 @@ NSF CAREER, DARPA YFA, ERC Starting/Consolidator/Advanced, DOE Early Career, Cha
 
 ### OSS Grants
 
-Sovereign Tech Fund, NLnet, Mozilla, GitHub Sponsors, Prototype Fund, Rust Foundation, OpenSSF, Core Infrastructure, FUTO
+Sovereign Tech Fund, NLnet, Mozilla Foundation, GitHub Sponsors, Prototype Fund, Alpha-Omega, FLOSS/fund, FUTO
 
 ### Microgrants
 

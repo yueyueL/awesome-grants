@@ -135,7 +135,7 @@ These grants accept applications year-round or have multiple submission windows:
 
 | Grant | Organization | Amount | Notes |
 |-------|--------------|--------|-------|
-| [Mozilla Grants](https://foundation.mozilla.org/en/what-we-fund/) | Mozilla Foundation | $10,000-$50,000 | Rolling applications |
+| [Mozilla Foundation Grants](https://www.mozillafoundation.org/en/what-we-do/grantmaking/) | Mozilla Foundation | Varies by program | Varies by program |
 | [NLnet Foundation](https://nlnet.nl/propose/) | NLnet Foundation | €5,000-€50,000 | Multiple rounds annually |
 | [Chan Zuckerberg Initiative](https://chanzuckerberg.com/science/) | CZI | Variable | RFP-based |
 | [GitHub Sponsors](https://github.com/sponsors) | GitHub | Variable | Continuous |
@@ -145,9 +145,9 @@ These grants accept applications year-round or have multiple submission windows:
 
 | Grant | Focus | Amount | Deadline Style |
 |-------|-------|--------|----------------|
-| Sovereign Tech Fund | Critical OSS infrastructure | €50,000-€300,000 | Application rounds |
-| NLnet | Internet technologies | €5,000-€50,000 | Continuous |
-| Mozilla MOSS | Open source projects | $10,000-$250,000 | RFP-based |
+| Sovereign Tech Fund | Critical OSS infrastructure | Projects over €50,000 | See website |
+| NLnet | Internet technologies | €5,000-€50,000 | Recurring open calls |
+| FLOSS/fund | Widely used FOSS projects | $10,000-$100,000 a year | Reviewed quarterly |
 
 ---
 

@@ -43,7 +43,7 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 - Description: Individual predoctoral fellowship for biomedical research
 
 **[Thiel Fellowship](https://thielfellowship.org/)**
-- Amount: $100,000 over 2 years
+- Amount: $250,000 over 2 years
 - Deadline: Typically summer
 - Region: Global
 - Domains: All fields
@@ -221,9 +221,9 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 - Domains: Biomedical science
 - Description: For exceptional researchers with independent track record
 
-**[O'Shaughnessy Fellowships](https://www.osv.llc/fellowships)**
-- Amount: $100,000
-- Deadline: Rolling applications
+**[O'Shaughnessy Fellowships](https://www.osvfellowship.com/)**
+- Amount: Up to $100,000 (equity-free)
+- Deadline: Annual application window
 - Region: Global
 - Domains: All fields
 - Description: For ambitious individuals working on breakthrough ideas

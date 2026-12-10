@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-10T07:57:13+00:00",
-  "total_grants": 182,
+  "total_grants": 183,
   "grants": [
     {
       "name": "NSF Graduate Research Fellowship Program (GRFP)",
@@ -933,9 +933,9 @@
     },
     {
       "name": "Sovereign Tech Fund",
-      "organization": "German Federal Government",
-      "url": "https://www.sovereigntechfund.de/",
-      "amount": "Variable (€50,000-€300,000 typical)",
+      "organization": "Sovereign Tech Agency",
+      "url": "https://www.sovereign.tech/programs/fund",
+      "amount": "Projects costing more than €50,000",
       "audience": [
         "OSS maintainers"
       ],
@@ -950,13 +950,13 @@
         "Computer Science & AI"
       ],
       "deadline": "Rolling applications",
-      "description": "Funding for critical open source infrastructure and technologies"
+      "description": "Commissions maintenance and security work on critical open source infrastructure; the estimated cost must exceed €50,000."
     },
     {
-      "name": "Mozilla Grants",
+      "name": "Mozilla Foundation Grants",
       "organization": "Mozilla Foundation",
-      "url": "https://foundation.mozilla.org/en/what-we-fund/",
-      "amount": "$10,000-$50,000 (Common Awards)",
+      "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/",
+      "amount": "Varies by program",
       "audience": [
         "OSS maintainers",
         "Indie builders / microgrants"
@@ -973,12 +973,12 @@
         "Computer Science & AI"
       ],
       "deadline": "Varies by program",
-      "description": "Support for open internet and privacy projects"
+      "description": "Grants and fellowships from the Mozilla Foundation; check the grantmaking page for open calls."
     },
     {
-      "name": "Open Source Security Foundation (OpenSSF)",
+      "name": "Alpha-Omega (OpenSSF)",
       "organization": "Linux Foundation",
-      "url": "https://openssf.org/",
+      "url": "https://alpha-omega.dev/grants/how-to-apply/",
       "amount": "Variable",
       "audience": [
         "OSS maintainers"
@@ -993,14 +993,14 @@
         "Open Tech / OSS / Internet",
         "Computer Science & AI"
       ],
-      "deadline": "Varies by initiative",
-      "description": "Improving security of open source software"
+      "deadline": "Quarterly intake",
+      "description": "Funds security improvements in critical open source software."
     },
     {
       "name": "NLnet Foundation Grants",
       "organization": "NLnet Foundation",
       "url": "https://nlnet.nl/propose/",
-      "amount": "€5,000-€50,000",
+      "amount": "€5,000-€50,000 for a first grant",
       "audience": [
         "OSS maintainers",
         "Indie builders / microgrants"
@@ -1014,14 +1014,14 @@
       "domains": [
         "Open Tech / OSS / Internet"
       ],
-      "deadline": "Rolling (8 calls per year)",
+      "deadline": "Recurring open calls (see site for the next deadline)",
       "description": "Supporting open source projects contributing to open internet"
     },
     {
       "name": "Prototype Fund (Germany)",
       "organization": "German Federal Ministry of Education and Research",
       "url": "https://prototypefund.de/en/",
-      "amount": "€47,500 over 6 months",
+      "amount": "Up to €47,500 per person (€95,000 per team) over 6 months",
       "audience": [
         "OSS maintainers",
         "Indie builders / microgrants"
@@ -1036,14 +1036,14 @@
         "Open Tech / OSS / Internet",
         "Computer Science & AI"
       ],
-      "deadline": "Twice yearly",
+      "deadline": "Funding rounds announced on the website",
       "description": "Funding for public interest technology projects"
     },
     {
       "name": "Google Summer of Code",
       "organization": "Google",
       "url": "https://summerofcode.withgoogle.com/",
-      "amount": "$1,500-$3,000 (stipends)",
+      "amount": "$750-$6,600 (stipends)",
       "audience": [
         "Students / PhD"
       ],
@@ -1059,26 +1059,6 @@
       ],
       "deadline": "March-April (annually)",
       "description": "Summer program for students contributing to open source"
-    },
-    {
-      "name": "Google Season of Docs",
-      "organization": "Google",
-      "url": "https://developers.google.com/season-of-docs",
-      "amount": "Variable (project-based)",
-      "audience": [
-        "OSS maintainers"
-      ],
-      "region": [
-        "Global"
-      ],
-      "type": [
-        "OSS Grants"
-      ],
-      "domains": [
-        "Open Tech / OSS / Internet"
-      ],
-      "deadline": "Varies annually",
-      "description": "Supporting technical writers and documentation for open source"
     },
     {
       "name": "Outreachy Internships",
@@ -1105,7 +1085,7 @@
       "name": "NumFOCUS Small Development Grants",
       "organization": "NumFOCUS",
       "url": "https://numfocus.org/programs/small-development-grants",
-      "amount": "$2,000-$10,000",
+      "amount": "Up to $10,000 (NumFOCUS-sponsored or affiliated projects)",
       "audience": [
         "OSS maintainers"
       ],
@@ -1121,7 +1101,7 @@
         "Computer Science & AI",
         "Data & Math"
       ],
-      "deadline": "Twice yearly",
+      "deadline": "Three cycles a year",
       "description": "For scientific computing open source projects"
     },
     {
@@ -1149,7 +1129,7 @@
       "name": "Python Software Foundation Grants",
       "organization": "Python Software Foundation",
       "url": "https://www.python.org/psf/grants/",
-      "amount": "Typically $500-$5,000",
+      "amount": "Up to $2,000 (conferences) or $1,500 (workshops)",
       "audience": [
         "OSS maintainers"
       ],
@@ -1163,79 +1143,14 @@
         "Open Tech / OSS / Internet",
         "Computer Science & AI"
       ],
-      "deadline": "Rolling applications",
+      "deadline": "Two funding rounds a year",
       "description": "Support for Python community projects and events"
-    },
-    {
-      "name": "Rust Foundation Grants",
-      "organization": "Rust Foundation",
-      "url": "https://foundation.rust-lang.org/grants/",
-      "amount": "Variable",
-      "audience": [
-        "OSS maintainers"
-      ],
-      "region": [
-        "Global"
-      ],
-      "type": [
-        "OSS Grants"
-      ],
-      "domains": [
-        "Open Tech / OSS / Internet",
-        "Computer Science & AI"
-      ],
-      "deadline": "Varies",
-      "description": "Supporting the Rust programming language ecosystem"
-    },
-    {
-      "name": "Core Infrastructure Initiative",
-      "organization": "Linux Foundation",
-      "url": "https://www.coreinfrastructure.org/",
-      "amount": "Variable",
-      "audience": [
-        "OSS maintainers"
-      ],
-      "region": [
-        "Global"
-      ],
-      "type": [
-        "OSS Grants"
-      ],
-      "domains": [
-        "Open Tech / OSS / Internet",
-        "Computer Science & AI"
-      ],
-      "deadline": "Rolling",
-      "description": "Funding critical open source infrastructure projects"
-    },
-    {
-      "name": "Fast Grants",
-      "organization": "Fast Grants",
-      "url": "https://fastgrants.org/",
-      "amount": "$10,000-$500,000",
-      "audience": [
-        "Faculty / PI",
-        "Postdocs / ECRs",
-        "Indie builders / microgrants"
-      ],
-      "region": [
-        "Global"
-      ],
-      "type": [
-        "Microgrants",
-        "Research Project Grants"
-      ],
-      "domains": [
-        "Life Sciences & Biomedicine"
-      ],
-      "deadline": "Rolling (rapid decisions)",
-      "description": "Rapid funding for COVID and science projects (varies by availability)"
     },
     {
       "name": "Emergent Ventures",
       "organization": "Mercatus Center",
       "url": "https://www.mercatus.org/emergent-ventures",
-      "amount": "$1,000-$100,000",
+      "amount": "Project-specific (no typical range)",
       "audience": [
         "Indie builders / microgrants",
         "Students / PhD"
@@ -1255,16 +1170,16 @@
       "description": "Supporting innovative ideas and moonshot projects"
     },
     {
-      "name": "1517 Fund",
+      "name": "1517 Fund Medici Project",
       "organization": "1517 Fund",
-      "url": "https://www.1517fund.com/",
-      "amount": "Variable (equity investment)",
+      "url": "https://www.1517fund.com/medici",
+      "amount": "Minimum $1,000 grant",
       "audience": [
         "Students / PhD",
         "Indie builders / microgrants"
       ],
       "region": [
-        "Global"
+        "US"
       ],
       "type": [
         "Microgrants"
@@ -1275,13 +1190,13 @@
         "Open Tech / OSS / Internet"
       ],
       "deadline": "Rolling applications",
-      "description": "Supporting young founders dropping out to build companies"
+      "description": "Grants of at least $1,000 for young makers in high school or college (North America)."
     },
     {
       "name": "Thiel Fellowship",
       "organization": "Thiel Foundation",
       "url": "https://thielfellowship.org/",
-      "amount": "$100,000 over 2 years",
+      "amount": "$250,000 over 2 years",
       "audience": [
         "Students / PhD"
       ],
@@ -1302,8 +1217,8 @@
     {
       "name": "O'Shaughnessy Fellowships",
       "organization": "O'Shaughnessy Ventures",
-      "url": "https://www.osv.llc/fellowships",
-      "amount": "$100,000",
+      "url": "https://www.osvfellowship.com/",
+      "amount": "Up to $100,000 (equity-free)",
       "audience": [
         "Indie builders / microgrants",
         "Students / PhD"
@@ -1318,14 +1233,14 @@
         "Computer Science & AI",
         "Open Tech / OSS / Internet"
       ],
-      "deadline": "Rolling applications",
+      "deadline": "Annual application window",
       "description": "For ambitious individuals working on breakthrough ideas"
     },
     {
       "name": "AI Grant",
       "organization": "AI Grant",
       "url": "https://aigrant.org/",
-      "amount": "$2,500-$5,000",
+      "amount": "$5,000-$50,000 (open source projects)",
       "audience": [
         "Indie builders / microgrants",
         "Students / PhD"
@@ -1340,7 +1255,7 @@
         "Computer Science & AI"
       ],
       "deadline": "Varies",
-      "description": "Supporting AI researchers and builders"
+      "description": "Grants for open source AI projects, no strings attached."
     },
     {
       "name": "ACM SIGCHI Development Fund",
@@ -1384,9 +1299,9 @@
       "description": "Travel support for programming languages conferences"
     },
     {
-      "name": "Unitary Fund Microgrants",
-      "organization": "Unitary Fund",
-      "url": "https://unitary.fund/",
+      "name": "Unitary Foundation Microgrants",
+      "organization": "Unitary Foundation",
+      "url": "https://unitary.foundation/",
       "amount": "$4,000",
       "audience": [
         "OSS maintainers",
@@ -1454,8 +1369,8 @@
     {
       "name": "FUTO Grants",
       "organization": "FUTO",
-      "url": "https://futo.org/",
-      "amount": "Variable",
+      "url": "https://futo.tech/grants",
+      "amount": "$1,000-$5,000 microgrants; larger grants for established projects",
       "audience": [
         "OSS maintainers",
         "Indie builders / microgrants"
@@ -1471,7 +1386,7 @@
         "Computer Science & AI"
       ],
       "deadline": "Rolling",
-      "description": "Supporting people-controlled technology"
+      "description": "Microgrants for small or early-stage projects and larger grants for established open source projects and nonprofits."
     },
     {
       "name": "SIGGRAPH Conference Grants",
@@ -3550,10 +3465,10 @@
       "description": "Open RFP funding technical AI safety research across interpretability, adversarial robustness, dangerous-capability evaluations and misbehavior detection from the largest private AI-safety funder"
     },
     {
-      "name": "Long-Term Future Fund (EA Funds)",
+      "name": "Transformative AI Fund (EA Funds)",
       "organization": "Effective Altruism Funds",
-      "url": "https://funds.effectivealtruism.org/funds/far-future",
-      "amount": "Typically $5K-$200K (range $1K to $500K+)",
+      "url": "https://funds.effectivealtruism.org/funds/transformative-ai",
+      "amount": "Typically $10K-$150K (rarely above $300K)",
       "audience": [
         "Students / PhD",
         "Postdocs / ECRs",
@@ -3569,8 +3484,8 @@
         "Computer Science & AI",
         "Data & Math"
       ],
-      "deadline": "Rolling",
-      "description": "Rolling grants for individuals and small teams reducing existential risk from AI, including independent research, upskilling and organizational seed funding"
+      "deadline": "Always open",
+      "description": "Early-stage grants to individuals and organizations working on transformative AI, with a focus on reducing catastrophic risks from advanced AI. Replaced the Long-Term Future Fund."
     },
     {
       "name": "Survival and Flourishing Fund (SFF) — S-Process Grant Round",
@@ -4090,6 +4005,113 @@
       ],
       "deadline": "Rolling (cohorts)",
       "description": "Six-month cohort program giving early-stage AI startups (pre-seed to Series A) platform credits and mentorship with no equity taken"
+    },
+    {
+      "name": "FLOSS/fund",
+      "organization": "Zerodha",
+      "url": "https://floss.fund/",
+      "amount": "Up to $100,000 per project per year (minimum $10,000)",
+      "audience": [
+        "OSS maintainers"
+      ],
+      "region": [
+        "Global"
+      ],
+      "type": [
+        "OSS Grants"
+      ],
+      "domains": [
+        "Open Tech / OSS / Internet",
+        "Computer Science & AI"
+      ],
+      "deadline": "Rolling (apply by publishing a funding.json manifest)",
+      "description": "Funding for widely used free and open source projects worldwide."
+    },
+    {
+      "name": "GitHub Secure Open Source Fund",
+      "organization": "GitHub",
+      "url": "https://github.com/open-source/github-secure-open-source-fund",
+      "amount": "$10,000 per project, paid in tranches",
+      "audience": [
+        "OSS maintainers"
+      ],
+      "region": [
+        "Global"
+      ],
+      "type": [
+        "OSS Grants"
+      ],
+      "domains": [
+        "Open Tech / OSS / Internet",
+        "Computer Science & AI"
+      ],
+      "deadline": "Rolling",
+      "description": "Pays maintainers to take part in a security programme and reach security milestones."
+    },
+    {
+      "name": "OpenSats Grants",
+      "organization": "OpenSats",
+      "url": "https://opensats.org/apply",
+      "amount": "Varies",
+      "audience": [
+        "OSS maintainers",
+        "Indie builders / microgrants"
+      ],
+      "region": [
+        "Global"
+      ],
+      "type": [
+        "OSS Grants"
+      ],
+      "domains": [
+        "Open Tech / OSS / Internet"
+      ],
+      "deadline": "Open except in March, June, September and December",
+      "description": "Grants for developers and contributors working on Bitcoin, Nostr and related free and open source projects."
+    },
+    {
+      "name": "NSF Pathways to Enable Secure Open-Source Ecosystems (PESOSE)",
+      "organization": "National Science Foundation",
+      "url": "https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506",
+      "amount": "Up to $300,000 (Track 1) or $1,500,000 (Tracks 2 and 3)",
+      "audience": [
+        "Faculty / PI",
+        "OSS maintainers"
+      ],
+      "region": [
+        "US"
+      ],
+      "type": [
+        "OSS Grants",
+        "Research Project Grants"
+      ],
+      "domains": [
+        "Open Tech / OSS / Internet",
+        "Computer Science & AI"
+      ],
+      "deadline": "See solicitation NSF 26-506",
+      "description": "Helps US organizations turn open source research products into secure, sustainable open source ecosystems."
+    },
+    {
+      "name": "R Consortium ISC Grant Program",
+      "organization": "R Consortium",
+      "url": "https://r-consortium.org/all-projects/callforproposals.html",
+      "amount": "Varies",
+      "audience": [
+        "OSS maintainers"
+      ],
+      "region": [
+        "Global"
+      ],
+      "type": [
+        "OSS Grants"
+      ],
+      "domains": [
+        "Data & Math",
+        "Open Tech / OSS / Internet"
+      ],
+      "deadline": "Periodic calls for proposals",
+      "description": "Funds projects that strengthen the technical and social infrastructure of the R ecosystem."
     }
   ]
 }

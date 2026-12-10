@@ -80,9 +80,9 @@ No funding database is ever complete. This is a community-maintained resource fo
 **Yes!** Go to [By Type → OSS Grants](../types/README.md#oss-grants) or [By Audience → OSS Maintainers](../audience/oss/README.md)
 
 **Top recommendations:**
-- Sovereign Tech Fund (Germany) - €50,000-€300,000
-- NLnet Foundation - €5,000-€50,000
-- Mozilla Grants - $10,000-$50,000
+- Sovereign Tech Fund (Germany) - projects costing more than €50,000
+- NLnet Foundation - €5,000-€50,000 for a first grant
+- FLOSS/fund - up to $100,000 a year for widely used projects
 - GitHub Sponsors - Community-funded
 - Prototype Fund - Up to €47,500
 

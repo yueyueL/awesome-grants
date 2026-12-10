@@ -18,15 +18,15 @@ Funding opportunities for PhD students, undergraduate researchers, and young sch
 
 ### [Thiel Fellowship](https://thielfellowship.org/)
 
-**Organization**: Thiel Foundation | **Amount**: $100,000 over 2 years | **Deadline**: Typically summer
+**Organization**: Thiel Foundation | **Amount**: $250,000 over 2 years | **Deadline**: Typically summer
 
 **Domains**: Computer Science & AI, Engineering & Physical Sciences, Life Sciences & Biomedicine
 
 For young people to pursue ideas outside traditional education
 
-### [O'Shaughnessy Fellowships](https://www.osv.llc/fellowships)
+### [O'Shaughnessy Fellowships](https://www.osvfellowship.com/)
 
-**Organization**: O'Shaughnessy Ventures | **Amount**: $100,000 | **Deadline**: Rolling applications
+**Organization**: O'Shaughnessy Ventures | **Amount**: Up to $100,000 (equity-free) | **Deadline**: Annual application window
 
 **Domains**: Computer Science & AI, Open Tech / OSS / Internet
 
@@ -248,15 +248,15 @@ Travel grants for IEEE WIE members (women) attending any IEEE-sponsored conferen
 
 ### [AI Grant](https://aigrant.org/)
 
-**Organization**: AI Grant | **Amount**: $2,500-$5,000 | **Deadline**: Varies
+**Organization**: AI Grant | **Amount**: $5,000-$50,000 (open source projects) | **Deadline**: Varies
 
 **Domains**: Computer Science & AI
 
-Supporting AI researchers and builders
+Grants for open source AI projects, no strings attached
 
 ### [Google Summer of Code](https://summerofcode.withgoogle.com/)
 
-**Organization**: Google | **Amount**: $1,500-$3,000 (stipends) | **Deadline**: March-April (annually)
+**Organization**: Google | **Amount**: $750-$6,600 (stipends) | **Deadline**: March-April (annually)
 
 **Domains**: Open Tech / OSS / Internet, Computer Science & AI
 
@@ -264,19 +264,19 @@ Summer program for students contributing to open source
 
 ### [Emergent Ventures](https://www.mercatus.org/emergent-ventures)
 
-**Organization**: Mercatus Center | **Amount**: $1,000-$50,000 (median $15-20K) | **Deadline**: Rolling applications
+**Organization**: Mercatus Center | **Amount**: Project-specific (no typical range) | **Deadline**: Rolling applications
 
 **Domains**: Computer Science & AI, Social Sciences & Policy, Open Tech / OSS / Internet
 
 Supporting innovative ideas and moonshot projects
 
-### [1517 Fund](https://www.1517fund.com/)
+### [1517 Fund Medici Project](https://www.1517fund.com/medici)
 
-**Organization**: 1517 Fund | **Amount**: Variable (equity investment) | **Deadline**: Rolling applications
+**Organization**: 1517 Fund | **Amount**: Minimum $1,000 grant | **Deadline**: Rolling applications
 
 **Domains**: Computer Science & AI, Engineering & Physical Sciences, Open Tech / OSS / Internet
 
-Supporting young founders dropping out to build companies
+Grants of at least $1,000 for young makers in high school or college (North America)
 
 ### [Internet Archive Scholar Program](https://blog.archive.org/category/books-archive/internet-archive-scholar/)
 

@@ -47,14 +47,6 @@ Support for outstanding theoretical scientists
 
 *Domains*: Data & Math, Engineering & Physical Sciences, Computer Science & AI, Life Sciences & Biomedicine
 
-### [Fast Grants](https://fastgrants.org/)
-
-**Organization**: Fast Grants | **Amount**: $10,000-$500,000 | **Deadline**: Rolling (rapid decisions)
-
-Rapid funding for COVID and science projects (varies by availability)
-
-*Domains*: Life Sciences & Biomedicine
-
 ### [Internet Archive Scholar Program](https://blog.archive.org/category/books-archive/internet-archive-scholar/)
 
 **Organization**: Internet Archive | **Amount**: Free access to resources | **Deadline**: Rolling applications
@@ -75,17 +67,17 @@ Community funding platform for open source developers
 
 *Domains*: Open Tech / OSS / Internet, Computer Science & AI
 
-### [Mozilla Grants](https://foundation.mozilla.org/en/what-we-fund/)
+### [Mozilla Foundation Grants](https://www.mozillafoundation.org/en/what-we-do/grantmaking/)
 
-**Organization**: Mozilla Foundation | **Amount**: $10,000-$50,000 (Common Awards) | **Deadline**: Varies by program
+**Organization**: Mozilla Foundation | **Amount**: Varies by program | **Deadline**: Varies by program
 
-Support for open internet and privacy projects
+Grants and fellowships from the Mozilla Foundation; check the grantmaking page for open calls
 
 *Domains*: Open Tech / OSS / Internet, Computer Science & AI
 
 ### [NLnet Foundation Grants](https://nlnet.nl/propose/)
 
-**Organization**: NLnet Foundation | **Amount**: €5,000-€50,000 | **Deadline**: Rolling (8 calls per year)
+**Organization**: NLnet Foundation | **Amount**: €5,000-€50,000 | **Deadline**: Recurring open calls (see site for the next deadline)
 
 Supporting open source projects contributing to open internet
 
@@ -101,23 +93,15 @@ Supporting open technologies for global internet freedom
 
 ### [Emergent Ventures](https://www.mercatus.org/emergent-ventures)
 
-**Organization**: Mercatus Center | **Amount**: $1,000-$100,000 | **Deadline**: Rolling applications
+**Organization**: Mercatus Center | **Amount**: Project-specific (no typical range) | **Deadline**: Rolling applications
 
 Supporting innovative ideas and moonshot projects
 
 *Domains*: Computer Science & AI, Social Sciences & Policy, Open Tech / OSS / Internet
 
-### [1517 Fund](https://www.1517fund.com/)
+### [O'Shaughnessy Fellowships](https://www.osvfellowship.com/)
 
-**Organization**: 1517 Fund | **Amount**: Variable (equity investment) | **Deadline**: Rolling applications
-
-Supporting young founders dropping out to build companies
-
-*Domains*: Computer Science & AI, Engineering & Physical Sciences, Open Tech / OSS / Internet
-
-### [O'Shaughnessy Fellowships](https://www.osv.llc/fellowships)
-
-**Organization**: O'Shaughnessy Ventures | **Amount**: $100,000 | **Deadline**: Rolling applications
+**Organization**: O'Shaughnessy Ventures | **Amount**: Up to $100,000 (equity-free) | **Deadline**: Annual application window
 
 For ambitious individuals working on breakthrough ideas
 
@@ -125,15 +109,15 @@ For ambitious individuals working on breakthrough ideas
 
 ### [AI Grant](https://aigrant.org/)
 
-**Organization**: AI Grant | **Amount**: $2,500-$5,000 | **Deadline**: Varies
+**Organization**: AI Grant | **Amount**: $5,000-$50,000 (open source projects) | **Deadline**: Varies
 
-Supporting AI researchers and builders
+Grants for open source AI projects, no strings attached
 
 *Domains*: Computer Science & AI
 
-### [Unitary Fund Microgrants](https://unitary.fund/)
+### [Unitary Foundation Microgrants](https://unitary.foundation/)
 
-**Organization**: Unitary Fund | **Amount**: $4,000 | **Deadline**: Rolling applications
+**Organization**: Unitary Foundation | **Amount**: $4,000 | **Deadline**: Rolling applications
 
 For quantum technology open source projects
 
@@ -147,9 +131,9 @@ Monthly microgrants for awesome projects
 
 *Domains*: Computer Science & AI, Humanities & Arts, Social Sciences & Policy, Open Tech / OSS / Internet
 
-### [FUTO Grants](https://futo.org/)
+### [FUTO Grants](https://futo.tech/grants)
 
-**Organization**: FUTO | **Amount**: Variable | **Deadline**: Rolling
+**Organization**: FUTO | **Amount**: $1,000-$5,000 microgrants; larger grants for established projects | **Deadline**: Rolling
 
 Supporting people-controlled technology
 
@@ -167,49 +151,41 @@ Community funding platform for open source developers
 
 *Domains*: Open Tech / OSS / Internet, Computer Science & AI
 
-### [Sovereign Tech Fund](https://www.sovereigntechfund.de/)
+### [Sovereign Tech Fund](https://www.sovereign.tech/programs/fund)
 
-**Organization**: German Federal Government | **Amount**: Variable (€50,000-€300,000 typical) | **Deadline**: Rolling applications
+**Organization**: Sovereign Tech Agency | **Amount**: Projects costing more than €50,000 | **Deadline**: Rolling applications
 
 Funding for critical open source infrastructure and technologies
 
 *Domains*: Open Tech / OSS / Internet, Computer Science & AI
 
-### [Mozilla Grants](https://foundation.mozilla.org/en/what-we-fund/)
+### [Mozilla Foundation Grants](https://www.mozillafoundation.org/en/what-we-do/grantmaking/)
 
-**Organization**: Mozilla Foundation | **Amount**: $10,000-$50,000 (Common Awards) | **Deadline**: Varies by program
+**Organization**: Mozilla Foundation | **Amount**: Varies by program | **Deadline**: Varies by program
 
-Support for open internet and privacy projects
+Grants and fellowships from the Mozilla Foundation; check the grantmaking page for open calls
 
 *Domains*: Open Tech / OSS / Internet, Computer Science & AI
 
-### [Open Source Security Foundation (OpenSSF)](https://openssf.org/)
+### [Alpha-Omega (OpenSSF)](https://alpha-omega.dev/grants/how-to-apply/)
 
-**Organization**: Linux Foundation | **Amount**: Variable | **Deadline**: Varies by initiative
+**Organization**: Linux Foundation | **Amount**: Variable | **Deadline**: Quarterly intake
 
-Improving security of open source software
+Funds security improvements in critical open source software
 
 *Domains*: Open Tech / OSS / Internet, Computer Science & AI
 
 ### [NLnet Foundation Grants](https://nlnet.nl/propose/)
 
-**Organization**: NLnet Foundation | **Amount**: €5,000-€50,000 | **Deadline**: Rolling (8 calls per year)
+**Organization**: NLnet Foundation | **Amount**: €5,000-€50,000 | **Deadline**: Recurring open calls (see site for the next deadline)
 
 Supporting open source projects contributing to open internet
 
 *Domains*: Open Tech / OSS / Internet
 
-### [Google Season of Docs](https://developers.google.com/season-of-docs)
-
-**Organization**: Google | **Amount**: Variable (project-based) | **Deadline**: Varies annually
-
-Supporting technical writers and documentation for open source
-
-*Domains*: Open Tech / OSS / Internet
-
 ### [NumFOCUS Small Development Grants](https://numfocus.org/programs/small-development-grants)
 
-**Organization**: NumFOCUS | **Amount**: $2,000-$10,000 | **Deadline**: Twice yearly
+**Organization**: NumFOCUS | **Amount**: Up to $10,000 (NumFOCUS-sponsored or affiliated projects) | **Deadline**: Three cycles a year
 
 For scientific computing open source projects
 
@@ -225,39 +201,23 @@ Supporting open technologies for global internet freedom
 
 ### [Python Software Foundation Grants](https://www.python.org/psf/grants/)
 
-**Organization**: Python Software Foundation | **Amount**: Typically $500-$5,000 | **Deadline**: Rolling applications
+**Organization**: Python Software Foundation | **Amount**: Up to $2,000 (conferences) or $1,500 (workshops) | **Deadline**: Two funding rounds a year
 
 Support for Python community projects and events
 
 *Domains*: Open Tech / OSS / Internet, Computer Science & AI
 
-### [Rust Foundation Grants](https://foundation.rust-lang.org/grants/)
+### [Unitary Foundation Microgrants](https://unitary.foundation/)
 
-**Organization**: Rust Foundation | **Amount**: Variable | **Deadline**: Varies
-
-Supporting the Rust programming language ecosystem
-
-*Domains*: Open Tech / OSS / Internet, Computer Science & AI
-
-### [Core Infrastructure Initiative](https://www.coreinfrastructure.org/)
-
-**Organization**: Linux Foundation | **Amount**: Variable | **Deadline**: Rolling
-
-Funding critical open source infrastructure projects
-
-*Domains*: Open Tech / OSS / Internet, Computer Science & AI
-
-### [Unitary Fund Microgrants](https://unitary.fund/)
-
-**Organization**: Unitary Fund | **Amount**: $4,000 | **Deadline**: Rolling applications
+**Organization**: Unitary Foundation | **Amount**: $4,000 | **Deadline**: Rolling applications
 
 For quantum technology open source projects
 
 *Domains*: Computer Science & AI, Engineering & Physical Sciences
 
-### [FUTO Grants](https://futo.org/)
+### [FUTO Grants](https://futo.tech/grants)
 
-**Organization**: FUTO | **Amount**: Variable | **Deadline**: Rolling
+**Organization**: FUTO | **Amount**: $1,000-$5,000 microgrants; larger grants for established projects | **Deadline**: Rolling
 
 Supporting people-controlled technology
 
@@ -307,21 +267,13 @@ Various programs supporting biomedical research and AI
 
 *Domains*: Life Sciences & Biomedicine, Computer Science & AI
 
-### [Fast Grants](https://fastgrants.org/)
-
-**Organization**: Fast Grants | **Amount**: $10,000-$500,000 | **Deadline**: Rolling (rapid decisions)
-
-Rapid funding for COVID and science projects (varies by availability)
-
-*Domains*: Life Sciences & Biomedicine
-
 ---
 
 ## Students / PhD
 
 ### [Google Summer of Code](https://summerofcode.withgoogle.com/)
 
-**Organization**: Google | **Amount**: $1,500-$3,000 (stipends) | **Deadline**: March-April (annually)
+**Organization**: Google | **Amount**: $750-$6,600 (stipends) | **Deadline**: March-April (annually)
 
 Summer program for students contributing to open source
 
@@ -337,31 +289,23 @@ Diversity initiative for open source internships
 
 ### [Emergent Ventures](https://www.mercatus.org/emergent-ventures)
 
-**Organization**: Mercatus Center | **Amount**: $1,000-$100,000 | **Deadline**: Rolling applications
+**Organization**: Mercatus Center | **Amount**: Project-specific (no typical range) | **Deadline**: Rolling applications
 
 Supporting innovative ideas and moonshot projects
 
 *Domains*: Computer Science & AI, Social Sciences & Policy, Open Tech / OSS / Internet
 
-### [1517 Fund](https://www.1517fund.com/)
-
-**Organization**: 1517 Fund | **Amount**: Variable (equity investment) | **Deadline**: Rolling applications
-
-Supporting young founders dropping out to build companies
-
-*Domains*: Computer Science & AI, Engineering & Physical Sciences, Open Tech / OSS / Internet
-
 ### [Thiel Fellowship](https://thielfellowship.org/)
 
-**Organization**: Thiel Foundation | **Amount**: $100,000 over 2 years | **Deadline**: Typically summer
+**Organization**: Thiel Foundation | **Amount**: $250,000 over 2 years | **Deadline**: Typically summer
 
 For young people to pursue ideas outside traditional education
 
 *Domains*: Computer Science & AI, Engineering & Physical Sciences, Life Sciences & Biomedicine
 
-### [O'Shaughnessy Fellowships](https://www.osv.llc/fellowships)
+### [O'Shaughnessy Fellowships](https://www.osvfellowship.com/)
 
-**Organization**: O'Shaughnessy Ventures | **Amount**: $100,000 | **Deadline**: Rolling applications
+**Organization**: O'Shaughnessy Ventures | **Amount**: Up to $100,000 (equity-free) | **Deadline**: Annual application window
 
 For ambitious individuals working on breakthrough ideas
 
@@ -369,9 +313,9 @@ For ambitious individuals working on breakthrough ideas
 
 ### [AI Grant](https://aigrant.org/)
 
-**Organization**: AI Grant | **Amount**: $2,500-$5,000 | **Deadline**: Varies
+**Organization**: AI Grant | **Amount**: $5,000-$50,000 (open source projects) | **Deadline**: Varies
 
-Supporting AI researchers and builders
+Grants for open source AI projects, no strings attached
 
 *Domains*: Computer Science & AI
 

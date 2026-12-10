@@ -46,7 +46,7 @@ Browse grants by research area and academic discipline.
 - **UK**: EPSRC, Royal Society
 
 ### Open Tech / OSS
-- **Infrastructure**: Sovereign Tech Fund, OpenSSF
+- **Infrastructure**: Sovereign Tech Fund, Alpha-Omega
 - **Development**: NLnet, Mozilla, Prototype Fund
 - **Ecosystem**: Python, Rust, NumFOCUS foundations
 

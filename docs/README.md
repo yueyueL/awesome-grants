@@ -54,15 +54,15 @@ Check the [Faculty / PI section](./audience/faculty/README.md) for:
 #### Open Source Maintainers
 Explore the [OSS maintainers section](./audience/oss/README.md) for:
 - Infrastructure funding (Sovereign Tech Fund)
-- Development grants (NLnet, Mozilla)
-- Security initiatives (OpenSSF)
+- Development grants (NLnet, FLOSS/fund)
+- Security work (Alpha-Omega)
 - Community platforms (GitHub Sponsors)
 
 #### Indie Builders
 See the [Indie builders section](./audience/indie/README.md) for:
 - Microgrants (Emergent Ventures, Awesome Foundation)
-- Alternative fellowships (O'Shaughnessy, 1517 Fund)
-- Domain-specific grants (AI Grant, Unitary Fund)
+- Alternative fellowships (O'Shaughnessy, Thiel)
+- Domain-specific grants (AI Grant, Unitary Foundation)
 
 ### Browse by Region
 

@@ -51,14 +51,14 @@ Team-based funding for specific projects. Best for:
 ### OSS Grants
 Open source software development funding. Best for:
 - Infrastructure projects (Sovereign Tech Fund)
-- Development (NLnet, Mozilla, Prototype Fund)
+- Development (NLnet, FLOSS/fund, Prototype Fund)
 - Community building (GitHub Sponsors, NumFOCUS)
 
 ### Microgrants
 Quick, small funding for experiments and pilots. Best for:
 - Testing ideas (Emergent Ventures, AI Grant)
 - Side projects (Awesome Foundation)
-- Indie builders (Unitary Fund)
+- Quantum tech projects (Unitary Foundation)
 
 ### Travel Grants & Conference Grants
 Programs supporting conference attendance and research visits, typically $500-$3,000 per award. Ideal for students and early-career researchers who need to present work, network, or collaborate abroad without a full grant of their own.

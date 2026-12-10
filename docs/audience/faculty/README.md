@@ -128,14 +128,6 @@ Support for outstanding theoretical scientists
 
 Various programs supporting biomedical research and AI
 
-### [Fast Grants](https://fastgrants.org/)
-
-**Organization**: Fast Grants | **Amount**: $10,000-$500,000 | **Deadline**: Rolling (rapid decisions)
-
-**Region**: Global | **Domains**: Life Sciences & Biomedicine
-
-Rapid funding for COVID and science projects (varies by availability)
-
 ---
 
 ## Fellowships

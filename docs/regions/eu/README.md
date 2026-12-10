@@ -61,7 +61,7 @@ Research stays in Germany for experienced researchers
 
 ### [Prototype Fund (Germany)](https://prototypefund.de/en/)
 
-**Organization**: German Federal Ministry of Education and Research | **Amount**: €47,500 over 6 months | **Deadline**: Twice yearly
+**Organization**: German Federal Ministry of Education and Research | **Amount**: Up to €47,500 per person (€95,000 per team) over 6 months | **Deadline**: Funding rounds announced on the website
 
 Funding for public interest technology projects
 
@@ -73,7 +73,7 @@ Funding for public interest technology projects
 
 ### [Prototype Fund (Germany)](https://prototypefund.de/en/)
 
-**Organization**: German Federal Ministry of Education and Research | **Amount**: €47,500 over 6 months | **Deadline**: Twice yearly
+**Organization**: German Federal Ministry of Education and Research | **Amount**: Up to €47,500 per person (€95,000 per team) over 6 months | **Deadline**: Funding rounds announced on the website
 
 Funding for public interest technology projects
 
