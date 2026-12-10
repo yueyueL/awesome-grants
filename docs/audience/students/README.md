@@ -84,6 +84,14 @@ Fellowship for graduate students in STEM and social sciences
 
 Individual predoctoral fellowship for biomedical research
 
+### [Graduate Fellowships for STEM Development (GFSD)](https://stemfellowships.org/)
+
+**Organization**: GFSD (formerly the National Physical Science Consortium) | **Amount**: $20,000/year allowance; partner universities cover tuition and fees | **Deadline**: January 31, 2027 (2027 cycle)
+
+**Domains**: Engineering & Physical Sciences
+
+Merit-based fellowship for U.S. citizens in full-time graduate study (mostly PhDs), with paid summer internships at a sponsoring employer
+
 ### [IBM PhD Fellowship](https://researchweb.draco.res.ibm.com/university/awards/fellowships.html)
 
 **Organization**: IBM | **Amount**: $60,000 first year, $35,000 second year | **Deadline**: October

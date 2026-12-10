@@ -27,7 +27,6 @@ permalink: /docs/quick-reference
 | [NIH F31](https://researchtraining.nih.gov/programs/fellowships/f31) | NIH | Stipend + tuition | Up to 5 yrs | Apr/Aug/Dec | ~10-15% | US only |
 | [Hertz Fellowship](https://www.hertzfoundation.org/the-fellowship/) | Hertz Foundation | Up to $250K | 5 years | October | ~1-2% | US/Intl |
 | [DOE SCGSR](https://science.osti.gov/wdts/scgsr) | Dept of Energy | $3K/mo + travel | 3-12 months | May/Nov | ~20-30% | US only |
-| [Ford Foundation](https://sites.nationalacademies.org/PGA/FordFellowships/) | National Academies | $28K/yr + fees | 3 years | December | ~5% | US only |
 
 **Quick Tips:**
 - ✅ NSF GRFP: Apply early in grad career (1st or 2nd year optimal)
@@ -139,7 +138,6 @@ permalink: /docs/quick-reference
 **Year 1-2 of PhD:**
 - ✅ NSF GRFP (apply ASAP!)
 - ✅ Hertz Fellowship (if eligible)
-- ✅ Ford Foundation (if eligible)
 - ❌ Too early: F31, dissertation grants
 
 **Year 3-5 of PhD:**

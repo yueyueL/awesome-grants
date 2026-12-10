@@ -16,7 +16,7 @@ Strong, community-focused support network with both STEM-specific and field-agno
 - **Two Primary Types**: STEM-specific and field-agnostic support
 - **Community Evolution**: Organizations like NOGLSTP → "Out to Innovate" for broader inclusion
 - **Funding Range**: $1,000 - $100,000+
-- **Corporate Partnerships**: Strong support from tech companies (Google, Microsoft, Veralto, Ansys)
+- **Corporate Partnerships**: Company-sponsored scholarships through oSTEM (e.g., Veralto, Actalent, Ansys)
 
 ---
 
@@ -106,8 +106,8 @@ Comprehensive support including:
 ### [Point Foundation Access Scholarship](https://pointfoundation.org/scholarships/access)
 
 **Organization**: Point Foundation
-**Amount**: Varies (need-based)
-**Deadline**: January (annually)
+**Amount**: $1,500 for one academic term
+**Deadline**: Annual (the most recent round ran September 9 to October 22)
 **Eligibility**: LGBTQ+ & ally students who are first-generation and/or low-income
 
 **Intersectional Program** specifically targeting LGBTQ+ and ally students who face additional obstacles:
@@ -291,15 +291,6 @@ Work with senior scholars on LGBTQ law and policy research from social science p
 
 ## Corporate & Research Grants
 
-### [Microsoft Research Dissertation Grant](https://www.microsoft.com/en-us/research/academic-program/dissertation-grant/)
-
-**Organization**: Microsoft
-**Amount**: $25,000
-**Deadline**: September (annually)
-**Eligibility**: Ph.D. students in computing from diverse backgrounds (explicitly includes LGBTQI+)
-
-Major grant for Ph.D. students from underrepresented groups, including LGBTQI+ individuals, in computing-related fields.
-
 ---
 
 ### [Ben Barres Spotlight Awards](https://elifesciences.org/inside-elife/e5271d84/ben-barres-spotlight-awards)
@@ -333,13 +324,12 @@ Funds pilot research studies investigating the attrition and retention of LGBT+ 
 | Grant Name | Organization | Amount | Type | Field | Link |
 |------------|--------------|--------|------|-------|------|
 | Point Foundation Flagship | Point Foundation | Varies | Multi-year | Any | [Apply](https://pointfoundation.org/scholarships/flagship) |
-| Point Foundation Access | Point Foundation | Varies | Intersectional | Any | [Apply](https://pointfoundation.org/scholarships/access) |
+| Point Foundation Access | Point Foundation | $1,500 (one term) | Intersectional | Any | [Apply](https://pointfoundation.org/scholarships/access) |
 | Out to Innovate Scholarships | Out to Innovate | $2,500 | Undergrad | STEM | [Apply](https://www.outtoinnovate.org/scholarships) |
 | Out to Innovate Career Dev | Out to Innovate | $2,000-$5,000 | Grad/Postdoc | STEM | [Apply](https://www.outtoinnovate.org/fellowships) |
 | oSTEM Scholarships | oSTEM | $2,500-$5,000 | All Levels | STEM | [Apply](https://ostem.org/Page/scholarship-program) |
 | oSTEM Grad App Funding | oSTEM | Varies | Pre-Grad | STEM | [Apply](https://ostem.org/page/grad-app-funding) |
 | PFund Scholarship | PFund Foundation | Varies | All Levels | Any | [Apply](https://www.pfundonline.org/scholarships) |
-| Microsoft Dissertation Grant | Microsoft | $25,000 | PhD | Computing | [Apply](https://www.microsoft.com/en-us/research/) |
 
 ---
 

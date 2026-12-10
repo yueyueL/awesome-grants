@@ -41,6 +41,38 @@ A university with one of these grants has:
 
 ### U.S. Federal Agencies
 
+#### [NASA MUREP (Minority University Research & Education Project)](https://www.nasa.gov/learning-resources/minority-university-research-education-project/)
+
+**Sponsor**: NASA
+**Award to Institution**: Multiyear cooperative agreements
+**Target**: HBCUs, Tribal Colleges and Universities (TCUs) and other eligible institutions
+
+**What Institutions Do:**
+- Enhance research capabilities
+- Provide student stipends and research positions
+- Build partnerships with NASA centers
+
+**How to Benefit**: Apply to graduate programs at institutions with active MUREP awards. Look for advertised research positions on MUREP-funded projects.
+
+---
+
+#### [USDA NIFA STEM Fields Program (formerly WAMS)](https://www.nifa.usda.gov/grants/programs/stem-program)
+
+**Sponsor**: U.S. Department of Agriculture
+**Award to Institution**: Research, education, and extension project grants
+**Target**: Increasing participation from rural areas in the food and agricultural sciences
+
+**What Institutions Do:**
+- Support research projects
+- Educational programs
+- Extension activities in agricultural sciences
+
+**How to Benefit**: Look for STEM Fields Program (or earlier WAMS) projects at land-grant universities and agricultural schools.
+
+---
+
+### Major Foundations
+
 #### [Clare Boothe Luce (CBL) Program for Women in STEM](https://hluce.org/programs/women-in-stem/)
 
 **Sponsor**: Henry Luce Foundation
@@ -58,117 +90,6 @@ A university with one of these grants has:
 
 ---
 
-#### [NASA MUREP (Minority University Research & Education Project)](https://www.nasa.gov/directorates/somd/space-communications-navigation-program/minority-university-research-and-education-project-murep/)
-
-**Sponsor**: NASA
-**Award to Institution**: Multiyear cooperative agreements
-**Target**: Minority-Serving Institutions (MSIs), HBCUs, Hispanic-Serving Institutions (HSIs)
-
-**What Institutions Do:**
-- Enhance research capabilities
-- Provide student stipends and research positions
-- Build partnerships with NASA centers
-
-**How to Benefit**: Apply to graduate programs at MSIs/HBCUs/HSIs with active MUREP grants. Look for advertised research positions on MUREP-funded projects.
-
----
-
-#### [NASA MOSAICS](https://www.nasa.gov/learning-resources/nasa-mosaics-program/)
-
-**Sponsor**: NASA
-**Former Name**: SMD Bridge Program
-**Award to Institution**: Collaborative project funding
-**Target**: Universities partnering with NASA centers (JPL, etc.)
-
-**What Institutions Do:**
-- Create collaborative research projects
-- Provide direct mentorship from NASA scientists
-- Offer career development opportunities
-- Bridge students to NASA pathways
-
-**How to Benefit**: Look for "MOSAICS Scholar" or "NASA Bridge Program" positions at participating universities.
-
----
-
-#### [NSF Broadening Participation in Engineering (BPE)](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=505962)
-
-**Sponsor**: National Science Foundation
-**Award Types**: Planning Grants, Centers for Equity in Engineering (CEE), Inclusive Mentoring Hubs (IMHubs)
-**Target**: Engineering departments and institutions
-
-**What Institutions Do:**
-- Create inclusive mentoring programs
-- Build research capacity
-- Test new D&I models
-- Establish centers of excellence
-
-**How to Benefit**:
-- Identify "NSF BPE Inclusive Mentoring Hub" programs
-- Look for "NSF Center for Equity in Engineering" affiliations
-- Search faculty CVs for "NSF BRIGE" awards (identifies D&I-focused mentors)
-
----
-
-#### [NSF Racial Equity in STEM Education](https://new.nsf.gov/funding/opportunities/edu-racial-equity-racial-equity-stem-education)
-
-**Sponsor**: National Science Foundation
-**Award to Institution**: Research and capacity-building grants
-**Target**: Universities conducting research on racial equity
-
-**What Institutions Do:**
-- Fund research on systemic inequities
-- Build institutional capacity
-- Develop evidence-based interventions
-
-**How to Benefit**: Institutions with these grants are actively researching and addressing racial equity—signals a serious institutional commitment.
-
----
-
-#### [NSF Division of Equity for Excellence in STEM (EES)](https://new.nsf.gov/funding/opportunities/nsf-eddie-bernice-johnson-includes-initiative)
-
-**Sponsor**: National Science Foundation
-**Programs**: INCLUDES Initiative, multiple programs
-**Target**: Workforce development, institutional capacity, student support
-
-**What Institutions Do:**
-- Test innovative inclusion models
-- Build collaborative networks
-- Support student success pathways
-
----
-
-#### [USDA Women and Minorities in STEM (WAMS)](https://www.nifa.usda.gov/grants/programs/women-minorities-stem-wams)
-
-**Sponsor**: U.S. Department of Agriculture
-**Award to Institution**: Research, education, and extension project grants
-**Target**: Increasing participation of women and minorities from rural areas in food and agricultural sciences
-
-**What Institutions Do:**
-- Support research projects
-- Educational programs
-- Extension activities in agricultural sciences
-
-**How to Benefit**: Look for WAMS-funded programs at land-grant universities and agricultural schools.
-
----
-
-#### [DOE Diversity, Equity and Inclusion Requirement](https://science.osti.gov/)
-
-**Sponsor**: U.S. Department of Energy - Office of Science
-**Mechanism**: Integrated into all funding solicitations
-**Target**: All funded PIs
-
-**What This Means:**
-- Every DOE-funded PI must submit a D&I plan
-- Enhanced recruitment strategies required
-- Inclusive research environments mandated
-
-**How to Benefit**: DOE-funded labs and faculty are required to have concrete D&I plans. Ask prospective advisors about their DOE D&I commitments.
-
----
-
-### Major Foundations
-
 #### [William T. Grant Foundation Institutional Challenge Grant](https://wtgrantfoundation.org/grants/institutional-challenge-grant)
 
 **Sponsor**: William T. Grant Foundation
@@ -185,17 +106,13 @@ A university with one of these grants has:
 
 ---
 
-## 📊 Federal Agency Comparison
+## 📊 Program Comparison
 
-| Agency | Program | Typical Award | Primary Focus |
+| Funder | Program | Typical Award | Primary Focus |
 |--------|---------|--------------|---------------|
 | **Henry Luce Foundation** | Clare Boothe Luce | $750,000 | Women in STEM (scholarships, fellowships, professorships) |
-| **NASA** | MUREP | Multiyear | MSIs, HBCUs, HSIs (research capacity) |
-| **NASA** | MOSAICS | Varies | University-NASA partnerships (mentorship) |
-| **NSF** | BPE | Varies | Engineering equity (mentoring hubs, centers) |
-| **NSF** | Racial Equity | Varies | Research on systemic inequities |
-| **USDA** | WAMS | Varies | Women & minorities in agricultural sciences |
-| **DOE** | D&I Requirement | N/A | Mandatory D&I plans for all grants |
+| **NASA** | MUREP | Multiyear | HBCUs, TCUs and other eligible institutions (research capacity) |
+| **USDA** | STEM Fields Program (formerly WAMS) | Varies | Rural participation in agricultural sciences |
 | **W.T. Grant** | Institutional Challenge | $600,000 | Youth inequality research partnerships |
 
 ---
@@ -206,8 +123,7 @@ A university with one of these grants has:
 Look for:
 - "Clare Boothe Luce Fellows"
 - "McNair Scholars Program"
-- "NASA MUREP" or "MOSAICS"
-- "NSF INCLUDES" or "NSF BPE"
+- "NASA MUREP"
 
 ### 2. Check Faculty CVs
 Search for:
@@ -242,7 +158,7 @@ Most universities list their major D&I grants and programs on diversity office w
 
 **Your Action**: Check if your target department has CBL funding. Ask during recruitment visits.
 
-### NASA Scholars (MUREP/MOSAICS)
+### NASA Scholars (MUREP)
 **Level**: Undergraduate, Graduate
 **Field**: STEM at MSIs/HBCUs/HSIs
 **Benefit**: Direct NASA mentorship + research projects
@@ -255,15 +171,12 @@ Most universities list their major D&I grants and programs on diversity office w
 
 ### Look For:
 - **CBL Professorships** (women in STEM, junior faculty)
-- **NSF BPE-funded positions** (embedded in equity-focused centers)
-- **DOE-funded labs** (with mandatory D&I plans)
 - **W.T. Grant-funded institutes** (community-engaged research)
 
 ### Questions to Ask During Interviews:
 1. "Does the department have any Clare Boothe Luce funding?"
-2. "Are there NSF BPE or INCLUDES initiatives I could participate in?"
-3. "What institutional diversity fellowships are available?"
-4. "Has the PI received NIH diversity supplements before?"
+2. "What institutional diversity fellowships are available?"
+3. "Has the PI received NIH diversity supplements before?"
 
 ---
 

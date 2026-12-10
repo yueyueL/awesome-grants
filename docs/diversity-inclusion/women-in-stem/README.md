@@ -16,7 +16,7 @@ Support available at every career stage, from undergraduate scholarships to facu
 ## 📊 Overview
 
 - **Coverage**: All career stages (undergrad → faculty)
-- **Funding Range**: $2,500 - $60,000+
+- **Funding Range**: $2,500 - $75,000+
 - **History**: AAUW has funded women since 1888
 - **Status**: Well-funded "oasis" with robust opportunities
 
@@ -46,10 +46,10 @@ Supports women in degrees where they are underrepresented, explicitly citing STE
 
 ---
 
-### [L'Oréal USA For Women in Science Fellowship](https://www.loreal.com/en/usa/pages/group/fwis/)
+### [L'Oréal USA For Women in Science Fellowship](https://www.loreal.com/en/usa/pages/groupe/fwis/)
 
 **Organization**: L'Oréal USA & AAAS
-**Amount**: $60,000
+**Amount**: $75,000
 **Deadline**: February (annually)
 **Eligibility**: Women postdoctoral scientists (STEM, US-based)
 
@@ -92,10 +92,10 @@ Parallel to the Hugle scholarship but open to students at any accredited univers
 
 ---
 
-### [Zonta International Amelia Earhart Fellowship](https://zonta.org/what-we-do/international-programs/amelia-earhart-fellowship)
+### [Zonta International Amelia Earhart Fellowship](https://www.zonta.org/AEFellowship)
 
 **Organization**: Zonta International
-**Amount**: $10,000
+**Amount**: US$12,000
 **Deadline**: November (annually)
 **Eligibility**: Women pursuing Ph.D. in aerospace-related sciences/engineering
 
@@ -111,32 +111,6 @@ Long-standing international award for women in aerospace fields.
 **Eligibility**: Women in ABET-accredited bachelor or graduate programs (engineering, tech, CS)
 
 Large portfolio of scholarships supporting women in engineering and computer science. Over 300 scholarships awarded annually (totaling ~$1.5 million).
-
----
-
-### [Google Women Techmakers Scholarship](https://www.womentech.net/en-us/how-to/google-women-techmakers-scholars-program)
-
-**Organization**: Google (formerly Anita Borg Memorial Scholarship)
-**Amount**: $10,000
-**Deadline**: December (annually)
-**Eligibility**: Women in computer science or related technical fields (Global)
-
-Encourages women to excel in computing and technology. Provides financial award and invitation to Google Scholars' Retreat for networking and mentorship with women in tech.
-
-**Regions**: Offered globally (North America, EMEA, Asia-Pacific) to women studying computer science or related degrees.
-
----
-
-### [Microsoft Research Ada Lovelace Fellowship](https://www.microsoft.com/en-us/research/academic-program/ada-lovelace-fellowship/)
-
-**Organization**: Microsoft Research
-**Amount**: $42,000/year stipend + full tuition for 3 years
-**Deadline**: September (annually)
-**Eligibility**: Second-year PhD students from underrepresented groups in computing (including women), globally
-
-3-year PhD fellowship aimed at increasing diversity in computer science research. Fellows receive full tuition, annual stipend, mentorship, and invitation to Microsoft Research summit.
-
-**Total Value**: ~$126,000 stipend + tuition over 3 years
 
 ---
 
@@ -201,17 +175,6 @@ Prestigious award for women in final stages of doctoral work. Requires nominatio
 Premier federal fellowship with strong encouragement for applications from underrepresented groups including women in STEM. Provides 3 years of support for early-stage STEM graduate students. Also listed in general student grants but highly relevant for women in STEM.
 
 **Impact**: Highly competitive; ~2,000 awards annually from ~13,000 applications.
-
----
-
-### [NSF ADVANCE Program](https://www.nsf.gov/funding/opportunities/advance-advance-organizational-change-gender-equity-stem-academic/)
-
-**Organization**: National Science Foundation (NSF)
-**Amount**: Up to several million over 5 years
-**Deadline**: Varies by track
-**Eligibility**: U.S. institutions of higher education
-
-Institutional transformation grants promoting gender equity for STEM faculty. Four tracks available for universities to implement systemic change. **Note**: This is an institutional grant (universities apply), but it creates opportunities and support structures for women faculty.
 
 ---
 
@@ -343,11 +306,11 @@ Specialized grant for women in earth sciences and geoscience programs.
 |------------|--------------|--------|--------------|------|
 | AAUW American Dissertation Fellowship | AAUW | $20,000 | PhD (final year) | [Apply](https://www.aauw.org/resources/programs/fellowships-grants/) |
 | AAUW Selected Professions Fellowship | AAUW | Varies | Master's/Professional | [Apply](https://www.aauw.org/resources/programs/fellowships-grants/) |
-| L'Oréal USA FWIS Fellowship | L'Oréal USA & AAAS | $60,000 | Postdoc | [Apply](https://www.loreal.com/en/usa/pages/group/fwis/) |
+| L'Oréal USA FWIS Fellowship | L'Oréal USA & AAAS | $75,000 | Postdoc | [Apply](https://www.loreal.com/en/usa/pages/groupe/fwis/) |
 | GWIS National Fellowship | GWIS | $10,000 | Grad - Asst Prof | [Apply](https://www.gwis.org/page/fellowship_program) |
 | IEEE Frances B. Hugle Scholarship | IEEE WIE | $2,500 | Undergrad (US) | [Apply](https://wie.ieee.org/awards/) |
 | IEEE WIE International Scholarship | IEEE WIE | $2,500 | Undergrad (Global) | [Apply](https://wie.ieee.org/awards/) |
-| Zonta Amelia Earhart Fellowship | Zonta International | $10,000 | PhD (Aerospace) | [Apply](https://zonta.org/) |
+| Zonta Amelia Earhart Fellowship | Zonta International | US$12,000 | PhD (Aerospace) | [Apply](https://www.zonta.org/AEFellowship) |
 | SWE Scholarships | SWE | $1,000-$15,000 | Undergrad/Grad | [Apply](https://swe.org/scholarships/) |
 | AAUW Postdoctoral Research Leave | AAUW | $30,000-$50,000 | Postdoc | [Apply](https://www.aauw.org/resources/programs/fellowships-grants/) |
 | AAUW Publication Grant | AAUW | $7,000 | Faculty | [Apply](https://www.aauw.org/resources/programs/fellowships-grants/) |

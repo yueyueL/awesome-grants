@@ -248,11 +248,9 @@ Support for underrepresented researchers across all career stages - from high sc
 
 ### Women in STEM & Academia
 
-**Major Programs (6 highlighted)**
+**Major Programs**
 - [AAUW American Dissertation Fellowship](https://www.aauw.org/resources/programs/fellowships-grants/) - $20,000 (final year dissertation)
-- [L'Oréal USA For Women in Science Fellowship](https://www.loreal.com/en/usa/pages/group/fwis/) - $60,000 (postdoctoral scientists)
-- [Google Women Techmakers Scholarship](https://www.womentech.net/en-us/how-to/google-women-techmakers-scholars-program) - $10,000 (CS/tech students globally)
-- [Microsoft Research Ada Lovelace Fellowship](https://www.microsoft.com/en-us/research/academic-program/ada-lovelace-fellowship/) - $42,000/year × 3 years (PhD students in computing)
+- [L'Oréal USA For Women in Science Fellowship](https://www.loreal.com/en/usa/pages/groupe/fwis/) - $75,000 (postdoctoral scientists)
 - [SWE Scholarships](https://swe.org/scholarships/) - $1,000-$15,000 (300+ awards annually)
 - [Schlumberger Faculty for the Future](https://www.fftf.slb.com/) - Full funding (770+ women from 84 countries)
 
@@ -260,11 +258,10 @@ Support for underrepresented researchers across all career stages - from high sc
 
 ### LGBTQ+ Researchers
 
-**Major Programs (5 highlighted)**
+**Major Programs**
 - [Point Foundation Flagship Scholarship](https://pointfoundation.org/scholarships/flagship) - Multi-year support (largest LGBTQ+ scholarship in US)
 - [oSTEM Scholarships](https://ostem.org/Page/scholarship-program) - $2,500-$5,000 (multiple opportunities)
 - [Out to Innovate Scholarships](https://www.outtoinnovate.org/scholarships) - $2,500 (STEM undergraduates)
-- [Microsoft Research Dissertation Grant](https://www.microsoft.com/en-us/research/academic-program/dissertation-grant/) - $25,000 (PhD in computing)
 - [Ben Barres Spotlight Awards](https://elifesciences.org/inside-elife/e5271d84/ben-barres-spotlight-awards) - Up to $5,000 (conference/research support)
 
 [📚 See all LGBTQ+ grants →](./docs/diversity-inclusion/lgbtq/README.md)
@@ -273,13 +270,11 @@ Support for underrepresented researchers across all career stages - from high sc
 
 **Federal Supplements**
 - [NIH Research Supplements to Promote Diversity](https://grants.nih.gov/grants/guide/pa-files/PA-23-189.html) - Variable (accommodations for active NIH grants)
-- [NSF FASED (Facilitation Awards)](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5482) - Variable (assistive technology, accommodations)
+- [NSF FASED (Facilitation Awards)](https://www.nsf.gov/policies/pappg) - Variable (assistive technology, accommodations)
 
-**Direct Scholarships (5 highlighted)**
-- [Google Lime Scholarship](https://www.limeconnect.com/programs/page/google-lime-scholarship) - $10,000 US / $5,000 Canada (CS/CE students)
-- [Microsoft Disability Scholarship](https://accessscholarships.com/scholarship/microsoft-disability-scholarship/) - $5,000/year renewable × 4 years (high school to college)
+**Direct Scholarships**
+- [Microsoft Disability Scholarship](https://www.microsoft.com/en-us/diversity/programs/microsoftdisabilityscholarship) - $5,000/year, renewable for up to three years (high school to college)
 - [NFB Scholarship Program](https://nfb.org/scholarships) - $8,000 (30 awards annually for blind students)
-- [Microsoft Research Dissertation Grant](https://www.microsoft.com/en-us/research/academic-program/dissertation-grant/) - $25,000 (PhD computing)
 - [Snowdon Masters Scholarships](https://www.snowdontrust.org/financial-awards/scholarships/) - Up to £30,000 (UK master's degrees, global applicants)
 
 [📚 See all disability grants →](./docs/diversity-inclusion/disability/README.md)
@@ -291,10 +286,8 @@ Support for underrepresented researchers across all career stages - from high sc
 - [Dell Scholars Program](https://www.dellscholars.org/) - $20,000 + laptop + textbook credits (500 scholars/year)
 - [Horatio Alger Scholarships](https://scholars.horatioalger.org/) - $25,000 National / $10,000 State (105 National + state awards)
 
-**Graduate & Beyond (4 highlighted)**
-- [McNair Scholars Program](https://mcnairscholars.com/) - Research stipends + GRE prep + grad school support (200+ institutions)
-- [Ford Foundation Fellowships](https://nrc58.nas.edu/FordFellows) - $27,000 (Predoctoral), $25,000 (Dissertation), $50,000 (Postdoctoral)
-- [GFSD Fellowship](https://www.swe.org/scholarships/graduate-fellowships-for-stem-diversity/) - $20,000/year (STEM diversity)
+**College & Graduate School**
+- [McNair Scholars Program](https://www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/ronald-e-mcnair-postbaccalaureate-achievement-program) - Research stipends + GRE prep + grad school support (200+ institutions)
 - [TIAA First-Generation Scholarship](https://scholarshipamerica.org/scholarship/tiaa/) - $5,000-$10,000 (current undergraduates)
 
 [📚 See all first-gen & low-income grants →](./docs/diversity-inclusion/first-gen/README.md)
@@ -649,7 +642,6 @@ A hand-picked directory from our curated dataset, organized by funding organizat
 |------------|--------|----------|
 | [AEA Summer Training Program](https://www.aeaweb.org/about-aea/committees/aeasp) | $3,250 stipend + 12 college credits; tuition, housing & travel covered | Students / PhD |
 | [FAPESP Young Investigator Grant](https://fapesp.br/en/yia) | Up to 48 months of project funding + fellowships | Postdocs / ECRs, Faculty / PI |
-| [IGEN Travel Grants](https://igenetwork.org/travel-grants) | Up to $1,000 (registration + travel) | Students / PhD, Postdocs / ECRs |
 | [Israel Science Foundation (ISF) Research Grants](https://www.isf.org.il/) | ~ILS 180,000–198,000/year per grant (field-dependent) | Faculty / PI, Postdocs / ECRs |
 | [MLA Humanities Innovation Grants](https://www.mla.org/Resources/Career/MLA-Grants-and-Awards/Humanities-Innovation-Grants) | $3,000 grant (up to $1,500 team stipend) | Faculty / PI, Students / PhD |
 | [SACNAS NDiSTEM Conference Travel Scholarships](https://www.sacnas.org/conference/travel-scholarships) | Travel + shared lodging + registration | Students / PhD |

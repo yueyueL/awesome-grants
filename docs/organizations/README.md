@@ -293,6 +293,10 @@ All 178 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 - **[Prototype Fund (Germany)](https://prototypefund.de/en/)** — Up to €47,500 per person (€95,000 per team) over 6 months · Deadline: Funding rounds announced on the website · For: OSS maintainers, Indie builders / microgrants
 
+### GFSD (formerly the National Physical Science Consortium)
+
+- **[Graduate Fellowships for STEM Development (GFSD)](https://stemfellowships.org/)** — $20,000/year allowance; partner universities cover tuition and fees · Deadline: January 31, 2027 (2027 cycle) · For: Students / PhD
+
 ### GitHub
 
 - **[GitHub Secure Open Source Fund](https://github.com/open-source/github-secure-open-source-fund)** — $10,000 per project, paid in tranches · Deadline: Rolling · For: OSS maintainers
@@ -343,10 +347,6 @@ All 178 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 ## I
 {: #letter-i }
-
-### Inclusive Graduate Education Network (NSF INCLUDES Alliance)
-
-- **[IGEN Travel Grants](https://igenetwork.org/travel-grants)** — Up to $1,000 (registration + travel) · Deadline: Rolling (quarterly review: Oct 1, Dec 1, Mar 1, Jun 1) · For: Students / PhD, Postdocs / ECRs
 
 ### Intel Labs
 

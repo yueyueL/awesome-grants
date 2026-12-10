@@ -1965,29 +1965,6 @@
       "description": "Establishes early-career researchers with international experience as independent group leaders at institutions in São Paulo, Brazil, across all fields"
     },
     {
-      "name": "IGEN Travel Grants",
-      "organization": "Inclusive Graduate Education Network (NSF INCLUDES Alliance)",
-      "url": "https://igenetwork.org/travel-grants",
-      "amount": "Up to $1,000 (registration + travel)",
-      "audience": [
-        "Students / PhD",
-        "Postdocs / ECRs"
-      ],
-      "region": [
-        "US"
-      ],
-      "type": [
-        "Travel & Conference Grants",
-        "Microgrants"
-      ],
-      "domains": [
-        "Engineering & Physical Sciences",
-        "Environment & Earth"
-      ],
-      "deadline": "Rolling (quarterly review: Oct 1, Dec 1, Mar 1, Jun 1)",
-      "description": "Travel grants of up to $1,000 helping Black, Latinx, and Indigenous graduate students and postdocs attend physical-science society meetings and professional development events"
-    },
-    {
       "name": "Israel Science Foundation (ISF) Research Grants",
       "organization": "Israel Science Foundation (ISF)",
       "url": "https://www.isf.org.il/",
@@ -4005,6 +3982,26 @@
       ],
       "deadline": "Annual (September-October; varies by agency)",
       "description": "Harmonized tri-agency postdoctoral award that replaced the Banting and agency postdoctoral fellowships"
+    },
+    {
+      "name": "Graduate Fellowships for STEM Development (GFSD)",
+      "organization": "GFSD (formerly the National Physical Science Consortium)",
+      "url": "https://stemfellowships.org/",
+      "amount": "$20,000/year allowance; partner universities cover tuition and fees",
+      "audience": [
+        "Students / PhD"
+      ],
+      "region": [
+        "US"
+      ],
+      "type": [
+        "Fellowships"
+      ],
+      "domains": [
+        "Engineering & Physical Sciences"
+      ],
+      "deadline": "January 31, 2027 (2027 cycle)",
+      "description": "Merit-based fellowship for U.S. citizens in full-time graduate study (mostly PhDs) in the physical sciences and related engineering fields, with paid summer internships at a sponsoring employer; support usually lasts 2-6 years"
     }
   ]
 }

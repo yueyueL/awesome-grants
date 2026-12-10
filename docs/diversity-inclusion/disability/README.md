@@ -29,7 +29,7 @@ Support available through two distinct pathways: federal agencies supplement exi
 
 **Organization**: National Institutes of Health (NIH)
 **Amount**: Varies (based on need)
-**Deadline**: Rolling
+**Deadline**: The current notice (PA-23-189) was set to expire in May 2026; check the NIH Guide for a reissue
 **Eligibility**: Individuals with disabilities working on active NIH grants
 
 **How it works**: If you (or a student/postdoc in your lab) have a disability, you can request supplemental funding to an **existing NIH grant** to:
@@ -42,7 +42,7 @@ This is NOT a standalone grant—it enhances funding already awarded to a PI. Ca
 
 ---
 
-### [NSF FASED (Facilitation Awards for Scientists and Engineers with Disabilities)](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5482)
+### [NSF FASED (Facilitation Awards for Scientists and Engineers with Disabilities)](https://www.nsf.gov/policies/pappg)
 
 **Organization**: National Science Foundation (NSF)
 **Amount**: Varies (accommodation-based)
@@ -55,20 +55,11 @@ NSF's parallel to NIH supplements. Provides funding for:
 - Readers, interpreters, or personal assistants
 - Other accommodation-related costs
 
-Can be requested **in addition to** a regular NSF grant or as a supplement to an existing award.
+Requested under Chapter II.F of NSF's Proposal & Award Policies & Procedures Guide (PAPPG), either with a regular proposal or as a supplement to an existing award.
 
 ---
 
 ## Direct Scholarships
-
-### [Google Lime Scholarship](https://www.limeconnect.com/programs/page/google-lime-scholarship)
-
-**Organization**: Google & Lime Connect
-**Amount**: $10,000 (US) / $5,000 (Canada)
-**Deadline**: December (annually)
-**Eligibility**: Students with disabilities pursuing Computer Science or Computer Engineering degrees
-
-Prestigious scholarship for students with visible or invisible disabilities in computing fields. Includes invitation to Google's annual scholars retreat.
 
 ---
 
@@ -116,27 +107,16 @@ Small but meaningful grant specifically for graduate students with disabilities 
 
 ---
 
-### [Microsoft Disability Scholarship](https://accessscholarships.com/scholarship/microsoft-disability-scholarship/)
+### [Microsoft Disability Scholarship](https://www.microsoft.com/en-us/diversity/programs/microsoftdisabilityscholarship)
 
 **Organization**: Microsoft
-**Amount**: $5,000/year (renewable for up to 4 years, total $20,000)
+**Amount**: $5,000/year, renewable for up to three years
 **Deadline**: April (annually)
 **Eligibility**: High school seniors with disabilities pursuing technology or law/business careers
 
 Renewable scholarship for high school students living with a disability (per WHO definition) planning to attend 2-year or 4-year college targeting technology industry careers. Requires 3.0 GPA and demonstrates financial need.
 
 **Regions**: Must attend a college in the U.S. (or college with U.S. financial affiliation). U.S. and international students can apply if studying at eligible U.S. institution.
-
----
-
-### [Microsoft Research Dissertation Grant](https://www.microsoft.com/en-us/research/academic-program/dissertation-grant/)
-
-**Organization**: Microsoft
-**Amount**: $25,000
-**Deadline**: September (annually)
-**Eligibility**: Ph.D. students in computing from diverse backgrounds (explicitly includes people with disabilities)
-
-Major grant for Ph.D. students from underrepresented groups, including people with disabilities, in computing-related fields.
 
 ---
 
@@ -153,11 +133,11 @@ Annual scholarship for students with disabilities majoring in fields related to 
 
 ---
 
-### [Switzer Research Fellowship Program](https://www.air.org/project/switzer-research-fellowships)
+### [Switzer Research Fellowship Program](https://acl.gov/programs/research-and-development/switzer-research-fellowship-program)
 
 **Organization**: National Institute on Disability, Independent Living, and Rehabilitation Research (NIDILRR)
-**Amount**: Up to $60,000
-**Deadline**: Varies
+**Amount**: Varies by fellowship type (set in each year's NIDILRR notice)
+**Deadline**: Annual notices on Grants.gov
 **Eligibility**: Graduate students and researchers pursuing disability-related research
 
 **Merit-based research fellowship** supporting:
@@ -191,37 +171,9 @@ For students with hearing loss (60dB+ in both ears before age 4) who use listeni
 
 ---
 
-## Federal Research & Institutional Programs
-
-### [NSF Workplace Equity for Persons with Disabilities in STEM](https://www.nsf.gov/funding/opportunities/workplace-equity-persons-disabilities-stem-stem-education/)
-
-**Organization**: National Science Foundation (NSF)
-**Amount**: Up to $1,500,000 over 5 years
-**Deadline**: Check NSF website for current cycle
-**Eligibility**: U.S. institutions conducting research on accessible STEM workplaces
-
-Research grants advancing knowledge about accessible STEM workplaces. Projects must include researchers with disabilities. Supports investigations into workplace barriers, accommodation effectiveness, and systemic change for disability inclusion in STEM.
-
-**Note**: This is a research grant (institutions apply), not individual funding.
-
----
-
-### [NSF STEM-APWD (STEM for All: Persons with Disabilities)](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5482)
-
-**Organization**: National Science Foundation (NSF)
-**Amount**: Conference proposals up to $100,000; Supplemental funding varies
-**Deadline**: Rolling
-**Eligibility**: PIs with or without disabilities on existing NSF awards
-
-Two components:
-1. **Conference support**: Funding for convenings focused on disability and STEM intersections
-2. **Supplemental funding**: For disability-focused activities within existing NSF grants
-
----
-
 ## Mentoring & Professional Development Programs
 
-### [AccessComputing Team Member Support](https://www.washington.edu/accesscomputing/)
+### [AccessComputing Student Team](https://accesscomputing.uw.edu/)
 
 **Organization**: University of Washington, NSF-funded
 **Amount**: Varies (conference funding, travel support, tutoring, mentoring)
@@ -302,14 +254,12 @@ Generous scholarships empowering exceptional disabled students to pursue master'
 | Grant Name | Organization | Amount | Type | Eligibility | Link |
 |------------|--------------|--------|------|-------------|------|
 | NIH Diversity Supplements (PA-23-189) | NIH | Varies | Supplement | Active NIH grants | [Apply](https://grants.nih.gov/grants/guide/pa-files/PA-23-189.html) |
-| NSF FASED | NSF | Varies | Supplement | NSF grantees | [Apply](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5482) |
-| Google Lime Scholarship | Google/Lime Connect | $10K US/$5K CA | Direct | CS/CE Students | [Apply](https://www.limeconnect.com/programs/page/google-lime-scholarship) |
+| NSF FASED | NSF | Varies | Supplement | NSF grantees | [Apply](https://www.nsf.gov/policies/pappg) |
 | J&J Access-Ability | Johnson & Johnson | Varies | Direct | STEM Students | [Apply](https://www.jnj.com/) |
 | NFB Scholarship Program | NFB | $8,000 × 30 | Direct | Blind Students | [Apply](https://nfb.org/scholarships) |
 | ACB Scholarship Program | ACB | $2,000-$7,500 | Direct | Blind/VI Students | [Apply](https://acb.org/scholarships) |
 | FSD Graduate Grant | FSD | $1,000 | Direct | Grad STEM | [Apply](https://stemd.org/programs/science-graduate-student-grant) |
-| Microsoft Dissertation Grant | Microsoft | $25,000 | Direct | PhD Computing | [Apply](https://www.microsoft.com/en-us/research/) |
-| Switzer Fellowship | NIDILRR | $60,000 | Direct | Disability Research | [Apply](https://www.air.org/project/switzer-research-fellowships) |
+| Switzer Fellowship | NIDILRR | Varies | Direct | Disability Research | [Apply](https://acl.gov/programs/research-and-development/switzer-research-fellowship-program) |
 
 ---
 
@@ -331,9 +281,9 @@ Generous scholarships empowering exceptional disabled students to pursue master'
 ### Recommended Approach
 
 **For Students:**
-1. Apply to **direct scholarships first** (Google Lime, NFB, ACB, FSD)
+1. Apply to **direct scholarships first** (e.g., NFB, ACB, FSD, Microsoft Disability Scholarship)
 2. If working in a funded lab, ask PI about **NIH/NSF supplements**
-3. Target disability-specific AND broader diversity programs (e.g., Microsoft)
+3. Target disability-specific AND broader diversity programs
 
 **For Faculty/Postdocs:**
 1. If you have NIH/NSF funding, request a **supplement** for accommodations
@@ -345,15 +295,15 @@ Generous scholarships empowering exceptional disabled students to pursue master'
 - Both organizations offer strong community and networking beyond funding
 
 **For Computing Students:**
-- **Google Lime** is the flagship opportunity ($10K + scholar retreat)
-- **Microsoft Dissertation Grant** for PhD students ($25K)
+- **AccessComputing** offers mentoring, professional development and travel funding
+- **Microsoft Disability Scholarship** supports high school seniors heading to college for a tech career
 
 ---
 
 ## 🌟 Key Organizations
 
 ### Lime Connect
-Tech industry connector for students and professionals with disabilities. Partners with major companies (Google, Microsoft, etc.) for scholarships and career opportunities.
+Connects students and professionals with disabilities with employers. Runs scholarships with corporate partners, including the Johnson & Johnson Access-Ability Lime Scholarship.
 
 ### National Federation of the Blind (NFB)
 Largest and most influential organization of blind people in the US. Strong scholarship program with vibrant community.
@@ -370,9 +320,6 @@ Dedicated to supporting scientists and students with disabilities in STEM fields
 - [By Audience > Students](../../audience/students/README.md) - Student grants
 - [By Audience > Postdocs](../../audience/postdocs/README.md) - Postdoc opportunities
 - [Federal Funding](../../regions/us/README.md) - NIH & NSF programs
-
-**Cross-listed:**
-- [Microsoft Research Dissertation Grant](../lgbtq/README.md) - Also supports LGBTQI+ students
 
 ---
 
