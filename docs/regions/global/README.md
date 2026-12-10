@@ -15,14 +15,6 @@ Grants in this section are available to researchers and builders worldwide, rega
 
 ## Faculty / PI
 
-### [Sloan Research Fellowships](https://sloan.org/fellowships)
-
-**Organization**: Alfred P. Sloan Foundation | **Amount**: $75,000 over 2 years | **Deadline**: September (annually)
-
-For early-career scholars of exceptional promise
-
-*Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine
-
 ### [L'Oréal-UNESCO For Women in Science](https://www.forwomeninscience.com/)
 
 **Organization**: L'Oréal Foundation & UNESCO | **Amount**: €15,000 (International Rising Talents) | **Deadline**: Varies by country
@@ -245,7 +237,7 @@ Postdoctoral fellowships in life sciences
 
 ### [Schmidt Science Fellows](https://schmidtsciencefellows.org/)
 
-**Organization**: Schmidt Sciences | **Amount**: $100,000/year for 2 years | **Deadline**: Typically February
+**Organization**: Schmidt Sciences | **Amount**: Funded 12-24 month research placement (nomination by PhD institution) | **Deadline**: Typically February
 
 Postdoctoral program for STEM PhDs to pivot to new fields
 

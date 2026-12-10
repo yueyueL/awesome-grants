@@ -7,7 +7,7 @@ permalink: /docs/by-organization
 
 # 🏛️ Browse by Organization
 
-All 183 curated grants, grouped by the 133 organizations that fund them (A–Z). Looking for something specific? [Search all grants](../search/README.md) instead.
+All 181 curated grants, grouped by the 132 organizations that fund them (A–Z). Looking for something specific? [Search all grants](../search/README.md) instead.
 {: .ag-section-intro }
 
 [0–9](#num) · [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w) · [Z](#letter-z)
@@ -194,20 +194,16 @@ All 183 curated grants, grouped by the 133 organizations that fund them (A–Z).
 
 ### DARPA
 
-- **[DARPA Young Faculty Award (YFA)](https://www.darpa.mil/work-with-us/young-faculty-award)** — $500,000 over 2 years (Phase I) · Deadline: Typically August-September · For: Faculty / PI
+- **[DARPA Young Faculty Award (YFA)](https://www.darpa.mil/work-with-us/communities/academia/young-faculty-award)** — $500,000 over 2 years (Phase I) · Deadline: Annual research announcement (2027 call: full proposals due January 13, 2027) · For: Faculty / PI
 
 ### David and Lucile Packard Foundation
 
-- **[Packard Fellowships for Science and Engineering](https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/)** — $875,000 over 5 years · Deadline: Nomination-based · For: Faculty / PI
-
-### Department of Defense
-
-- **[Vannevar Bush Faculty Fellowship (VBFF)](https://basicresearch.defense.gov/Programs/Vannevar-Bush-Faculty-Fellowship/)** — Up to $3M over 5 years · Deadline: Annual (white paper stage typically fall) · For: Faculty / PI
+- **[Packard Fellowships for Science and Engineering](https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/)** — $875,000 over 5 years ($1.017M from the 2027 class) · Deadline: Nomination-based · For: Faculty / PI
 
 ### Department of Energy
 
 - **[DOE Computational Science Graduate Fellowship (DOE CSGF)](https://www.krellinst.org/csgf/)** — $45,000/year stipend + full tuition & fees, up to 4 years · Deadline: Mid-January (annually) · For: Students / PhD
-- **[DOE Early Career Research Program](https://science.osti.gov/early-career)** — $750,000 over 5 years · Deadline: Typically May (annually) · For: Faculty / PI
+- **[DOE Early Career Research Program](https://science.osti.gov/early-career)** — About $875,000 over 5 years (university researchers) · Deadline: Typically May (annually) · For: Faculty / PI
 
 ### Department of State
 
@@ -335,7 +331,7 @@ All 183 curated grants, grouped by the 133 organizations that fund them (A–Z).
 
 ### HHMI
 
-- **[Howard Hughes Medical Institute (HHMI) Investigators](https://www.hhmi.org/programs/investigator-program)** — ~$9-11 million over 7 years · Deadline: Nomination-based (every ~3 years) · For: Faculty / PI
+- **[Howard Hughes Medical Institute (HHMI) Investigators](https://www.hhmi.org/programs/investigators)** — Up to $10 million over the first 7-year term · Deadline: Open competition; the next one opens September 28, 2027 · For: Faculty / PI
 
 ### Hugging Face
 
@@ -462,11 +458,11 @@ All 183 curated grants, grouped by the 133 organizations that fund them (A–Z).
 
 ### NASA
 
-- **[NASA Postdoctoral Program](https://npp.orau.org/)** — $60,000-$80,000/year · Deadline: March, July, November · For: Postdocs / ECRs
+- **[NASA Postdoctoral Program](https://npp.orau.org/)** — Stipends from $70,000/year · Deadline: Not accepting applications at the moment; next cycle to be announced · For: Postdocs / ECRs
 
 ### National Endowment for the Humanities
 
-- **[NEH Fellowships](https://www.neh.gov/grants/research/fellowships)** — $5,000/month for 6-12 months · Deadline: April (annually) · For: Faculty / PI, Postdocs / ECRs
+- **[NEH Fellowships](https://www.neh.gov/grants/research/fellowships)** — $5,000/month for 6-12 months · Deadline: April (annually); the current competition only accepts projects on American history and culture and Western civilization · For: Faculty / PI, Postdocs / ECRs
 
 ### National Health and Medical Research Council
 
@@ -474,7 +470,7 @@ All 183 curated grants, grouped by the 133 organizations that fund them (A–Z).
 
 ### National Institutes of Health
 
-- **[NIH F31 Predoctoral Fellowship](https://researchtraining.nih.gov/programs/fellowships/f31)** — $25,000-$27,000 stipend + tuition · Deadline: April, August, December · For: Students / PhD
+- **[NIH F31 Predoctoral Fellowship](https://researchtraining.nih.gov/programs/fellowships/f31)** — NRSA predoctoral stipend + tuition and fees allowance · Deadline: April 8, August 8, December 8 · For: Students / PhD
 - **[NIH K99/R00 Pathway to Independence Award](https://grants.nih.gov/grants/guide/pa-files/PA-23-146.html)** — Up to $249,000 (K99) + $249,000/year (R00) · Deadline: February, June, October · For: Postdocs / ECRs
 - **[NIH R01 Research Project Grant](https://grants.nih.gov/grants/funding/r01.htm)** — Variable (typically $250,000-$500,000/year) · Deadline: Rolling (multiple cycles) · For: Faculty / PI, Postdocs / ECRs
 
@@ -488,11 +484,10 @@ All 183 curated grants, grouped by the 133 organizations that fund them (A–Z).
 
 ### National Science Foundation
 
-- **[NSF CAREER Award](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503214)** — $400,000 - $500,000 over 5 years · Deadline: July (annually) · For: Faculty / PI
-- **[NSF CISE Research Initiation Initiative (CRII)](https://www.nsf.gov/funding/opportunities/crii-computer-information-science-engineering-research-initiation/504952/nsf23-576)** — Up to $175,000 over 24 months · Deadline: September (annually) · For: Faculty / PI, Postdocs / ECRs
-- **[NSF Graduate Research Fellowship Program (GRFP)](https://www.nsfgrfp.org/)** — $37,000/year stipend + $12,000 cost of education · Deadline: October (annually) · For: Students / PhD
+- **[NSF CAREER Award](https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program)** — At least $400,000 over 5 years ($500,000 for BIO, ENG and OPP) · Deadline: Fourth Wednesday of July (annually) · For: Faculty / PI
+- **[NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/initiatives/grfp)** — $37,000/year stipend + $16,000 cost of education allowance · Deadline: October (annually) · For: Students / PhD
 - **[NSF Pathways to Enable Secure Open-Source Ecosystems (PESOSE)](https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506)** — Up to $300,000 (Track 1) or $1,500,000 (Tracks 2 and 3) · Deadline: See solicitation NSF 26-506 · For: Faculty / PI, OSS maintainers
-- **[NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/education.jsp?fund_type=3)** — $69,000/year salary + $10,000 research · Deadline: Varies by program · For: Postdocs / ECRs
+- **[NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/postdocs)** — Varies by program (e.g., PRFB: $110,000/year total) · Deadline: Varies by program · For: Postdocs / ECRs
 
 ### NLnet Foundation
 
@@ -538,7 +533,7 @@ All 183 curated grants, grouped by the 133 organizations that fund them (A–Z).
 
 ### Pew Charitable Trusts
 
-- **[Pew Scholars Program in Biomedical Sciences](https://www.pewtrusts.org/en/projects/pew-biomedical-scholars)** — $300,000 over 4 years · Deadline: Nomination-based (October) · For: Faculty / PI
+- **[Pew Scholars Program in Biomedical Sciences](https://www.pew.org/en/projects/pew-biomedical-scholars)** — $300,000 over 4 years · Deadline: Nomination-based (October) · For: Faculty / PI
 
 ### Python Software Foundation
 
@@ -580,7 +575,7 @@ All 183 curated grants, grouped by the 133 organizations that fund them (A–Z).
 
 ### Schmidt Sciences
 
-- **[Schmidt Science Fellows](https://schmidtsciencefellows.org/)** — $100,000/year for 2 years · Deadline: Typically February · For: Postdocs / ECRs
+- **[Schmidt Science Fellows](https://schmidtsciencefellows.org/)** — Funded 12-24 month research placement (nomination by PhD institution) · Deadline: Typically February · For: Postdocs / ECRs
 - **[Schmidt Sciences AI2050 Fellowship](https://ai2050.schmidtsciences.org/)** — Early Career $300K-$500K over 3 years; Senior Fellows 3-year award · Deadline: Annual, closed nomination (no open application) · For: Postdocs / ECRs, Faculty / PI
 
 ### Simons Foundation

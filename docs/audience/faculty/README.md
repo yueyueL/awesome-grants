@@ -18,7 +18,7 @@ Funding opportunities for research leaders and principal investigators establish
 
 ### [Howard Hughes Medical Institute (HHMI) Investigators](https://www.hhmi.org/programs/investigators)
 
-**Organization**: HHMI | **Amount**: ~$9-11 million over 7 years | **Deadline**: Nomination-based (every ~3 years)
+**Organization**: HHMI | **Amount**: Up to $10 million over the first 7-year term | **Deadline**: Open competition; the next one opens September 28, 2027
 
 **Region**: US | **Domains**: Life Sciences & Biomedicine
 
@@ -66,7 +66,7 @@ For outstanding scientists to establish independent research programs
 
 ### [DOE Early Career Research Program](https://science.osti.gov/early-career)
 
-**Organization**: Department of Energy | **Amount**: $750,000 over 5 years | **Deadline**: Typically May (annually)
+**Organization**: Department of Energy | **Amount**: About $875,000 over 5 years (university researchers) | **Deadline**: Typically May (annually)
 
 **Region**: US | **Domains**: Engineering & Physical Sciences, Computer Science & AI, Environment & Earth
 
@@ -80,9 +80,9 @@ Support for early-career university faculty in energy-related research
 
 Support for innovative research by junior faculty
 
-### [NSF CAREER Award](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503214)
+### [NSF CAREER Award](https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program)
 
-**Organization**: National Science Foundation | **Amount**: $400,000 - $500,000 over 5 years | **Deadline**: July (annually)
+**Organization**: National Science Foundation | **Amount**: At least $400,000 over 5 years ($500,000 for BIO, ENG and OPP) | **Deadline**: Fourth Wednesday of July (annually)
 
 **Region**: US | **Domains**: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy
 
@@ -168,13 +168,13 @@ For outstanding early-career researchers to start independent careers in Singapo
 
 ### [Packard Fellowships for Science and Engineering](https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/)
 
-**Organization**: David and Lucile Packard Foundation | **Amount**: $875,000 over 5 years | **Deadline**: Nomination-based
+**Organization**: David and Lucile Packard Foundation | **Amount**: $875,000 over 5 years ($1.017M from the 2027 class) | **Deadline**: Nomination-based
 
 **Region**: US | **Domains**: Computer Science & AI, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth
 
 For innovative early-career scientists and engineers
 
-### [Pew Scholars Program in Biomedical Sciences](https://www.pewtrusts.org/en/projects/pew-biomedical-scholars)
+### [Pew Scholars Program in Biomedical Sciences](https://www.pew.org/en/projects/pew-biomedical-scholars)
 
 **Organization**: Pew Charitable Trusts | **Amount**: $300,000 over 4 years | **Deadline**: Nomination-based (October)
 
@@ -194,7 +194,7 @@ For early-career biomedical researchers
 
 **Organization**: Alfred P. Sloan Foundation | **Amount**: $75,000 over 2 years | **Deadline**: September (annually)
 
-**Region**: US, Global | **Domains**: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine
+**Region**: US, Canada | **Domains**: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine
 
 For early-career scholars of exceptional promise
 
@@ -208,7 +208,7 @@ For experienced researchers to undertake significant research
 
 ### [NEH Fellowships](https://www.neh.gov/grants/research/fellowships)
 
-**Organization**: National Endowment for the Humanities | **Amount**: $5,000/month for 6-12 months | **Deadline**: April (annually)
+**Organization**: National Endowment for the Humanities | **Amount**: $5,000/month for 6-12 months | **Deadline**: April (annually); the current competition only accepts projects on American history and culture and Western civilization
 
 **Region**: US | **Domains**: Humanities & Arts, Social Sciences & Policy
 

@@ -29,9 +29,9 @@ Research project grants support specific research questions and programs. Unlike
 
 ### United States
 
-**[NSF CAREER Award](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503214)**
-- Amount: $400,000 - $500,000 over 5 years
-- Deadline: July (annually)
+**[NSF CAREER Award](https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program)**
+- Amount: At least $400,000 over 5 years ($500,000 for BIO, ENG and OPP)
+- Deadline: Fourth Wednesday of July (annually)
 - Audience: Early-career faculty
 - Domains: All NSF disciplines
 - Description: Early-career faculty development award integrating research and education
@@ -51,15 +51,15 @@ Research project grants support specific research questions and programs. Unlike
 - Description: Support for innovative research by junior faculty in DARPA mission areas
 
 **[DOE Early Career Research Program](https://science.osti.gov/early-career)**
-- Amount: $750,000 over 5 years
+- Amount: About $875,000 over 5 years (university researchers)
 - Deadline: Typically May (annually)
 - Audience: Early-career faculty
 - Domains: Energy, physics, materials, computing
 - Description: Support for early-career university faculty in energy-related research
 
 **[Howard Hughes Medical Institute (HHMI) Investigators](https://www.hhmi.org/programs/investigators)**
-- Amount: ~$9-11 million over 7 years
-- Deadline: Nomination-based (every ~3 years)
+- Amount: Up to $10 million over the first 7-year term
+- Deadline: Open competition; the next one opens September 28, 2027
 - Audience: Established faculty
 - Domains: Biomedical sciences
 - Description: Major support for outstanding biomedical researchers

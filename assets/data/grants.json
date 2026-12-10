@@ -1,12 +1,12 @@
 {
   "generated_at": "2026-12-10T07:57:13+00:00",
-  "total_grants": 183,
+  "total_grants": 181,
   "grants": [
     {
       "name": "NSF Graduate Research Fellowship Program (GRFP)",
       "organization": "National Science Foundation",
-      "url": "https://www.nsfgrfp.org/",
-      "amount": "$37,000/year stipend + $12,000 cost of education",
+      "url": "https://www.nsf.gov/funding/initiatives/grfp",
+      "amount": "$37,000/year stipend + $16,000 cost of education allowance",
       "audience": [
         "Students / PhD"
       ],
@@ -30,8 +30,8 @@
     {
       "name": "NSF CAREER Award",
       "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503214",
-      "amount": "$400,000 - $500,000 over 5 years",
+      "url": "https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program",
+      "amount": "At least $400,000 over 5 years ($500,000 for BIO, ENG and OPP)",
       "audience": [
         "Faculty / PI"
       ],
@@ -49,7 +49,7 @@
         "Environment & Earth",
         "Social Sciences & Policy"
       ],
-      "deadline": "July (annually)",
+      "deadline": "Fourth Wednesday of July (annually)",
       "description": "Early-career faculty development award"
     },
     {
@@ -77,7 +77,7 @@
       "name": "NIH F31 Predoctoral Fellowship",
       "organization": "National Institutes of Health",
       "url": "https://researchtraining.nih.gov/programs/fellowships/f31",
-      "amount": "$25,000-$27,000 stipend + tuition",
+      "amount": "NRSA predoctoral stipend + tuition and fees allowance",
       "audience": [
         "Students / PhD"
       ],
@@ -90,7 +90,7 @@
       "domains": [
         "Life Sciences & Biomedicine"
       ],
-      "deadline": "April, August, December",
+      "deadline": "April 8, August 8, December 8",
       "description": "Individual predoctoral fellowship for biomedical research"
     },
     {
@@ -117,7 +117,7 @@
       "name": "DOE Early Career Research Program",
       "organization": "Department of Energy",
       "url": "https://science.osti.gov/early-career",
-      "amount": "$750,000 over 5 years",
+      "amount": "About $875,000 over 5 years (university researchers)",
       "audience": [
         "Faculty / PI"
       ],
@@ -139,7 +139,7 @@
       "name": "NASA Postdoctoral Program",
       "organization": "NASA",
       "url": "https://npp.orau.org/",
-      "amount": "$60,000-$80,000/year",
+      "amount": "Stipends from $70,000/year",
       "audience": [
         "Postdocs / ECRs"
       ],
@@ -154,13 +154,13 @@
         "Environment & Earth",
         "Computer Science & AI"
       ],
-      "deadline": "March, July, November",
+      "deadline": "Not accepting applications at the moment; next cycle to be announced",
       "description": "Postdoctoral fellowships at NASA centers"
     },
     {
       "name": "DARPA Young Faculty Award (YFA)",
       "organization": "DARPA",
-      "url": "https://www.darpa.mil/work-with-us/young-faculty-award",
+      "url": "https://www.darpa.mil/work-with-us/communities/academia/young-faculty-award",
       "amount": "$500,000 over 2 years (Phase I)",
       "audience": [
         "Faculty / PI"
@@ -175,14 +175,14 @@
         "Computer Science & AI",
         "Engineering & Physical Sciences"
       ],
-      "deadline": "Typically August-September",
+      "deadline": "Annual research announcement (2027 call: full proposals due January 13, 2027)",
       "description": "Support for innovative research by junior faculty"
     },
     {
       "name": "NSF Postdoctoral Research Fellowships",
       "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/education.jsp?fund_type=3",
-      "amount": "$69,000/year salary + $10,000 research",
+      "url": "https://www.nsf.gov/funding/postdocs",
+      "amount": "Varies by program (e.g., PRFB: $110,000/year total)",
       "audience": [
         "Postdocs / ECRs"
       ],
@@ -221,7 +221,7 @@
         "Humanities & Arts",
         "Social Sciences & Policy"
       ],
-      "deadline": "April (annually)",
+      "deadline": "April (annually); the current competition only accepts projects on American history and culture and Western civilization",
       "description": "Support for advanced research in the humanities"
     },
     {
@@ -737,8 +737,7 @@
         "Faculty / PI"
       ],
       "region": [
-        "US",
-        "Global"
+        "US"
       ],
       "type": [
         "Fellowships"
@@ -750,13 +749,13 @@
         "Life Sciences & Biomedicine"
       ],
       "deadline": "September (annually)",
-      "description": "For early-career scholars of exceptional promise"
+      "description": "Two-year fellowships for early-career, tenure-track faculty in the US and Canada; candidates are nominated by their department."
     },
     {
       "name": "Schmidt Science Fellows",
       "organization": "Schmidt Sciences",
       "url": "https://schmidtsciencefellows.org/",
-      "amount": "$100,000/year for 2 years",
+      "amount": "Funded 12-24 month research placement (nomination by PhD institution)",
       "audience": [
         "Postdocs / ECRs"
       ],
@@ -804,7 +803,7 @@
       "name": "Packard Fellowships for Science and Engineering",
       "organization": "David and Lucile Packard Foundation",
       "url": "https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/",
-      "amount": "$875,000 over 5 years",
+      "amount": "$875,000 over 5 years ($1.017M from the 2027 class)",
       "audience": [
         "Faculty / PI"
       ],
@@ -826,7 +825,7 @@
     {
       "name": "Pew Scholars Program in Biomedical Sciences",
       "organization": "Pew Charitable Trusts",
-      "url": "https://www.pewtrusts.org/en/projects/pew-biomedical-scholars",
+      "url": "https://www.pew.org/en/projects/pew-biomedical-scholars",
       "amount": "$300,000 over 4 years",
       "audience": [
         "Faculty / PI"
@@ -868,8 +867,8 @@
     {
       "name": "Howard Hughes Medical Institute (HHMI) Investigators",
       "organization": "HHMI",
-      "url": "https://www.hhmi.org/programs/investigator-program",
-      "amount": "~$9-11 million over 7 years",
+      "url": "https://www.hhmi.org/programs/investigators",
+      "amount": "Up to $10 million over the first 7-year term",
       "audience": [
         "Faculty / PI"
       ],
@@ -882,7 +881,7 @@
       "domains": [
         "Life Sciences & Biomedicine"
       ],
-      "deadline": "Nomination-based (every ~3 years)",
+      "deadline": "Open competition; the next one opens September 28, 2027",
       "description": "Major support for outstanding biomedical researchers"
     },
     {
@@ -2258,51 +2257,6 @@
       ],
       "deadline": "October (annually)",
       "description": "Fully funded grants for U.S. graduating seniors, graduate students, and young professionals to study, research, or teach English in 140+ countries"
-    },
-    {
-      "name": "NSF CISE Research Initiation Initiative (CRII)",
-      "organization": "National Science Foundation",
-      "url": "https://www.nsf.gov/funding/opportunities/crii-computer-information-science-engineering-research-initiation/504952/nsf23-576",
-      "amount": "Up to $175,000 over 24 months",
-      "audience": [
-        "Faculty / PI",
-        "Postdocs / ECRs"
-      ],
-      "region": [
-        "US"
-      ],
-      "type": [
-        "Research Project Grants"
-      ],
-      "domains": [
-        "Computer Science & AI"
-      ],
-      "deadline": "September (annually)",
-      "description": "Builds research independence for early-career CISE faculty at non-R1 institutions who lack access to adequate organizational resources"
-    },
-    {
-      "name": "Vannevar Bush Faculty Fellowship (VBFF)",
-      "organization": "Department of Defense",
-      "url": "https://basicresearch.defense.gov/Programs/Vannevar-Bush-Faculty-Fellowship/",
-      "amount": "Up to $3M over 5 years",
-      "audience": [
-        "Faculty / PI"
-      ],
-      "region": [
-        "US"
-      ],
-      "type": [
-        "Fellowships",
-        "Research Project Grants"
-      ],
-      "domains": [
-        "Computer Science & AI",
-        "Engineering & Physical Sciences",
-        "Life Sciences & Biomedicine",
-        "Data & Math"
-      ],
-      "deadline": "Annual (white paper stage typically fall)",
-      "description": "DoD's most prestigious single-investigator award supporting bold, transformative basic research by senior faculty at U.S. institutions"
     },
     {
       "name": "Gemini for Research (Gemini API credits)",

@@ -49,24 +49,22 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 ### Students / PhD
 
 **Graduate Fellowships**
-- [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsfgrfp.org/) - $37,000/year stipend + $12,000 education costs (US)
-- [NIH F31 Predoctoral Fellowship](https://grants.nih.gov/funding/activity-codes/F31) - $25,000-$27,000 stipend + tuition (US)
+- [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/initiatives/grfp) - $37,000/year stipend + $16,000 cost of education allowance (US)
+- [NIH F31 Predoctoral Fellowship](https://grants.nih.gov/funding/activity-codes/F31) - NRSA predoctoral stipend + tuition and fees allowance; due April 8, August 8 and December 8 (US)
 - [Marie Skłodowska-Curie Individual Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) - €5,000/month + mobility (EU/Global)
 - [Vanier Canada Graduate Scholarships](https://vanier.gc.ca/en/home-accueil.html) - CAD $50,000/year for 3 years (Canada)
 
 **Industry PhD Fellowships** [📚 See full list →](./docs/types/industry-phd-fellowships/README.md)
 
 *Technology & AI Companies (7 programs)*
-- [Google PhD Fellowship](https://research.google/programs-and-events/phd-fellowship/) - $85,000/year for 2 years (Global, nomination-based)
-- [Microsoft Research PhD Fellowship](https://www.microsoft.com/en-us/research/academic-program/phd-fellowship/) - Full tuition + $42,000/year for 2 years (US/Canada)
-- [Meta Research PhD Fellowship](https://research.facebook.com/fellowship/) - Tuition + $42,000/year for 2 years (Global)
+- [Google PhD Fellowship](https://research.google/programs-and-events/phd-fellowship/) - $85,000/year for up to 2 years in the US and Canada; amounts differ by region (university nomination only)
 - [Intel PhD Fellowship](https://www.intel.com/content/www/us/en/research/intel-research.html) - Full tuition + fees + stipend + equipment/travel (U.S. only, 26 annually)
 - [ByteDance Scholarship](https://scholarship.bytedance.com/) - RMB 100,000 (~$13,800) + mentorship (Greater China & Singapore)
 - [Cohere Research Scholars](https://cohere.com/research/scholars) - 8 months full-time, industry salary (Remote-first, global)
-- [NVIDIA Graduate Fellowship](https://research.nvidia.com/graduate-fellowships) - Up to $60,000/year + internship (Global)
+- [NVIDIA Graduate Fellowship](https://research.nvidia.com/graduate-fellowships) - Up to $60,000 per award plus a required summer internship (Global)
 
 *Quantitative Finance & Trading (8 programs)*
-- [Two Sigma PhD Fellowship](https://www.twosigma.com/graduate-students/phd-fellowships/) - $160,000 total over 2 years (U.S., direct application)
+- [Two Sigma PhD Fellowship](https://www.twosigma.com/graduate-students/phd-fellowships/) - Up to $75,000/year for 2 years plus a $10,000 award (U.S., direct application)
 - [Jane Street Graduate Research Fellowship](https://www.janestreet.com/join-jane-street/programs-and-events/graduate-research-fellowship/) - Full tuition + $45,000 stipend (US/Canada/UK/EU/AU/NZ)
 - [Citadel GQS PhD Fellowship](https://www.citadel.com/careers/students/gqs-phd-fellowship/) - Up to $100,000 (U.S. only, 3 tracks)
 - [Jump Trading PhD Fellowship](https://www.jumptrading.com/fellowship-program) - Full tuition + ~$50,000 stipend (U.S., 6 tracks)
@@ -151,19 +149,19 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 
 **Postdoctoral Fellowships**
 - [Marie Skłodowska-Curie Individual Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) - €5,000/month + mobility allowance (EU/Global)
-- [NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/education.jsp?fund_type=3) - $69,000/year + $10,000 research (US)
+- [NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/postdocs) - Varies by program, e.g. $110,000/year total for Postdoctoral Research Fellowships in Biology (US)
 - [EMBO Long-Term Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/) - ~€5,000/month + allowances (EU/Global, life sciences)
-- [Schmidt Science Fellows](https://schmidtsciencefellows.org/) - $100,000/year for 2 years (Global, interdisciplinary STEM)
+- [Schmidt Science Fellows](https://schmidtsciencefellows.org/) - Funded 12-24 month research placement; candidates are nominated by their PhD institution (Global, interdisciplinary STEM)
 - [Canada Postdoctoral Research Award (CPRA)](https://www.nserc-crsng.gc.ca/Students-Etudiants/PD-NP/cpra-bprc_eng.asp) - CAD $70,000/year for 2 years (Canada, replaces Banting)
 
 **Transition to Independence**
-- [NIH K99/R00 Pathway to Independence](https://www.niddk.nih.gov/research-funding/process/apply/funding-mechanisms/k-awards/k99-r00) - Up to $249,000 (K99) + $249,000/year (R00) (US)
+- [NIH K99/R00 Pathway to Independence](https://www.niddk.nih.gov/research-funding/process/apply/funding-mechanisms/k-awards/k99-r00) - K99 phase capped by each NIH institute (e.g., $90,000/year at NIDDK); R00 phase up to $249,000/year (US)
 - [UKRI Future Leaders Fellowships](https://www.ukri.org/what-we-do/developing-people-and-skills/future-leaders-fellowships/) - £1-1.5 million over 4-7 years (UK)
 - [Royal Society University Research Fellowships](https://royalsociety.org/grants/university-research/) - Up to £1.87M over 8 years (UK, 3-8 years post-PhD)
 - [ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant) - €1.5 million over 5 years (EU, 2-7 years post-PhD)
 
 **Regional Programs**
-- [NASA Postdoctoral Program](https://npp.orau.org/) - $60,000-$80,000/year at NASA centers (US)
+- [NASA Postdoctoral Program](https://npp.orau.org/) - Stipends from $70,000/year at NASA centers; not accepting applications at the moment (US)
 - [Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship) - €2,670-€3,170/month (Germany)
 - [JSPS Postdoctoral Fellowship](https://www.jsps.go.jp/english/e-fellow/) - ¥362,000/month + research allowance (Japan)
 - [ARC DECRA](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra) - A$465,000 over 3 years (Australia)
@@ -177,9 +175,9 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 ### Faculty / PI
 
 **Early Career Awards**
-- [NSF CAREER Award](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503214) - $400,000-$500,000 over 5 years (US)
+- [NSF CAREER Award](https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program) - At least $400,000 over 5 years ($500,000 for BIO, ENG and OPP) (US)
 - [ERC Starting Grant](https://erc.europa.eu/funding/starting-grants) - €1.5 million over 5 years (EU, 2-7 years post-PhD)
-- [DOE Early Career Research Program](https://science.osti.gov/early-career) - $750,000 over 5 years (US, energy research)
+- [DOE Early Career Research Program](https://science.osti.gov/early-career) - About $875,000 over 5 years for university researchers (US, energy research)
 - [DARPA Young Faculty Award](https://www.darpa.mil/work-with-us/communities/academia/young-faculty-award) - $500,000 over 2 years (US)
 
 **Mid-Career Programs**
@@ -188,12 +186,12 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 
 **Senior & Prestigious Awards**
 - [ERC Advanced Grant](https://erc.europa.eu/funding/advanced-grants) - €2.5 million over 5 years (EU)
-- [HHMI Investigators](https://www.hhmi.org/programs/investigators) - ~$9-11 million over 7 years (US, nomination-based)
-- [Sloan Research Fellowships](https://sloan.org/fellowships) - $75,000 over 2 years (US/Global, early career)
-- [Packard Fellowships](https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/) - $875,000 over 5 years (US, nomination-based)
+- [HHMI Investigators](https://www.hhmi.org/programs/investigators) - Up to $10 million over the first 7-year term (US, open competition for lab heads)
+- [Sloan Research Fellowships](https://sloan.org/fellowships) - $75,000 over 2 years (faculty in the US and Canada, early career)
+- [Packard Fellowships](https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/) - $875,000 over 5 years ($1.017M from the 2027 class) (US, nomination-based)
 - [MacArthur Fellows](https://www.macfound.org/programs/awards/fellows/) - $800,000 over 5 years unrestricted (US, nomination-only - individuals cannot apply directly)
 - [Simons Investigators](https://www.simonsfoundation.org/funding-opportunities/) - Variable, substantial multi-year support (Math, Physics, CS, Astrophysics)
-- [Pew Biomedical Scholars](https://www.pewtrusts.org/en/projects/pew-biomedical-scholars) - $300,000 over 4 years (US, biomedical, nomination-based)
+- [Pew Biomedical Scholars](https://www.pew.org/en/projects/pew-biomedical-scholars) - $300,000 over 4 years (US, biomedical, nomination-based)
 - [Kavli Foundation Programs](https://www.kavlifoundation.org/) - Variable, major institute funding (Astrophysics, Nanoscience, Neuroscience, Theoretical Physics)
 
 **Research Project Grants**
@@ -321,7 +319,7 @@ Support for underrepresented researchers across all career stages - from high sc
 
 **Open to All Nationalities**
 - Marie Skłodowska-Curie Fellowships (EU/Global)
-- Schmidt Science Fellows ($100,000/year for 2 years)
+- Schmidt Science Fellows (12-24 month research placement)
 - GitHub Sponsors (community-funded)
 - NLnet Foundation (€5,000-€50,000)
 - Mozilla Foundation (grants and fellowships)
@@ -332,9 +330,9 @@ Support for underrepresented researchers across all career stages - from high sc
 ### United States
 
 **Federal Funding**
-- [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsfgrfp.org/)
-- [NSF CAREER Award](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503214)
-- [NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/education.jsp?fund_type=3)
+- [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/initiatives/grfp)
+- [NSF CAREER Award](https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program)
+- [NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/postdocs)
 - [NIH F31 Predoctoral Fellowship](https://researchtraining.nih.gov/programs/fellowships/f31)
 - [NIH K99/R00 Pathway to Independence](https://www.niddk.nih.gov/research-funding/process/apply/funding-mechanisms/k-awards/k99-r00)
 - [NIH R01 Research Project Grant](https://grants.nih.gov/grants/funding/r01.htm)
@@ -346,7 +344,7 @@ Support for underrepresented researchers across all career stages - from high sc
 **Private Foundations**
 - [Sloan Research Fellowships](https://sloan.org/fellowships)
 - [Packard Fellowships](https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/)
-- [Pew Biomedical Scholars](https://www.pewtrusts.org/en/projects/pew-biomedical-scholars)
+- [Pew Biomedical Scholars](https://www.pew.org/en/projects/pew-biomedical-scholars)
 - [HHMI Investigators](https://www.hhmi.org/programs/investigators)
 - [Simons Foundation Investigator Awards](https://www.simonsfoundation.org/funding-opportunities/)
 
@@ -538,18 +536,16 @@ A hand-picked directory from our curated dataset, organized by funding organizat
 |------------|--------|----------|
 | [DARPA Young Faculty Award (YFA)](https://www.darpa.mil/work-with-us/communities/academia/young-faculty-award) | $500,000 over 2 years (Phase I) | Faculty / PI |
 | [DOE Computational Science Graduate Fellowship (DOE CSGF)](https://www.krellinst.org/csgf/) | $45,000/year stipend + full tuition & fees, up to 4 years | Students / PhD |
-| [DOE Early Career Research Program](https://science.osti.gov/early-career) | $750,000 over 5 years | Faculty / PI |
+| [DOE Early Career Research Program](https://science.osti.gov/early-career) | About $875,000 over 5 years (university researchers) | Faculty / PI |
 | [Fulbright U.S. Student Program](https://us.fulbrightonline.org/fulbright-us-student-program) | Full funding: living + travel stipend, health benefits (varies by country) | Students / PhD |
-| [NASA Postdoctoral Program](https://npp.orau.org/) | $60,000-$80,000/year | Postdocs / ECRs |
+| [NASA Postdoctoral Program](https://npp.orau.org/) | Stipends from $70,000/year | Postdocs / ECRs |
 | [NEH Fellowships](https://www.neh.gov/grants/research/fellowships) | $5,000/month for 6-12 months | Faculty / PI, Postdocs / ECRs |
 | [NIH F31 Predoctoral Fellowship](https://researchtraining.nih.gov/programs/fellowships/f31) | $25,000-$27,000 stipend + tuition | Students / PhD |
-| [NIH K99/R00 Pathway to Independence Award](https://www.niddk.nih.gov/research-funding/process/apply/funding-mechanisms/k-awards/k99-r00) | Up to $249,000 (K99) + $249,000/year (R00) | Postdocs / ECRs |
+| [NIH K99/R00 Pathway to Independence Award](https://www.niddk.nih.gov/research-funding/process/apply/funding-mechanisms/k-awards/k99-r00) | K99 phase capped by each NIH institute (e.g., $90,000/year at NIDDK); R00 phase up to $249,000/year | Postdocs / ECRs |
 | [NIH R01 Research Project Grant](https://grants.nih.gov/grants/funding/r01.htm) | Variable (typically $250,000-$500,000/year) | Faculty / PI, Postdocs / ECRs |
-| [NSF CAREER Award](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503214) | $400,000 - $500,000 over 5 years | Faculty / PI |
-| [NSF CISE Research Initiation Initiative (CRII)](https://www.nsf.gov/funding/opportunities/crii-computer-information-science-engineering-research-initiation/504952/nsf23-576) | Up to $175,000 over 24 months | Faculty / PI, Postdocs / ECRs |
-| [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsfgrfp.org/) | $37,000/year stipend + $12,000 cost of education | Students / PhD |
-| [NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/education.jsp?fund_type=3) | $69,000/year salary + $10,000 research | Postdocs / ECRs |
-| [Vannevar Bush Faculty Fellowship (VBFF)](https://basicresearch.defense.gov/Programs/Vannevar-Bush-Faculty-Fellowship/) | Up to $3M over 5 years | Faculty / PI |
+| [NSF CAREER Award](https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program) | At least $400,000 over 5 years ($500,000 for BIO, ENG and OPP) | Faculty / PI |
+| [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/initiatives/grfp) | $37,000/year stipend + $16,000 cost of education | Students / PhD |
+| [NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/postdocs) | Varies by program (e.g., PRFB: $110,000/year total) | Postdocs / ECRs |
 
 ### 🇪🇺 European Programs
 
@@ -620,12 +616,12 @@ A hand-picked directory from our curated dataset, organized by funding organizat
 | [Coefficient Giving — Science and Global Health R&D Fund (formerly Open Philanthropy Scientific Research)](https://coefficientgiving.org/funds/science-and-global-health-rd/) | Varies widely (project-based; high-impact biomedical R&D) | Faculty / PI, Postdocs / ECRs |
 | [Gordon and Betty Moore Foundation — Science Program](https://www.moore.org/programs/science) | $250K–$5M (e.g. Experimental Physics Investigators ~$1.35M/5 yrs) | Faculty / PI, Postdocs / ECRs |
 | [Grace Hopper Celebration Scholarships](https://ghc.anitab.org/awards-programs/scholarships) | Full GHC registration + travel/lodging + membership | Students / PhD, Postdocs / ECRs |
-| [Howard Hughes Medical Institute (HHMI) Investigators](https://www.hhmi.org/programs/investigators) | ~$9-11 million over 7 years | Faculty / PI |
+| [Howard Hughes Medical Institute (HHMI) Investigators](https://www.hhmi.org/programs/investigators) | Up to $10 million over the first 7-year term | Faculty / PI |
 | [John Templeton Foundation Grants](https://www.templeton.org/funding-areas) | $250K–$2M+ over 2–3 years | Faculty / PI, Postdocs / ECRs |
 | [L'Oréal-UNESCO For Women in Science](https://www.forwomeninscience.com/) | €15,000 (International Rising Talents) | Postdocs / ECRs, Faculty / PI |
-| [Packard Fellowships for Science and Engineering](https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/) | $875,000 over 5 years | Faculty / PI |
-| [Pew Scholars Program in Biomedical Sciences](https://www.pewtrusts.org/en/projects/pew-biomedical-scholars) | $300,000 over 4 years | Faculty / PI |
-| [Schmidt Science Fellows](https://schmidtsciencefellows.org/) | $100,000/year for 2 years | Postdocs / ECRs |
+| [Packard Fellowships for Science and Engineering](https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/) | $875,000 over 5 years ($1.017M from the 2027 class) | Faculty / PI |
+| [Pew Scholars Program in Biomedical Sciences](https://www.pew.org/en/projects/pew-biomedical-scholars) | $300,000 over 4 years | Faculty / PI |
+| [Schmidt Science Fellows](https://schmidtsciencefellows.org/) | Funded 12-24 month research placement (nomination by PhD institution) | Postdocs / ECRs |
 | [Simons Foundation Investigator Awards](https://www.simonsfoundation.org/funding-opportunities/) | $100,000-$200,000/year for 5 years | Faculty / PI |
 | [Sloan Research Fellowships](https://sloan.org/fellowships) | $75,000 over 2 years | Faculty / PI |
 

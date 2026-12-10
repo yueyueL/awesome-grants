@@ -28,7 +28,7 @@ Nomination-based from select U.S. universities; cannot apply directly. Intel men
 
 ### [Two Sigma PhD Fellowship](https://www.twosigma.com/graduate-students/phd-fellowships/)
 
-**Organization**: Two Sigma | **Amount**: $75,000/year for 2 years + $10,000 one-time award = $160,000 total | **Deadline**: September 20 (opens August 15)
+**Organization**: Two Sigma | **Amount**: Up to $75,000/year for 2 years + $10,000 one-time award | **Deadline**: September 20 (opens August 15)
 
 **Eligibility**: U.S. universities; must be in at least 3rd year with 2+ years remaining; cannot hold other industry fellowships
 

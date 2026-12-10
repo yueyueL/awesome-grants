@@ -34,23 +34,15 @@ For ambitious individuals working on breakthrough ideas
 
 ### [Google PhD Fellowship](https://research.google/programs-and-events/phd-fellowship/)
 
-**Organization**: Google | **Amount**: $85,000/year for up to 2 years (US/Canada); varies by region | **Deadline**: April-May annually
+**Organization**: Google | **Amount**: $85,000/year for up to 2 years (US/Canada); varies by region | **Deadline**: Spring (university nominations; the 2026 window ran March 5 to April 30)
 
 **Domains**: Computer Science & AI
 
 Supports exceptional PhD students in computer science and related fields. Must be nominated by university
 
-### [Meta Research PhD Fellowship](https://research.facebook.com/fellowship/)
-
-**Organization**: Meta | **Amount**: Tuition + $42,000/year for 2 years | **Deadline**: Typically September
-
-**Domains**: Computer Science & AI
-
-Supports PhD students in AR/VR, AI, ML, computer vision, NLP, and related areas
-
 ### [NVIDIA Graduate Fellowship](https://research.nvidia.com/graduate-fellowships)
 
-**Organization**: NVIDIA | **Amount**: Up to $60,000 per award | **Deadline**: September 15 annually
+**Organization**: NVIDIA | **Amount**: Up to $60,000 per award | **Deadline**: October (the 2027-28 cycle closed October 30, 2026)
 
 **Domains**: Computer Science & AI, Engineering & Physical Sciences
 
@@ -84,9 +76,9 @@ Diversity initiative for open source internships
 
 ## United States
 
-### [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsfgrfp.org/)
+### [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/initiatives/grfp)
 
-**Organization**: National Science Foundation | **Amount**: $37,000/year stipend + $12,000 cost of education | **Deadline**: October (annually)
+**Organization**: National Science Foundation | **Amount**: $37,000/year stipend + $16,000 cost of education | **Deadline**: October (annually)
 
 **Domains**: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy
 
@@ -99,14 +91,6 @@ Fellowship for graduate students in STEM and social sciences
 **Domains**: Life Sciences & Biomedicine
 
 Individual predoctoral fellowship for biomedical research
-
-### [Microsoft Research PhD Fellowship](https://www.microsoft.com/en-us/research/academic-program/phd-fellowship/)
-
-**Organization**: Microsoft | **Amount**: Full tuition + $42,000/year for 2 years | **Deadline**: October (department chair submissions)
-
-**Domains**: Computer Science & AI
-
-For PhD students in systems, networking, AI, ML, computer vision, and robotics. Must be in third year of PhD
 
 ### [IBM PhD Fellowship](https://researchweb.draco.res.ibm.com/university/awards/fellowships.html)
 

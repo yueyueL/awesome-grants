@@ -191,7 +191,7 @@ Prestigious award for women in final stages of doctoral work. Requires nominatio
 
 ## Federal & Large-Scale Institutional Programs
 
-### [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsfgrfp.org/)
+### [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/initiatives/grfp)
 
 **Organization**: National Science Foundation (NSF)
 **Amount**: $37,000/year stipend + $16,000 education allowance × 3 years

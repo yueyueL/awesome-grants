@@ -18,7 +18,7 @@ Funding opportunities for postdoctoral researchers and early career researchers 
 
 ### [Schmidt Science Fellows](https://schmidtsciencefellows.org/)
 
-**Organization**: Schmidt Sciences | **Amount**: $100,000/year for 2 years | **Deadline**: Typically February
+**Organization**: Schmidt Sciences | **Amount**: Funded 12-24 month research placement (nomination by PhD institution) | **Deadline**: Typically February
 
 **Domains**: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth
 
@@ -46,7 +46,7 @@ Various programs supporting biomedical research and AI
 
 ### [NIH K99/R00 Pathway to Independence Award](https://www.niddk.nih.gov/research-funding/process/apply/funding-mechanisms/k-awards/k99-r00)
 
-**Organization**: National Institutes of Health | **Amount**: Up to $249,000 (K99) + $249,000/year (R00) | **Deadline**: February, June, October
+**Organization**: National Institutes of Health | **Amount**: K99 phase capped by each NIH institute (e.g., $90,000/year at NIDDK); R00 phase up to $249,000/year | **Deadline**: February, June, October
 
 **Domains**: Life Sciences & Biomedicine
 
@@ -60,9 +60,9 @@ Transition award from postdoc to independent researcher
 
 Major NIH grant for independent research projects
 
-### [NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/education.jsp?fund_type=3)
+### [NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/postdocs)
 
-**Organization**: National Science Foundation | **Amount**: $69,000/year salary + $10,000 research | **Deadline**: Varies by program
+**Organization**: National Science Foundation | **Amount**: Varies by program (e.g., PRFB: $110,000/year total) | **Deadline**: Varies by program
 
 **Domains**: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Social Sciences & Policy
 
@@ -70,7 +70,7 @@ Postdoctoral fellowships across NSF disciplines
 
 ### [NASA Postdoctoral Program](https://npp.orau.org/)
 
-**Organization**: NASA | **Amount**: $60,000-$80,000/year | **Deadline**: March, July, November
+**Organization**: NASA | **Amount**: Stipends from $70,000/year | **Deadline**: Not accepting applications at the moment; next cycle to be announced
 
 **Domains**: Engineering & Physical Sciences, Environment & Earth, Computer Science & AI
 
@@ -78,7 +78,7 @@ Postdoctoral fellowships at NASA centers
 
 ### [NEH Fellowships](https://www.neh.gov/grants/research/fellowships)
 
-**Organization**: National Endowment for the Humanities | **Amount**: $5,000/month for 6-12 months | **Deadline**: April (annually)
+**Organization**: National Endowment for the Humanities | **Amount**: $5,000/month for 6-12 months | **Deadline**: April (annually); the current competition only accepts projects on American history and culture and Western civilization
 
 **Domains**: Humanities & Arts, Social Sciences & Policy
 

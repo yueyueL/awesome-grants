@@ -23,9 +23,9 @@ permalink: /docs/quick-reference
 
 | Grant | Organization | Amount | Duration | Deadline | Success Rate | Citizenship |
 |-------|--------------|--------|----------|----------|--------------|-------------|
-| [NSF GRFP](https://www.nsfgrfp.org/) | NSF | $37K/yr + $12K COE | 3 years | October | ~15% | US only |
+| [NSF GRFP](https://www.nsf.gov/funding/initiatives/grfp) | NSF | $37K/yr + $16K COE | 3 years | October | ~15% | US only |
 | [NIH F31](https://researchtraining.nih.gov/programs/fellowships/f31) | NIH | Stipend + tuition | Up to 5 yrs | Apr/Aug/Dec | ~10-15% | US only |
-| [Hertz Fellowship](https://hertzfoundation.org/fellowships/) | Hertz Foundation | Up to $250K | 5 years | October | ~1-2% | US/Intl |
+| [Hertz Fellowship](https://www.hertzfoundation.org/the-fellowship/) | Hertz Foundation | Up to $250K | 5 years | October | ~1-2% | US/Intl |
 | [DOE SCGSR](https://science.osti.gov/wdts/scgsr) | Dept of Energy | $3K/mo + travel | 3-12 months | May/Nov | ~20-30% | US only |
 | [Ford Foundation](https://sites.nationalacademies.org/PGA/FordFellowships/) | National Academies | $28K/yr + fees | 3 years | December | ~5% | US only |
 
@@ -50,8 +50,8 @@ permalink: /docs/quick-reference
 
 | Grant | Organization | Amount | Career Stage | Duration | Success Rate | Citizenship |
 |-------|--------------|--------|--------------|----------|--------------|-------------|
-| [NIH K99/R00](https://researchtraining.nih.gov/programs/career-development/k99-r00) | NIH | $249K each phase | Postdoc → Faculty | 5 years total | ~20-25% | US/PR |
-| [NSF Postdoc](https://www.nsf.gov/funding/education.jsp?fund_type=3) | NSF | $69K/yr + $10K/yr | Postdoc | 2-3 years | ~15-20% | US only |
+| [NIH K99/R00](https://researchtraining.nih.gov/programs/career-development/k99-r00) | NIH | R00 up to $249K/yr; K99 cap varies | Postdoc → Faculty | 5 years total | ~20-25% | US/PR |
+| [NSF Postdoc](https://www.nsf.gov/funding/postdocs) | NSF | Varies (PRFB: $110K/yr total) | Postdoc | 2-3 years | ~15-20% | US only |
 | [ERC Starting](https://erc.europa.eu/funding/starting-grants) | EU | Up to €1.5M | 2-7 yrs post-PhD | 5 years | ~13% | Any (work in EU) |
 | [EMBO Postdoc](https://www.embo.org/funding/fellowships-awards-and-career-support/postdoctoral-fellowships/) | EMBO | €86K/yr | Postdoc | 2 years | ~15% | European/Intl |
 | [HFSP Postdoc](https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships) | HFSP | $60K+ | Postdoc | 3 years | ~10% | International |
@@ -79,7 +79,7 @@ permalink: /docs/quick-reference
 
 | Grant | Organization | Amount | Eligibility | Duration | Success Rate | Deadline |
 |-------|--------------|--------|-------------|----------|--------------|----------|
-| [NSF CAREER](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503214) | NSF | $400K-$500K | Pre-tenure | 5 years | ~20-25% | July (varies) |
+| [NSF CAREER](https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program) | NSF | From $400K | Pre-tenure | 5 years | ~20-25% | July (varies) |
 | [NIH R01](https://grants.nih.gov/grants/funding/r01.htm) | NIH | $250K-$500K/yr | Any faculty | 3-5 years | ~20% new, ~30% renewal | Rolling |
 | [ERC Consolidator](https://erc.europa.eu/funding/consolidator-grants) | EU | Up to €2M | 7-12 yrs post-PhD | 5 years | ~13% | February |
 | [UKRI Future Leaders](https://www.ukri.org/what-we-do/developing-people-and-skills/future-leaders-fellowships/) | UKRI | £900K-£1.5M | Early-career | 4-7 years | ~10% | Multiple rounds |

@@ -28,8 +28,8 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 
 ### PhD Students
 
-**[NSF Graduate Research Fellowship Program (GRFP)](https://www.nsfgrfp.org/)**
-- Amount: $37,000/year stipend + $12,000 cost of education
+**[NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/initiatives/grfp)**
+- Amount: $37,000/year stipend + $16,000 cost of education
 - Deadline: October (annually)
 - Region: US
 - Domains: STEM and social sciences
@@ -66,14 +66,14 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 - Description: Postdoctoral fellowships for researchers of any nationality
 
 **[NIH K99/R00 Pathway to Independence Award](https://www.niddk.nih.gov/research-funding/process/apply/funding-mechanisms/k-awards/k99-r00)**
-- Amount: Up to $249,000 (K99) + $249,000/year (R00)
+- Amount: K99 phase capped by each NIH institute (e.g., $90,000/year at NIDDK); R00 phase up to $249,000/year
 - Deadline: February, June, October
 - Region: US
 - Domains: Life Sciences & Biomedicine
 - Description: Transition award from postdoc to independent researcher
 
-**[NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/education.jsp?fund_type=3)**
-- Amount: $69,000/year salary + $10,000 research
+**[NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/postdocs)**
+- Amount: Varies by program (e.g., PRFB: $110,000/year total)
 - Deadline: Varies by program
 - Region: US
 - Domains: All NSF disciplines
@@ -87,15 +87,15 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 - Description: Postdoctoral fellowships in life sciences
 
 **[Schmidt Science Fellows](https://schmidtsciencefellows.org/)**
-- Amount: $100,000/year for 2 years
+- Amount: Funded 12-24 month research placement (nomination by PhD institution)
 - Deadline: Typically February
 - Region: Global
 - Domains: STEM fields
 - Description: Postdoctoral program for STEM PhDs to pivot to new fields
 
 **[NASA Postdoctoral Program](https://npp.orau.org/)**
-- Amount: $60,000-$80,000/year
-- Deadline: March, July, November
+- Amount: Stipends from $70,000/year
+- Deadline: Not accepting applications at the moment; next cycle to be announced
 - Region: US
 - Domains: Space, Earth, Engineering
 - Description: Postdoctoral fellowships at NASA centers
@@ -166,7 +166,7 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 - Description: Support for early career researchers and innovators
 
 **[Packard Fellowships for Science and Engineering](https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/)**
-- Amount: $875,000 over 5 years
+- Amount: $875,000 over 5 years ($1.017M from the 2027 class)
 - Deadline: Nomination-based
 - Region: US
 - Domains: Natural sciences and engineering
@@ -175,11 +175,11 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 **[Sloan Research Fellowships](https://sloan.org/fellowships)**
 - Amount: $75,000 over 2 years
 - Deadline: September (annually)
-- Region: US, Global
+- Region: US, Canada
 - Domains: STEM fields
 - Description: For early-career scholars of exceptional promise
 
-**[Pew Scholars Program in Biomedical Sciences](https://www.pewtrusts.org/en/projects/pew-biomedical-scholars)**
+**[Pew Scholars Program in Biomedical Sciences](https://www.pew.org/en/projects/pew-biomedical-scholars)**
 - Amount: $300,000 over 4 years
 - Deadline: Nomination-based (October)
 - Region: US
@@ -230,7 +230,7 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 
 **[NEH Fellowships](https://www.neh.gov/grants/research/fellowships)**
 - Amount: $5,000/month for 6-12 months
-- Deadline: April (annually)
+- Deadline: April (annually); the current competition only accepts projects on American history and culture and Western civilization
 - Region: US
 - Domains: Humanities
 - Description: Support for advanced research in the humanities
