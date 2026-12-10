@@ -1215,10 +1215,10 @@
       "description": "Grants for open source AI projects, no strings attached."
     },
     {
-      "name": "ACM SIGCHI Development Fund",
+      "name": "ACM SIGCHI Gary Marsden Travel Awards",
       "organization": "ACM SIGCHI",
-      "url": "https://sigchi.org/grants/development-fund/",
-      "amount": "Up to $5,000",
+      "url": "https://sigchi.org/resources/gary-marsden-travel-awards/",
+      "amount": "Registration and/or travel costs (limits in the call for applications)",
       "audience": [
         "Students / PhD",
         "Postdocs / ECRs"
@@ -1232,8 +1232,8 @@
       "domains": [
         "Computer Science & AI"
       ],
-      "deadline": "Rolling applications",
-      "description": "Travel and development grants for HCI researchers"
+      "deadline": "Seven deadlines a year: the 9th of January, February, March, May, July, September and November",
+      "description": "Helps students, early-career researchers (up to 5 years after graduating) and people without institutional funding attend ACM SIGCHI conferences. Apply to a deadline more than a month before the conference"
     },
     {
       "name": "ACM SIGPLAN Professional Activities Committee (PAC) Grants",

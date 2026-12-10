@@ -105,7 +105,9 @@ class EnhancedWikiGenerator:
         )
 
         for letter in letters:
-            content += f"## {letter}\n{{: #{self._letter_id(letter)} }}\n\n"
+            # Header-ID syntax ({#id} on the heading line) works in kramdown and
+            # is also understood by the lychee link checker, unlike a separate IAL line.
+            content += f"## {letter} {{#{self._letter_id(letter)}}}\n\n"
             for org in by_letter[letter]:
                 content += f"### {org}\n\n"
                 for grant in sorted(by_org[org], key=lambda g: g.get('name', '').lower()):

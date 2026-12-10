@@ -15,19 +15,17 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 {: .note }
 > Amounts and deadlines change. Always confirm the details on the funder's official page before applying.
 
-## 0–9
-{: #num }
+## 0–9 {#num}
 
 ### 1517 Fund
 
 - **[1517 Fund Medici Project](https://www.1517fund.com/medici)** — Minimum $1,000 grant · Deadline: Rolling applications · For: Students / PhD, Indie builders / microgrants
 
-## A
-{: #letter-a }
+## A {#letter-a}
 
 ### ACM SIGCHI
 
-- **[ACM SIGCHI Development Fund](https://sigchi.org/grants/development-fund/)** — Up to $5,000 · Deadline: Rolling applications · For: Students / PhD, Postdocs / ECRs
+- **[ACM SIGCHI Gary Marsden Travel Awards](https://sigchi.org/resources/gary-marsden-travel-awards/)** — Registration and/or travel costs (limits in the call for applications) · Deadline: Seven deadlines a year: the 9th of January, February, March, May, July, September and November · For: Students / PhD, Postdocs / ECRs
 
 ### ACM SIGGRAPH
 
@@ -135,8 +133,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 
 - **[Awesome Foundation Microgrants](https://www.awesomefoundation.org/)** — $1,000 · Deadline: Monthly (by chapter) · For: Indie builders / microgrants
 
-## B
-{: #letter-b }
+## B {#letter-b}
 
 ### Baidu
 
@@ -162,8 +159,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 
 - **[ByteDance Scholarship Program](https://bytedance-scholarship.myimis.com/scholarship)** — Research grant + mentorship (amount varies) · Deadline: Annual (~June) · For: Students / PhD
 
-## C
-{: #letter-c }
+## C {#letter-c}
 
 ### Chan Zuckerberg Initiative
 
@@ -209,8 +205,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 
 - **[CoreWeave Startup Accelerator Program](https://www.coreweave.com/blog/coreweave-launches-startup-accelerator-program-democratizing-access-to-gpu-compute-in-the-cloud)** — GPU cloud credits + compute discounts (undisclosed) · Deadline: Rolling (open-ended) · For: Indie builders / microgrants
 
-## D
-{: #letter-d }
+## D {#letter-d}
 
 ### DAAD (German Academic Exchange Service)
 
@@ -246,8 +241,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 
 - **[NWO Talent Programme (Veni, Vidi, Vici)](https://www.nwo.nl/en/researchprogrammes/nwo-talent-programme)** — Veni up to €320K (3 yrs); Vidi up to €850K (5 yrs); Vici up to €1.5M (5 yrs) · Deadline: Varies by instrument (annual rounds) · For: Postdocs / ECRs, Faculty / PI
 
-## E
-{: #letter-e }
+## E {#letter-e}
 
 ### Economic and Social Research Council (UKRI)
 
@@ -288,8 +282,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 - **[ERC Consolidator Grant](https://erc.europa.eu/apply-grant/consolidator-grant)** — €2 million over 5 years · Deadline: Typically January (the 2027 call closes January 12, 2027) · For: Faculty / PI
 - **[ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant)** — €1.5 million over 5 years · Deadline: Typically October · For: Faculty / PI, Postdocs / ECRs
 
-## F
-{: #letter-f }
+## F {#letter-f}
 
 ### FAR.AI
 
@@ -315,8 +308,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 
 - **[Fyssen Foundation Postdoctoral Study Grants](https://www.fondationfyssen.fr/en/our-actions/study-grants/)** — Up to €45,000 a year for 12 months (24 months on approval) · Deadline: Annual (the 2026 call closed March 31, 2026) · For: Postdocs / ECRs
 
-## G
-{: #letter-g }
+## G {#letter-g}
 
 ### German Federal Ministry of Education and Research
 
@@ -359,8 +351,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 - **[Groq for Startups](https://groq.com/groq-for-startups)** — Up to $10,000 in GroqCloud inference credits · Deadline: Rolling · For: Indie builders / microgrants
 - **[GroqCloud Free Tier](https://console.groq.com/)** — Free (rate-limited, ~14,400 requests/day) · Deadline: Always open (no application) · For: Students / PhD, Indie builders / microgrants, OSS maintainers
 
-## H
-{: #letter-h }
+## H {#letter-h}
 
 ### HHMI
 
@@ -374,8 +365,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 - **[Hugging Face for Classrooms](https://huggingface.co/classrooms)** — Free hosting, training, fine-tuning and deployment for class workspaces · Deadline: Rolling · For: Students / PhD, Faculty / PI
 - **[Hugging Face ZeroGPU](https://huggingface.co/docs/hub/spaces-zerogpu)** — Free dynamic GPU access (part of $10M compute initiative); PRO gets 8x quota · Deadline: Rolling · For: Students / PhD, OSS maintainers, Indie builders / microgrants, Faculty / PI
 
-## I
-{: #letter-i }
+## I {#letter-i}
 
 ### Intel Labs
 
@@ -385,8 +375,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 
 - **[Israel Science Foundation (ISF) Research Grants](https://www.isf.org.il/)** — ~ILS 180,000–198,000/year per grant (field-dependent) · Deadline: November (annual competition, pre-registration ~Nov) · For: Faculty / PI, Postdocs / ECRs
 
-## J
-{: #letter-j }
+## J {#letter-j}
 
 ### Japan Science and Technology Agency (JST)
 
@@ -406,15 +395,13 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 
 - **[John Templeton Foundation Grants](https://www.templeton.org/funding-areas)** — $250K–$2M+ over 2–3 years · Deadline: August (Online Funding Inquiry, annually) · For: Faculty / PI, Postdocs / ECRs
 
-## K
-{: #letter-k }
+## K {#letter-k}
 
 ### Knut and Alice Wallenberg Foundation
 
 - **[Wallenberg Academy Fellows](https://kaw.wallenberg.org/en/wallenberg-academy-fellows)** — SEK 9M (theoretical) or SEK 10M (experimental) over 5 years; more for researchers recruited from abroad · Deadline: Every two years; universities nominate candidates (next nominations due September 15, 2028) · For: Postdocs / ECRs, Faculty / PI
 
-## L
-{: #letter-l }
+## L {#letter-l}
 
 ### L'Oréal Foundation & UNESCO
 
@@ -432,8 +419,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 
 - **[Alpha-Omega (OpenSSF)](https://alpha-omega.dev/grants/how-to-apply/)** — Variable · Deadline: Quarterly intake · For: OSS maintainers
 
-## M
-{: #letter-m }
+## M {#letter-m}
 
 ### Mandela Rhodes Foundation
 
@@ -494,8 +480,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 
 - **[Mozilla Foundation Grants](https://www.mozillafoundation.org/en/what-we-do/grantmaking/)** — Varies by program · Deadline: Varies by program · For: OSS maintainers, Indie builders / microgrants
 
-## N
-{: #letter-n }
+## N {#letter-n}
 
 ### NASA
 
@@ -544,8 +529,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 - **[NVIDIA Developer Program (NVIDIA Build free inference credits)](https://build.nvidia.com/)** — 1,000 free inference credits at signup, up to ~5,000 total on request; free API access to 100+ hosted models · Deadline: Rolling · For: Indie builders / microgrants, Students / PhD
 - **[NVIDIA Inception](https://www.nvidia.com/en-us/startups/)** — Up to $100,000 in DGX Cloud credits, plus AWS/partner credits, hardware discounts, and free NIM API access · Deadline: Rolling · For: Indie builders / microgrants
 
-## O
-{: #letter-o }
+## O {#letter-o}
 
 ### O'Shaughnessy Ventures
 
@@ -573,8 +557,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 
 - **[Open Technology Fund](https://www.opentech.fund/)** — Variable (typically $10,000-$900,000) · Deadline: Rolling applications · For: OSS maintainers, Indie builders / microgrants
 
-## P
-{: #letter-p }
+## P {#letter-p}
 
 ### Pew Charitable Trusts
 
@@ -584,8 +567,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 
 - **[Python Software Foundation Grants](https://www.python.org/psf/grants/)** — Up to $2,000 (conferences) or $1,500 (workshops) · Deadline: Two funding rounds a year · For: OSS maintainers
 
-## R
-{: #letter-r }
+## R {#letter-r}
 
 ### R Consortium
 
@@ -607,8 +589,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 
 - **[Rufford Small Grants for Nature Conservation](https://apply.ruffordsmallgrants.org/)** — £7,000-£18,000 (staged grants) · Deadline: Rolling (no deadlines) · For: Students / PhD, Postdocs / ECRs
 
-## S
-{: #letter-s }
+## S {#letter-s}
 
 ### SACNAS (Society for Advancement of Chicanos/Hispanics and Native Americans in Science)
 
@@ -668,8 +649,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 - **[FAPESP Post-Doctoral Fellowship](https://fapesp.br/en/postdoc)** — Fellowship for up to 36 months · Deadline: Rolling (applications accepted any time) · For: Postdocs / ECRs
 - **[FAPESP Young Investigator Grant](https://fapesp.br/en/yia)** — Up to 48 months of project funding + fellowships · Deadline: Rolling (continuous calls); International call periodic · For: Postdocs / ECRs, Faculty / PI
 
-## T
-{: #letter-t }
+## T {#letter-t}
 
 ### Tencent AI Lab
 
@@ -692,8 +672,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 
 - **[Two Sigma PhD Fellowship](https://www.twosigma.com/graduate-students/phd-fellowships/)** — Up to $75K/yr for 2 yrs + $10K to recipient · Deadline: Annual (Aug–Sep) · For: Students / PhD
 
-## U
-{: #letter-u }
+## U {#letter-u}
 
 ### UK Foreign, Commonwealth & Development Office (Chevening)
 
@@ -707,15 +686,13 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 
 - **[Unitary Foundation Microgrants](https://unitary.foundation/)** — $4,000 · Deadline: Rolling applications · For: OSS maintainers, Indie builders / microgrants
 
-## V
-{: #letter-v }
+## V {#letter-v}
 
 ### Vast.ai
 
 - **[Vast.ai Startup Program](https://vast.ai/startup)** — $2,500 in GPU credits + dollar-for-dollar spend matching · Deadline: Rolling · For: Indie builders / microgrants
 
-## W
-{: #letter-w }
+## W {#letter-w}
 
 ### Wellcome Trust
 
@@ -726,8 +703,7 @@ All 199 curated grants, grouped by the 149 organizations that fund them (A–Z).
 - **[Wenner-Gren Dissertation Fieldwork Grant](https://wennergren.org/program/dissertation-fieldwork-grant/)** — Up to $25,000 · Deadline: May 1 and November 1 · For: Students / PhD
 - **[Wenner-Gren Post-Ph.D. Research Grant](https://wennergren.org/program/post-phd-research-grant/)** — Up to $25,000 · Deadline: May 1 (for grants starting the following year) · For: Postdocs / ECRs, Faculty / PI
 
-## Z
-{: #letter-z }
+## Z {#letter-z}
 
 ### Zerodha
 
