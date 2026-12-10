@@ -1,14 +1,13 @@
 ---
 layout: default
 title: Wiki Home
-nav_order: 2
-has_children: true
+nav_exclude: true
 permalink: /docs/Home
 ---
 
 # 💰 Awesome Grants Wiki
 
-Find funding for your research, your open source project, or your next big idea — 252+ opportunities, sorted so you can start where you are.
+Find funding for your research, your open source project, or your next big idea — 190+ hand-picked opportunities, sorted so you can start where you are.
 {: .ag-hero-lede }
 
 <div class="ag-hero-actions">
@@ -56,7 +55,7 @@ Pick the card that sounds like you — it takes you straight to your grant list.
   <a href="{{ '/docs/ai' | relative_url }}" class="ag-card ag-card--rose">
     <span class="ag-card-icon">🤖</span>
     <span class="ag-card-title">AI researchers</span>
-    <span class="ag-card-desc">Compute credits, API access, and 100+ programs from AI providers like Google, OpenAI, and Anthropic.</span>
+    <span class="ag-card-desc">Compute credits, API access, and 90+ programs from AI providers like Google, OpenAI, and Anthropic.</span>
     <span class="ag-card-go">See AI programs →</span>
   </a>
 </div>
@@ -87,7 +86,7 @@ Pick the card that sounds like you — it takes you straight to your grant list.
   <a href="{{ '/docs/by-organization' | relative_url }}" class="ag-card ag-card--amber">
     <span class="ag-card-icon">🏢</span>
     <span class="ag-card-title">Organization</span>
-    <span class="ag-card-desc">50+ agencies and foundations, from NSF to Mozilla.</span>
+    <span class="ag-card-desc">140+ agencies and foundations, from NSF to NLnet.</span>
     <span class="ag-card-go">Browse funders →</span>
   </a>
   <a href="{{ '/docs/diversity-inclusion' | relative_url }}" class="ag-card ag-card--rose">
@@ -99,7 +98,7 @@ Pick the card that sounds like you — it takes you straight to your grant list.
   <a href="{{ '/docs/live-dashboard' | relative_url }}" class="ag-card ag-card--teal">
     <span class="ag-card-icon">🔴</span>
     <span class="ag-card-title">Live dashboard</span>
-    <span class="ag-card-desc">Fresh opportunities, updated automatically.</span>
+    <span class="ag-card-desc">Newly posted US research funding notices, collected automatically.</span>
     <span class="ag-card-go">See what's open now →</span>
   </a>
 </div>
@@ -108,7 +107,7 @@ Pick the card that sounds like you — it takes you straight to your grant list.
 
 ## 🔍 Helpful guides
 
-- **[Search Grants](./search/README.md)** - Filter all 252+ grants by keyword, career stage, region, and type
+- **[Search Grants](./search/README.md)** - Filter every curated grant by keyword, career stage, region, and type
 - **[Quick Reference](./reference/quick-reference.md)** - Popular grants compared side-by-side, at a glance
 - **[Deadline Calendar](./reference/deadline-calendar.md)** - What's due each month, so you never miss a date
 - **[FAQ](./reference/FAQ.md)** - Quick answers to the questions everyone asks
@@ -117,4 +116,4 @@ Pick the card that sounds like you — it takes you straight to your grant list.
 
 ---
 
-**Last Updated:** July 2026
+**Last reviewed:** December 2026

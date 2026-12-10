@@ -36,7 +36,7 @@ If you have geographic restrictions:
 Know which agency you want to apply to?
 
 - [National Science Foundation](../organizations/README.md#national-science-foundation)
-- [National Institutes of Health](../regions/us/README.md)
+- [National Institutes of Health](../organizations/README.md#national-institutes-of-health)
 - [All Organizations](../organizations/README.md)
 
 ## Understanding Grant Entries

@@ -8,8 +8,6 @@ permalink: /docs/domains/humanities-arts
 
 # Humanities & Arts
 
-**14 funding opportunities**
-
 *History, philosophy, languages, arts, digital humanities*
 
 ---

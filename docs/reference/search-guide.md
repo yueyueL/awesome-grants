@@ -32,7 +32,7 @@ Learn how to find exactly the grants you need.
 → Go to [By Organization](../organizations/README.md) → National Institutes of Health
 
 **I want foundation grants**
-→ Go to [By Organization](../organizations/README.md#foundations)
+→ Type "foundation" into [Search](../search/README.md), or scan [By Organization](../organizations/README.md) (A–Z)
 
 ### 3. By Amount
 

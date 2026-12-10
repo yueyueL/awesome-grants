@@ -1,3 +1,9 @@
+---
+title: Documentation Index
+nav_exclude: true
+search_exclude: true
+---
+
 # Awesome Grants - Documentation Index
 
 Welcome to the Awesome Grants wiki! This resource helps researchers, builders, and maintainers find funding opportunities.
@@ -48,15 +54,15 @@ Check the [Faculty / PI section](./audience/faculty/README.md) for:
 #### Open Source Maintainers
 Explore the [OSS maintainers section](./audience/oss/README.md) for:
 - Infrastructure funding (Sovereign Tech Fund)
-- Development grants (NLnet, Mozilla)
-- Security initiatives (OpenSSF)
+- Development grants (NLnet, FLOSS/fund)
+- Security work (Alpha-Omega)
 - Community platforms (GitHub Sponsors)
 
 #### Indie Builders
 See the [Indie builders section](./audience/indie/README.md) for:
 - Microgrants (Emergent Ventures, Awesome Foundation)
-- Alternative fellowships (O'Shaughnessy, 1517 Fund)
-- Domain-specific grants (AI Grant, Unitary Fund)
+- Alternative fellowships (O'Shaughnessy, Thiel)
+- Domain-specific grants (AI Grant, Unitary Foundation)
 
 ### Browse by Region
 
@@ -107,7 +113,7 @@ These files are viewable in the GitHub repository (the /data directory is not pu
 
 This is a community-maintained resource. To contribute:
 
-1. Check the main [README](../README.md) for contribution guidelines
+1. Read the [contribution guidelines](https://github.com/yueyueL/awesome-grants/blob/main/CONTRIBUTING.md)
 2. Submit new grants via pull requests
 3. Report outdated information via issues
 4. Share success stories to help others
@@ -118,5 +124,4 @@ The grant data is collected using automated tools (see `/src`) and curated by th
 
 ---
 
-*Generated from 182 grants*
-*For questions or contributions, see the main repository*
+*For questions or contributions, see the [main repository](https://github.com/yueyueL/awesome-grants).*

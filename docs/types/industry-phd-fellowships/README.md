@@ -8,7 +8,7 @@ permalink: /docs/types/industry-phd-fellowships
 
 # Industry PhD Fellowships
 
-**60+ industry-sponsored PhD fellowships** spanning technology, finance, semiconductors, pharmaceuticals, defense, energy, and materials science.
+**Industry-sponsored PhD fellowships** spanning technology, finance, semiconductors, pharmaceuticals, defense, energy, and materials science.
 
 *Industry PhD fellowships offer funding from $10,000 one-time awards to $250,000 over five years, with geographic reach spanning the US, Europe, India, and developing economies.*
 
@@ -16,19 +16,9 @@ permalink: /docs/types/industry-phd-fellowships
 
 ## Technology & Computing Companies
 
-### [Intel PhD Fellowship Program](https://www.intel.com/content/www/us/en/research/intel-research.html)
-
-**Organization**: Intel | **Amount**: Full tuition, fees, and stipend for one academic year + equipment and travel grants | **Deadline**: Nomination-based
-
-**Eligibility**: U.S. only; unrestricted work authorization; within 18 months of graduation; passed qualifying exams
-
-**Fields**: Hardware systems, semiconductor technology, software technology, social research/ethnography
-
-Nomination-based from select U.S. universities; cannot apply directly. Intel mentor assigned; approximately 26 fellowships awarded annually.
-
 ### [Two Sigma PhD Fellowship](https://www.twosigma.com/graduate-students/phd-fellowships/)
 
-**Organization**: Two Sigma | **Amount**: $75,000/year for 2 years + $10,000 one-time award = $160,000 total | **Deadline**: September 20 (opens August 15)
+**Organization**: Two Sigma | **Amount**: Up to $75,000/year for 2 years + $10,000 one-time award | **Deadline**: September 20 (opens August 15)
 
 **Eligibility**: U.S. universities; must be in at least 3rd year with 2+ years remaining; cannot hold other industry fellowships
 
@@ -128,28 +118,6 @@ Not a traditional PhD fellowship but supports exceptional contributors to ML ope
 
 PhD program at Erik Jonsson School; RA appointment sponsored by UTD faculty.
 
-### [AMD Graduate Research Fellowship](https://www.ece.ucf.edu/industry-sponsored-scholarships/amd-graduate-research-fellowship/)
-
-**Organization**: AMD | **Amount**: Full tuition + sizable stipend for 1 year | **Deadline**: Variable
-
-**Eligibility**: University of Central Florida ECE department only
-
-**Fields**: Generative AI for computer architecture, HPC, VLSI circuits, acceleration of generative/AI algorithms
-
-Identified doctoral advisor at UCF; research proposal and advisor support letter; opportunity for AMD internship interviews.
-
-### [Broadcom Foundation Fellowship Program](https://engineering.uci.edu/broadcom-foundation)
-
-**Organization**: Broadcom Foundation | **Amount**: $25,000 annually (~$47,500 for non-residents including out-of-state tuition) | **Deadline**: Annual
-
-**Duration**: 1 year, renewable for 1 additional year based on merit
-
-**Eligibility**: UC Irvine and UCLA only (10 fellowships at each school annually)
-
-**Fields**: Integrated circuits, embedded systems, sensors/actuators/controllers, electromagnetic components, 3-D packaging, semiconductors
-
-PhD students who passed preliminary exams in EE/CS; 5-page research proposal. Participation in joint UCI/UCLA annual spring symposium.
-
 ### [Semiconductor Research Corporation (SRC) Graduate Fellowship Program](https://www.src.org/student-center/fellowship/)
 
 **Organization**: Semiconductor Research Corporation | **Amount**: Full tuition + competitive stipend + $2,000 annual gift to faculty advisor | **Deadline**: April 30
@@ -202,16 +170,6 @@ Finalists present to fellowship panel in New York; matched with GQS Research Men
 
 Nomination-based from university; two recommendation letters; no reporting requirements; optional visit to Jump office.
 
-### [J.P. Morgan AI Research PhD Fellowship](https://www.jpmorgan.com/technology/artificial-intelligence)
-
-**Organization**: J.P. Morgan | **Amount**: Financial support (varies) + potential summer internship | **Deadline**: Invitation-only
-
-**Eligibility**: Global; invitation-only nomination by university faculty
-
-**Fields**: AI, ML, computer science (cryptography, NLP, computer vision, reinforcement learning, etc.)
-
-Recipients complete summer internship at J.P. Morgan.
-
 ### [AQR Fellowship Award](https://www.london.edu/)
 
 **Organization**: AQR Capital Management | **Amount**: £10,000 | **Deadline**: Annual
@@ -243,18 +201,6 @@ UChicago-specific partnership.
 **Fields**: Financial markets, economics, investment management, risk management (practical quantitative research)
 
 Submit job market paper. 11th year in 2025.
-
-### [Goldman Sachs PhD Fellowship Programs](https://www.goldmansachs.com/)
-
-**Organization**: Goldman Sachs | **Amount**: Salary-based (6-12 month paid position) | **Deadline**: Seasonal/intermittent
-
-**Duration**: 6-12 months
-
-**Eligibility**: Varies by program (US, UK, other locations)
-
-**Fields**: Equity research (science/medical/healthcare), macro research (economics/finance)
-
-PhD candidates or recent graduates with non-finance backgrounds; career transition program. More internship/transition program than traditional fellowship.
 
 ---
 
@@ -428,16 +374,6 @@ Over $2M awarded to 223 students since 2001.
 
 Quarterly engagement with Chevron experts; quarterly progress reports. 8 awards.
 
-### [ExxonMobil LOFT Fellowship Program](https://hispanicheritage.org/programs/workforce-development/exxonmobil-loft-fellowship-program/)
-
-**Organization**: ExxonMobil | **Amount**: $1,000 educational grant | **Deadline**: Typically late July
-
-**Eligibility**: U.S. only; Hispanic college students (rising sophomores, juniors, seniors, graduate students); U.S. citizen or permanent resident
-
-**Fields**: Priority: civil/chemical/computer/electrical engineering, geoscience, material science, mechanical engineering; also chemistry, CS, environmental/industrial engineering, math, petroleum engineering, physics
-
-Five 1-hour meetings with ExxonMobil mentor; Harvard-certified mentee program; opportunity to interview for ExxonMobil positions.
-
 ### [Schlumberger Foundation Faculty for the Future](https://www.facultyforthefuture.net/)
 
 **Organization**: Schlumberger Foundation | **Amount**: Covers tuition, fees, accommodation, living allowance, medical insurance, childcare, transport, travel, visa, conference expenses | **Deadline**: November (opens September)
@@ -466,18 +402,6 @@ Since 2004, 965 fellows from 95 countries supported. Commitment to return to hom
 
 Required summer internship at AT&T Labs in first year; mentoring by AT&T Labs research staff. 5 fellowships annually; ~40 applications; 12% acceptance; 78% PhD completion rate; 500+ students supported since 1972.
 
-### [Nokia Bell Labs Scholarship](https://research.rutgers.edu/nokia-bell-labs-scholarship)
-
-**Organization**: Nokia Bell Labs | **Amount**: $10,000 | **Deadline**: November 18 (5 PM)
-
-**Duration**: 1 year
-
-**Eligibility**: Rutgers University and select other U.S./international universities; PhD students
-
-**Fields**: AI, ML, computer science, engineering, networking, communications (quantum computing/engineering, wireless, optical research/photonics, robotics/drones, IC design)
-
-Up to 3 recipients per cycle at Rutgers. Mentorship with Nokia Bell Labs scientists; invitations to events.
-
 ### [Ericsson Research Foundation Grants](https://www.ericsson.com/en/about-us/ericsson-research-foundation)
 
 **Organization**: Ericsson Research Foundation | **Amount**: Up to SEK 200,000 (~$19,000 USD) | **Deadline**: Variable
@@ -491,18 +415,6 @@ Application with CV, grades, recommendation letters, acceptance letters. Intende
 ---
 
 ## Materials Science & Chemical Companies
-
-### [BASF PhD Leadership Development Program](https://careerhub.students.duke.edu/basf-phd-leadership)
-
-**Organization**: BASF | **Amount**: Salaried position | **Deadline**: 2026 cohort applications open
-
-**Duration**: 2 years
-
-**Eligibility**: U.S. permanent work authorization required; must relocate anywhere in U.S.; graduation date May 2025-July 2026 OR completing 1st/2nd year postdoc
-
-**Fields**: Chemistry, biochemistry, chemical engineering, biosciences, material science, polymer science, or related
-
-Three 8-month rotations across BASF sites. Previous leadership experience; academic achievement; internship/co-op experience preferred.
 
 ### [3M Fellowship Programs](https://grad.umn.edu/3m-science-technology-graduate-fellowship)
 
@@ -539,18 +451,6 @@ Outstanding graduate students in materials science & engineering or related; pre
 **Fields**: Chemical and biomolecular engineering, chemistry
 
 Exemplary work in chemistry or chemical engineering.
-
-### [Corning Graduate Research Fellowship](https://science.psu.edu/corning-fellowship)
-
-**Organization**: Corning | **Amount**: Financial support + travel + summer internship opportunity | **Deadline**: Annual
-
-**Duration**: 1 academic year
-
-**Eligibility**: Select universities partnering with Corning (Penn State and others)
-
-**Fields**: Research aligned with Corning's interests (nanophotonics, physics, materials science)
-
-Paired with Corning scientist mentor; travel to Corning, NY to present research; summer internship at Corning.
 
 ---
 

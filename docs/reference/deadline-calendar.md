@@ -29,20 +29,16 @@ For current deadlines, see the [Live Dashboard](./live-dashboard.md) — regener
 **Typical Deadlines:**
 - **ERC Consolidator Grants** - European Research Council
   - Amount: Up to €2M over 5 years
-  - Audience: Researchers 7-12 years post-PhD
-  - Usually: Late January/Early February
+  - Audience: Researchers 5-15 years post-PhD
+  - Usually: January (the 2027 call closes January 12, 2027)
 
 ### February
 
 **Typical Deadlines:**
 - **NIH K99/R00 Pathway to Independence** - NIH
-  - Amount: Up to $249K per phase
+  - Amount: R00 phase up to $249K/year; K99 cap varies by NIH institute
   - Audience: Postdocs
   - Cycles: February, June, October
-- **NSF Graduate Research Fellowship (GRFP)** - NSF (some disciplines)
-  - Amount: $37,000/year + $12,000 COE
-  - Audience: Graduate students
-  - Note: Deadline varies by field (Oct-Feb)
 
 ### March
 
@@ -74,20 +70,28 @@ For current deadlines, see the [Live Dashboard](./live-dashboard.md) — regener
 
 **Typical Deadlines:**
 - **NSF CAREER Award** - NSF
-  - Amount: ~$400,000-$500,000 over 5 years
+  - Amount: At least $400,000 over 5 years ($500,000 for BIO, ENG and OPP)
   - Audience: Early-career faculty
-  - Note: Varies by directorate (July-October)
+  - Usually: Fourth Wednesday of July
 
 ### August
 
 **Typical Deadlines:**
 - **NIH F31 Predoctoral Fellowships** - NIH
   - Third cycle
+- **ERC Advanced Grants** - European Research Council
+  - Amount: Up to €2.5M over 5 years
+  - Audience: Established research leaders
+  - Usually: Late August (the 2027 call closes August 26, 2027)
 - **Some NSF Programs** - Domain-specific
 
 ### September
 
 **Typical Deadlines:**
+- **MSCA Postdoctoral Fellowships** - European Commission
+  - Amount: €6,350/month living allowance (adjusted by country) + mobility allowance
+  - Audience: Researchers with up to 8 years of experience after their PhD
+  - Usually: September (the 2027 call closes September 8, 2027)
 - **Sloan Research Fellowships** - Alfred P. Sloan Foundation
   - Amount: $75,000 over 2 years
   - Audience: Early-career scholars
@@ -96,8 +100,8 @@ For current deadlines, see the [Live Dashboard](./live-dashboard.md) — regener
 ### October
 
 **Typical Deadlines:**
-- **NSF GRFP** - NSF (most disciplines)
-  - Amount: $37,000/year + $12,000 COE
+- **NSF GRFP** - NSF
+  - Amount: $37,000/year + $16,000 cost of education allowance
   - Audience: Graduate students
   - Usually: Mid-October
 - **NIH K99/R00** - NIH
@@ -128,14 +132,14 @@ These grants accept applications year-round or have multiple submission windows:
 ### Government Grants
 
 **[Grants.gov Search](https://www.grants.gov/search-grants)**
-- 70+ opportunities with various deadlines
+- Every open US federal funding opportunity, with rolling and fixed deadlines
 - Check [Live Dashboard](./live-dashboard.md) for current listings
 
 ### Foundation Grants
 
 | Grant | Organization | Amount | Notes |
 |-------|--------------|--------|-------|
-| [Mozilla Grants](https://foundation.mozilla.org/en/what-we-fund/) | Mozilla Foundation | $10,000-$50,000 | Rolling applications |
+| [Mozilla Foundation Grants](https://www.mozillafoundation.org/en/what-we-do/grantmaking/) | Mozilla Foundation | Varies by program | Varies by program |
 | [NLnet Foundation](https://nlnet.nl/propose/) | NLnet Foundation | €5,000-€50,000 | Multiple rounds annually |
 | [Chan Zuckerberg Initiative](https://chanzuckerberg.com/science/) | CZI | Variable | RFP-based |
 | [GitHub Sponsors](https://github.com/sponsors) | GitHub | Variable | Continuous |
@@ -145,9 +149,9 @@ These grants accept applications year-round or have multiple submission windows:
 
 | Grant | Focus | Amount | Deadline Style |
 |-------|-------|--------|----------------|
-| Sovereign Tech Fund | Critical OSS infrastructure | €50,000-€300,000 | Application rounds |
-| NLnet | Internet technologies | €5,000-€50,000 | Continuous |
-| Mozilla MOSS | Open source projects | $10,000-$250,000 | RFP-based |
+| Sovereign Tech Fund | Critical OSS infrastructure | Projects over €50,000 | See website |
+| NLnet | Internet technologies | €5,000-€50,000 | Recurring open calls |
+| FLOSS/fund | Widely used FOSS projects | $10,000-$100,000 a year | Reviewed quarterly |
 
 ---
 
@@ -253,25 +257,25 @@ If rejected:
   <div class="quick-nav-item">
     <span class="icon">🔍</span>
     <h3>Find Deadlines</h3>
-    <p><a href="./live-dashboard.md">Live Dashboard</a> - Real-time opportunities</p>
+    <p><a href="{{ '/docs/live-dashboard' | relative_url }}">Live Dashboard</a> - Real-time opportunities</p>
   </div>
 
   <div class="quick-nav-item">
     <span class="icon">📚</span>
     <h3>By Program</h3>
-    <p><a href="../organizations/README.md">By Organization</a> - Agency-specific deadlines</p>
+    <p><a href="{{ '/docs/by-organization' | relative_url }}">By Organization</a> - Agency-specific deadlines</p>
   </div>
 
   <div class="quick-nav-item">
     <span class="icon">🎯</span>
     <h3>By Career Stage</h3>
-    <p><a href="../audience/README.md">By Audience</a> - Relevant to you</p>
+    <p><a href="{{ '/docs/audience' | relative_url }}">By Audience</a> - Relevant to you</p>
   </div>
 
   <div class="quick-nav-item">
     <span class="icon">❓</span>
     <h3>Get Help</h3>
-    <p><a href="./FAQ.md">FAQ</a> - Common questions</p>
+    <p><a href="{{ '/docs/FAQ' | relative_url }}">FAQ</a> - Common questions</p>
   </div>
 </div>
 

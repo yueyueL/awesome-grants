@@ -8,8 +8,6 @@ permalink: /docs/types/research-project-grants
 
 # Research Project Grants
 
-**14 funding opportunities**
-
 *Funding for specific research projects, often supporting teams, equipment, and multi-year investigations.*
 
 ---
@@ -31,9 +29,9 @@ Research project grants support specific research questions and programs. Unlike
 
 ### United States
 
-**[NSF CAREER Award](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503214)**
-- Amount: $400,000 - $500,000 over 5 years
-- Deadline: July (annually)
+**[NSF CAREER Award](https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program)**
+- Amount: At least $400,000 over 5 years ($500,000 for BIO, ENG and OPP)
+- Deadline: Fourth Wednesday of July (annually)
 - Audience: Early-career faculty
 - Domains: All NSF disciplines
 - Description: Early-career faculty development award integrating research and education
@@ -53,38 +51,38 @@ Research project grants support specific research questions and programs. Unlike
 - Description: Support for innovative research by junior faculty in DARPA mission areas
 
 **[DOE Early Career Research Program](https://science.osti.gov/early-career)**
-- Amount: $750,000 over 5 years
+- Amount: About $875,000 over 5 years (university researchers)
 - Deadline: Typically May (annually)
 - Audience: Early-career faculty
 - Domains: Energy, physics, materials, computing
 - Description: Support for early-career university faculty in energy-related research
 
 **[Howard Hughes Medical Institute (HHMI) Investigators](https://www.hhmi.org/programs/investigators)**
-- Amount: ~$9-11 million over 7 years
-- Deadline: Nomination-based (every ~3 years)
+- Amount: Up to $10 million over the first 7-year term
+- Deadline: Open competition; the next one opens September 28, 2027
 - Audience: Established faculty
 - Domains: Biomedical sciences
 - Description: Major support for outstanding biomedical researchers
 
 ### Europe
 
-**[ERC Starting Grant](https://erc.europa.eu/funding/starting-grants)**
+**[ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant)**
 - Amount: €1.5 million over 5 years
 - Deadline: Typically October
-- Audience: Researchers 2-7 years post-PhD
+- Audience: Researchers up to 10 years post-PhD
 - Domains: All fields
 - Description: For researchers with promising scientific track record
 
-**[ERC Consolidator Grant](https://erc.europa.eu/funding/consolidator-grants)**
+**[ERC Consolidator Grant](https://erc.europa.eu/apply-grant/consolidator-grant)**
 - Amount: €2 million over 5 years
-- Deadline: Typically January
-- Audience: Researchers 7-12 years post-PhD
+- Deadline: Typically January (the 2027 call closes January 12, 2027)
+- Audience: Researchers 5-15 years post-PhD
 - Domains: All fields
 - Description: For researchers to consolidate their teams
 
-**[ERC Advanced Grant](https://erc.europa.eu/funding/advanced-grants)**
+**[ERC Advanced Grant](https://erc.europa.eu/apply-grant/advanced-grant)**
 - Amount: €2.5 million over 5 years
-- Deadline: Typically May
+- Deadline: Late August (the 2027 call opens May 27 and closes August 26, 2027)
 - Audience: Established research leaders
 - Domains: All fields
 - Description: For established research leaders with significant track record
@@ -98,21 +96,37 @@ Research project grants support specific research questions and programs. Unlike
 
 ### United Kingdom
 
-**[EPSRC New Investigator Awards](https://www.ukri.org/councils/epsrc/guidance-for-applicants/types-of-funding-we-offer/)**
-- Amount: Up to £250,000
-- Deadline: Rolling
+**[EPSRC New Investigator Awards](https://www.ukri.org/opportunity/epsrc-new-investigator-award-applicant-led-mode/)**
+- Amount: No upper limit (EPSRC funds 80% FEC)
+- Deadline: Rolling (open, no closing date)
 - Audience: Early-career PIs
 - Domains: Engineering and physical sciences
 - Description: For early career principal investigators
 
 ### Asia-Pacific
 
-**[A*STAR Investigatorship (Singapore)](https://www.a-star.edu.sg/aei)**
-- Amount: Up to S$3 million over 5 years
-- Deadline: Typically twice a year
-- Audience: Outstanding scientists
+**[JSPS KAKENHI Grant-in-Aid for Early-Career Scientists](https://www.jsps.go.jp/english/e-grants/grants01.html)**
+- Amount: Up to ¥5 million over 2-5 years
+- Deadline: Annual call
+- Audience: Researchers in Japan less than 8 years past their PhD
+- Domains: All fields
+- Description: Individual research grants for researchers in Japan less than 8 years past their PhD
+
+**[ANRF Prime Minister Early Career Research Grant (PM ECRG)](https://anrfonline.in/ANRF/ecrg_anrf?HomePage=New)**
+- Amount: Up to ₹60 lakh + overheads over 3 years
+- Deadline: Calls announced on anrfonline.in
+- Audience: Indian researchers within two years of joining a regular post
 - Domains: Science and engineering
-- Description: For outstanding scientists to establish independent research programs
+- Description: Start-up research grant for Indian researchers within two years of joining a regular post (age 42 or under, with relaxations); replaces SERB's Startup Research Grant
+
+### Canada
+
+**[SSHRC Insight Development Grants](https://sshrc-crsh.canada.ca/en/funding/opportunities/insight-development-grants.aspx)**
+- Amount: CAD $10,000-$100,000 over 1-2 years
+- Deadline: February 2, 2027 (8 p.m. Eastern)
+- Audience: Individual researchers or teams
+- Domains: Social sciences and humanities
+- Description: Projects of up to two years that develop new research questions, methods or theories in the social sciences and humanities
 
 ### Global/Private Foundations
 
@@ -130,12 +144,19 @@ Research project grants support specific research questions and programs. Unlike
 - Domains: Math, physics, computer science, life sciences
 - Description: Support for outstanding theoretical scientists
 
-**[Fast Grants](https://fastgrants.org/)**
-- Amount: $10,000-$500,000
-- Deadline: Rolling (rapid decisions)
-- Audience: Researchers at any level
-- Domains: COVID, science (availability varies)
-- Description: Rapid funding for urgent science projects
+**[Wenner-Gren Post-Ph.D. Research Grant](https://wennergren.org/program/post-phd-research-grant/)**
+- Amount: Up to $25,000
+- Deadline: May 1 (for grants starting the following year)
+- Audience: Anthropologists with a doctorate (any nationality)
+- Domains: Anthropology, including archaeology
+- Description: Individual research projects by anthropologists of any nationality who hold a doctorate
+
+**[Leakey Foundation Research Grants](https://leakeyfoundation.org/grant/research/)**
+- Amount: Up to $20,000 (PhD candidates) or $30,000 (post-PhD)
+- Deadline: January 10 and July 15
+- Audience: PhD candidates and post-PhD researchers (any nationality)
+- Domains: Human origins and evolution
+- Description: Research on human origins and evolution for PhD candidates and post-PhD researchers anywhere in the world
 
 ---
 
@@ -147,7 +168,6 @@ Research project grants support specific research questions and programs. Unlike
 - DOE Early Career
 - DARPA YFA
 - EPSRC New Investigator
-- A*STAR Investigatorship
 
 ### Mid-Career (7-15 years post-PhD)
 - ERC Consolidator Grant

@@ -17,23 +17,63 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
 
+      # Pull requests: check only the web links on lines the PR adds, so
+      # contributors are never blocked by unrelated, pre-existing broken links.
+      - name: Collect lines added by this pull request
+        if: github.event_name == 'pull_request'
+        run: |
+          git diff --unified=0 "origin/${{ github.base_ref }}...HEAD" -- '*.md' \
+            | { grep '^+' || true; } | { grep -v '^+++' || true; } | sed 's/^+//' \
+            > "$RUNNER_TEMP/added-lines.md"
+          echo "LYCHEE_INPUT=$RUNNER_TEMP/added-lines.md" >> "$GITHUB_ENV"
+          echo "LYCHEE_SCOPE=--scheme https --scheme http" >> "$GITHUB_ENV"
+
+      # Scheduled and manual runs: check every Markdown file.
+      - name: Select all Markdown files
+        if: github.event_name != 'pull_request'
+        run: echo "LYCHEE_INPUT=./**/*.md" >> "$GITHUB_ENV"
+
+      # Notes on the options:
+      # - 403 and 429 usually mean a site blocks automated checkers, not that the page is gone.
+      # - resources/ holds unpublished research notes and is not part of the site.
+      # - Liquid tags in HTML ({{ ... | relative_url }}) are skipped via .lycheeignore.
       - name: Check links
         id: lychee
         uses: lycheeverse/lychee-action@v2
-        # On scheduled runs, keep going so the follow-up step can open an issue.
-        continue-on-error: ${{ github.event_name == 'schedule' }}
         with:
-          args: --no-progress --include-fragments './**/*.md'
-          fail: true
+          args: >-
+            --no-progress
+            --include-fragments
+            --accept '200..=299,403,429'
+            --exclude-path 'resources/'
+            --max-retries 3
+            --timeout 30
+            ${{ env.LYCHEE_SCOPE }}
+            '${{ env.LYCHEE_INPUT }}'
+          fail: ${{ github.event_name == 'pull_request' }}
+          failIfEmpty: false
 
-      - name: Open issue for broken links (scheduled runs)
-        if: github.event_name == 'schedule' && env.lychee_exit_code != 0
-        uses: peter-evans/create-issue-from-file@v5
+      - name: Find the open link report issue
+        id: issue
+        if: github.event_name != 'pull_request' && steps.lychee.outputs.exit_code != 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number=$(gh issue list --state open --label link-checker --limit 1 --json number --jq '.[0].number // empty')
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+
+      # Updates the existing report issue instead of opening a new one every week.
+      - name: Create or update the link report issue
+        if: github.event_name != 'pull_request' && steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v6
         with:
           title: 'Link checker report: broken links found'
           content-filepath: ./lychee/out.md
+          issue-number: ${{ steps.issue.outputs.number }}
           labels: |
-            report
+            link-checker
             automated

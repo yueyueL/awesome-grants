@@ -8,8 +8,6 @@ permalink: /docs/domains/open-tech-oss
 
 # Open Tech / OSS / Internet
 
-**19 funding opportunities**
-
 *Open source software, web technologies, digital rights, internet infrastructure*
 
 ---
@@ -18,8 +16,8 @@ permalink: /docs/domains/open-tech-oss
 
 ### OSS Infrastructure
 - Sovereign Tech Fund (Germany)
-- Core Infrastructure Initiative
-- OpenSSF
+- Alpha-Omega
+- FLOSS/fund
 - GitHub Sponsors
 
 ### Privacy & Internet Freedom
@@ -30,7 +28,7 @@ permalink: /docs/domains/open-tech-oss
 
 ### Ecosystem Support
 - NumFOCUS (scientific computing)
-- Rust Foundation
+- R Consortium
 - Python Software Foundation
 
 ### For Individuals
@@ -52,7 +50,7 @@ permalink: /docs/domains/open-tech-oss
 O'Shaughnessy, Outreachy
 
 ### OSS Grants
-Sovereign Tech Fund, NLnet, Mozilla, OpenSSF, Rust Foundation, Python SF, NumFOCUS
+Sovereign Tech Fund, NLnet, Mozilla Foundation, Alpha-Omega, FLOSS/fund, Python SF, NumFOCUS
 
 ### Microgrants
 Google Summer of Code, Emergent Ventures, Awesome Foundation, Mozilla

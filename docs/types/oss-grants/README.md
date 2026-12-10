@@ -8,8 +8,6 @@ permalink: /docs/types/oss-grants
 
 # OSS Grants
 
-**12 funding opportunities**
-
 *Support for open source software development, maintenance, and infrastructure.*
 
 ---
@@ -31,62 +29,83 @@ Open source grants fund the development, maintenance, and security of open sourc
 
 ### Infrastructure & Critical Software
 
-**[Sovereign Tech Fund](https://www.sovereigntechfund.de/)**
-- Amount: Variable (€50,000-€300,000 typical)
+**[Sovereign Tech Fund](https://www.sovereign.tech/programs/fund)**
+- Amount: Projects costing more than €50,000
 - Deadline: Rolling applications
 - Region: Global
 - Focus: Critical open source infrastructure and technologies
 - Description: German government fund for OSS that underpins digital infrastructure
 
-**[Core Infrastructure Initiative](https://www.coreinfrastructure.org/)**
+**[Alpha-Omega (OpenSSF)](https://alpha-omega.dev/grants/how-to-apply/)**
 - Amount: Variable
-- Deadline: Rolling
-- Region: Global
-- Focus: Critical infrastructure projects
-- Description: Linux Foundation program funding critical open source infrastructure
-
-**[Open Source Security Foundation (OpenSSF)](https://openssf.org/)**
-- Amount: Variable
-- Deadline: Varies by initiative
+- Deadline: Quarterly intake
 - Region: Global
 - Focus: Security improvements in OSS
-- Description: Improving security of open source software
+- Description: Funds security improvements in critical open source software
+
+**[GitHub Secure Open Source Fund](https://github.com/open-source/github-secure-open-source-fund)**
+- Amount: $10,000 per project, paid in tranches
+- Deadline: Rolling applications
+- Region: Global
+- Focus: Security of open source projects
+- Description: Pays maintainers who are invited into its security program to reach security milestones
+
+**[FLOSS/fund](https://floss.fund/)**
+- Amount: $10,000-$100,000 per project per year
+- Deadline: Rolling (reviewed quarterly)
+- Region: Global
+- Focus: Widely used free and open source projects
+- Description: Zerodha's fund for FOSS projects; apply by publishing a funding.json manifest
+
+**[NSF Pathways to Enable Secure Open-Source Ecosystems (PESOSE)](https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506)**
+- Amount: Up to $300,000 (Track 1) or $1,500,000 (Tracks 2-3)
+- Deadline: See solicitation NSF 26-506
+- Region: US
+- Focus: Secure, sustainable open source ecosystems
+- Description: For US organizations turning open source research products into lasting ecosystems
 
 ### Ecosystem-Specific Grants
 
 **[NumFOCUS Small Development Grants](https://numfocus.org/programs/small-development-grants)**
-- Amount: $2,000-$10,000
-- Deadline: Twice yearly
+- Amount: Up to $10,000 (NumFOCUS-sponsored or affiliated projects)
+- Deadline: Three cycles a year
 - Region: Global
 - Focus: Scientific computing (NumPy, Pandas, Jupyter, etc.)
 - Description: For scientific computing open source projects
 
-**[Rust Foundation Grants](https://foundation.rust-lang.org/grants/)**
-- Amount: Variable
-- Deadline: Varies
-- Region: Global
-- Focus: Rust programming language ecosystem
-- Description: Supporting the Rust programming language ecosystem
-
 **[Python Software Foundation Grants](https://www.python.org/psf/grants/)**
-- Amount: Typically $500-$5,000
-- Deadline: Rolling applications
+- Amount: Up to $2,000 (conferences) or $1,500 (workshops)
+- Deadline: Two funding rounds a year
 - Region: Global
 - Focus: Python ecosystem
 - Description: Support for Python community projects and events
 
+**[R Consortium ISC Grant Program](https://r-consortium.org/all-projects/callforproposals.html)**
+- Amount: Varies
+- Deadline: Periodic calls for proposals
+- Region: Global
+- Focus: R language ecosystem
+- Description: Funds projects that strengthen the technical and social infrastructure of the R ecosystem
+
+**[OpenSats Grants](https://opensats.org/apply)**
+- Amount: Varies
+- Deadline: Open except in March, June, September and December
+- Region: Global
+- Focus: Bitcoin, Nostr and related FOSS
+- Description: Grants for developers and contributors working on Bitcoin, Nostr and related projects
+
 ### Privacy & Internet Freedom
 
-**[Mozilla Grants](https://foundation.mozilla.org/en/what-we-fund/)**
-- Amount: $10,000-$50,000 (Common Awards)
+**[Mozilla Foundation Grants](https://www.mozillafoundation.org/en/what-we-do/grantmaking/)**
+- Amount: Varies by program
 - Deadline: Varies by program
 - Region: Global
 - Focus: Open internet, privacy, web tech
-- Description: Support for open internet and privacy projects
+- Description: Grants and fellowships from the Mozilla Foundation; check the grantmaking page for open calls
 
 **[NLnet Foundation Grants](https://nlnet.nl/propose/)**
 - Amount: €5,000-€50,000
-- Deadline: Rolling (8 calls per year)
+- Deadline: Recurring open calls (see site for the next deadline)
 - Region: Global
 - Focus: Open internet technologies
 - Description: Supporting open source projects contributing to open internet
@@ -99,9 +118,9 @@ Open source grants fund the development, maintenance, and security of open sourc
 - Description: Supporting open technologies for global internet freedom
 
 **[Prototype Fund (Germany)](https://prototypefund.de/en/)**
-- Amount: €47,500 over 6 months
-- Deadline: Twice yearly
-- Region: EU (open to all)
+- Amount: Up to €47,500 per person (€95,000 per team) over 6 months
+- Deadline: Funding rounds announced on the website
+- Region: Germany
 - Focus: Public interest technology
 - Description: Funding for public interest technology projects
 
@@ -114,8 +133,8 @@ Open source grants fund the development, maintenance, and security of open sourc
 - Focus: Ongoing developer support
 - Description: Community funding platform for open source developers
 
-**[FUTO Grants](https://futo.org/)**
-- Amount: Variable
+**[FUTO Grants](https://futo.tech/grants)**
+- Amount: $1,000-$5,000 microgrants; larger grants for established projects
 - Deadline: Rolling
 - Region: Global
 - Focus: User-controlled technology
@@ -123,30 +142,23 @@ Open source grants fund the development, maintenance, and security of open sourc
 
 ### Documentation & Community
 
-**[Google Season of Docs](https://developers.google.com/season-of-docs)**
-- Amount: Variable (project-based)
-- Deadline: Varies annually
-- Region: Global
-- Focus: Technical documentation
-- Description: Supporting technical writers and documentation for open source
-
 ---
 
 ## Funding by Project Type
 
 ### Infrastructure Projects
 - Sovereign Tech Fund
-- Core Infrastructure Initiative
-- OpenSSF
+- Alpha-Omega
+- FLOSS/fund
 - NLnet Foundation
 
 ### Language Ecosystems
-- Rust Foundation (Rust)
 - Python Software Foundation (Python)
+- R Consortium (R)
 - NumFOCUS (Scientific Python)
 
 ### Privacy & Security Tools
-- Mozilla Grants
+- Mozilla Foundation
 - Open Technology Fund
 - Prototype Fund
 - NLnet Foundation

@@ -7,21 +7,13 @@ nav_order: 1
 
 # Global Grants
 
-**33 funding opportunities open to all nationalities**
+**Funding opportunities open to all nationalities**
 
 Grants in this section are available to researchers and builders worldwide, regardless of nationality or location.
 
 ---
 
 ## Faculty / PI
-
-### [Sloan Research Fellowships](https://sloan.org/fellowships)
-
-**Organization**: Alfred P. Sloan Foundation | **Amount**: $75,000 over 2 years | **Deadline**: September (annually)
-
-For early-career scholars of exceptional promise
-
-*Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine
 
 ### [L'Oréal-UNESCO For Women in Science](https://www.forwomeninscience.com/)
 
@@ -47,21 +39,21 @@ Support for outstanding theoretical scientists
 
 *Domains*: Data & Math, Engineering & Physical Sciences, Computer Science & AI, Life Sciences & Biomedicine
 
-### [Fast Grants](https://fastgrants.org/)
+### [Wenner-Gren Post-Ph.D. Research Grant](https://wennergren.org/program/post-phd-research-grant/)
 
-**Organization**: Fast Grants | **Amount**: $10,000-$500,000 | **Deadline**: Rolling (rapid decisions)
+**Organization**: Wenner-Gren Foundation | **Amount**: Up to $25,000 | **Deadline**: May 1 (for grants starting the following year)
 
-Rapid funding for COVID and science projects (varies by availability)
+Individual research projects by anthropologists of any nationality who hold a doctorate
 
-*Domains*: Life Sciences & Biomedicine
+*Domains*: Social Sciences & Policy, Humanities & Arts
 
-### [Internet Archive Scholar Program](https://blog.archive.org/category/books-archive/internet-archive-scholar/)
+### [Leakey Foundation Research Grants](https://leakeyfoundation.org/grant/research/)
 
-**Organization**: Internet Archive | **Amount**: Free access to resources | **Deadline**: Rolling applications
+**Organization**: Leakey Foundation | **Amount**: Up to $20,000 (PhD candidates) or $30,000 (post-PhD) | **Deadline**: January 10 and July 15
 
-Free access to books and resources for scholars
+Research on human origins and evolution for PhD candidates and post-PhD researchers anywhere in the world
 
-*Domains*: Computer Science & AI, Humanities & Arts, Social Sciences & Policy
+*Domains*: Life Sciences & Biomedicine, Social Sciences & Policy
 
 ---
 
@@ -75,17 +67,17 @@ Community funding platform for open source developers
 
 *Domains*: Open Tech / OSS / Internet, Computer Science & AI
 
-### [Mozilla Grants](https://foundation.mozilla.org/en/what-we-fund/)
+### [Mozilla Foundation Grants](https://www.mozillafoundation.org/en/what-we-do/grantmaking/)
 
-**Organization**: Mozilla Foundation | **Amount**: $10,000-$50,000 (Common Awards) | **Deadline**: Varies by program
+**Organization**: Mozilla Foundation | **Amount**: Varies by program | **Deadline**: Varies by program
 
-Support for open internet and privacy projects
+Grants and fellowships from the Mozilla Foundation; check the grantmaking page for open calls
 
 *Domains*: Open Tech / OSS / Internet, Computer Science & AI
 
 ### [NLnet Foundation Grants](https://nlnet.nl/propose/)
 
-**Organization**: NLnet Foundation | **Amount**: €5,000-€50,000 | **Deadline**: Rolling (8 calls per year)
+**Organization**: NLnet Foundation | **Amount**: €5,000-€50,000 | **Deadline**: Recurring open calls (see site for the next deadline)
 
 Supporting open source projects contributing to open internet
 
@@ -101,23 +93,15 @@ Supporting open technologies for global internet freedom
 
 ### [Emergent Ventures](https://www.mercatus.org/emergent-ventures)
 
-**Organization**: Mercatus Center | **Amount**: $1,000-$100,000 | **Deadline**: Rolling applications
+**Organization**: Mercatus Center | **Amount**: Project-specific (no typical range) | **Deadline**: Rolling applications
 
 Supporting innovative ideas and moonshot projects
 
 *Domains*: Computer Science & AI, Social Sciences & Policy, Open Tech / OSS / Internet
 
-### [1517 Fund](https://www.1517fund.com/)
+### [O'Shaughnessy Fellowships](https://www.osvfellowship.com/)
 
-**Organization**: 1517 Fund | **Amount**: Variable (equity investment) | **Deadline**: Rolling applications
-
-Supporting young founders dropping out to build companies
-
-*Domains*: Computer Science & AI, Engineering & Physical Sciences, Open Tech / OSS / Internet
-
-### [O'Shaughnessy Fellowships](https://www.osv.llc/fellowships)
-
-**Organization**: O'Shaughnessy Ventures | **Amount**: $100,000 | **Deadline**: Rolling applications
+**Organization**: O'Shaughnessy Ventures | **Amount**: Up to $100,000 (equity-free) | **Deadline**: Annual application window
 
 For ambitious individuals working on breakthrough ideas
 
@@ -125,15 +109,15 @@ For ambitious individuals working on breakthrough ideas
 
 ### [AI Grant](https://aigrant.org/)
 
-**Organization**: AI Grant | **Amount**: $2,500-$5,000 | **Deadline**: Varies
+**Organization**: AI Grant | **Amount**: $5,000-$50,000 (open source projects) | **Deadline**: Varies
 
-Supporting AI researchers and builders
+Grants for open source AI projects, no strings attached
 
 *Domains*: Computer Science & AI
 
-### [Unitary Fund Microgrants](https://unitary.fund/)
+### [Unitary Foundation Microgrants](https://unitary.foundation/)
 
-**Organization**: Unitary Fund | **Amount**: $4,000 | **Deadline**: Rolling applications
+**Organization**: Unitary Foundation | **Amount**: $4,000 | **Deadline**: Rolling applications
 
 For quantum technology open source projects
 
@@ -147,9 +131,9 @@ Monthly microgrants for awesome projects
 
 *Domains*: Computer Science & AI, Humanities & Arts, Social Sciences & Policy, Open Tech / OSS / Internet
 
-### [FUTO Grants](https://futo.org/)
+### [FUTO Grants](https://futo.tech/grants)
 
-**Organization**: FUTO | **Amount**: Variable | **Deadline**: Rolling
+**Organization**: FUTO | **Amount**: $1,000-$5,000 microgrants; larger grants for established projects | **Deadline**: Rolling
 
 Supporting people-controlled technology
 
@@ -167,49 +151,41 @@ Community funding platform for open source developers
 
 *Domains*: Open Tech / OSS / Internet, Computer Science & AI
 
-### [Sovereign Tech Fund](https://www.sovereigntechfund.de/)
+### [Sovereign Tech Fund](https://www.sovereign.tech/programs/fund)
 
-**Organization**: German Federal Government | **Amount**: Variable (€50,000-€300,000 typical) | **Deadline**: Rolling applications
+**Organization**: Sovereign Tech Agency | **Amount**: Projects costing more than €50,000 | **Deadline**: Rolling applications
 
 Funding for critical open source infrastructure and technologies
 
 *Domains*: Open Tech / OSS / Internet, Computer Science & AI
 
-### [Mozilla Grants](https://foundation.mozilla.org/en/what-we-fund/)
+### [Mozilla Foundation Grants](https://www.mozillafoundation.org/en/what-we-do/grantmaking/)
 
-**Organization**: Mozilla Foundation | **Amount**: $10,000-$50,000 (Common Awards) | **Deadline**: Varies by program
+**Organization**: Mozilla Foundation | **Amount**: Varies by program | **Deadline**: Varies by program
 
-Support for open internet and privacy projects
+Grants and fellowships from the Mozilla Foundation; check the grantmaking page for open calls
 
 *Domains*: Open Tech / OSS / Internet, Computer Science & AI
 
-### [Open Source Security Foundation (OpenSSF)](https://openssf.org/)
+### [Alpha-Omega (OpenSSF)](https://alpha-omega.dev/grants/how-to-apply/)
 
-**Organization**: Linux Foundation | **Amount**: Variable | **Deadline**: Varies by initiative
+**Organization**: Linux Foundation | **Amount**: Variable | **Deadline**: Quarterly intake
 
-Improving security of open source software
+Funds security improvements in critical open source software
 
 *Domains*: Open Tech / OSS / Internet, Computer Science & AI
 
 ### [NLnet Foundation Grants](https://nlnet.nl/propose/)
 
-**Organization**: NLnet Foundation | **Amount**: €5,000-€50,000 | **Deadline**: Rolling (8 calls per year)
+**Organization**: NLnet Foundation | **Amount**: €5,000-€50,000 | **Deadline**: Recurring open calls (see site for the next deadline)
 
 Supporting open source projects contributing to open internet
 
 *Domains*: Open Tech / OSS / Internet
 
-### [Google Season of Docs](https://developers.google.com/season-of-docs)
-
-**Organization**: Google | **Amount**: Variable (project-based) | **Deadline**: Varies annually
-
-Supporting technical writers and documentation for open source
-
-*Domains*: Open Tech / OSS / Internet
-
 ### [NumFOCUS Small Development Grants](https://numfocus.org/programs/small-development-grants)
 
-**Organization**: NumFOCUS | **Amount**: $2,000-$10,000 | **Deadline**: Twice yearly
+**Organization**: NumFOCUS | **Amount**: Up to $10,000 (NumFOCUS-sponsored or affiliated projects) | **Deadline**: Three cycles a year
 
 For scientific computing open source projects
 
@@ -225,39 +201,23 @@ Supporting open technologies for global internet freedom
 
 ### [Python Software Foundation Grants](https://www.python.org/psf/grants/)
 
-**Organization**: Python Software Foundation | **Amount**: Typically $500-$5,000 | **Deadline**: Rolling applications
+**Organization**: Python Software Foundation | **Amount**: Up to $2,000 (conferences) or $1,500 (workshops) | **Deadline**: Two funding rounds a year
 
 Support for Python community projects and events
 
 *Domains*: Open Tech / OSS / Internet, Computer Science & AI
 
-### [Rust Foundation Grants](https://foundation.rust-lang.org/grants/)
+### [Unitary Foundation Microgrants](https://unitary.foundation/)
 
-**Organization**: Rust Foundation | **Amount**: Variable | **Deadline**: Varies
-
-Supporting the Rust programming language ecosystem
-
-*Domains*: Open Tech / OSS / Internet, Computer Science & AI
-
-### [Core Infrastructure Initiative](https://www.coreinfrastructure.org/)
-
-**Organization**: Linux Foundation | **Amount**: Variable | **Deadline**: Rolling
-
-Funding critical open source infrastructure projects
-
-*Domains*: Open Tech / OSS / Internet, Computer Science & AI
-
-### [Unitary Fund Microgrants](https://unitary.fund/)
-
-**Organization**: Unitary Fund | **Amount**: $4,000 | **Deadline**: Rolling applications
+**Organization**: Unitary Foundation | **Amount**: $4,000 | **Deadline**: Rolling applications
 
 For quantum technology open source projects
 
 *Domains*: Computer Science & AI, Engineering & Physical Sciences
 
-### [FUTO Grants](https://futo.org/)
+### [FUTO Grants](https://futo.tech/grants)
 
-**Organization**: FUTO | **Amount**: Variable | **Deadline**: Rolling
+**Organization**: FUTO | **Amount**: $1,000-$5,000 microgrants; larger grants for established projects | **Deadline**: Rolling
 
 Supporting people-controlled technology
 
@@ -267,17 +227,17 @@ Supporting people-controlled technology
 
 ## Postdocs / ECRs
 
-### [Marie Skłodowska-Curie Individual Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)
+### [Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)
 
-**Organization**: European Commission | **Amount**: €5,000/month + mobility allowance | **Deadline**: September (annually)
+**Organization**: European Commission | **Amount**: €6,350/month living allowance (adjusted by country) + €710/month mobility allowance | **Deadline**: September (2027 call opens April 7, closes September 8, 2027)
 
 Postdoctoral fellowships for researchers of any nationality
 
 *Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
 
-### [EMBO Long-Term Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/)
+### [EMBO Postdoctoral Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/)
 
-**Organization**: EMBO | **Amount**: ~€5,000/month + travel/family allowances | **Deadline**: February, August
+**Organization**: EMBO | **Amount**: Salary or stipend (rate set by host country) + relocation and child allowances, up to 2 years | **Deadline**: Year-round; next cut-off January 22, 2027
 
 Postdoctoral fellowships in life sciences
 
@@ -285,7 +245,7 @@ Postdoctoral fellowships in life sciences
 
 ### [Schmidt Science Fellows](https://schmidtsciencefellows.org/)
 
-**Organization**: Schmidt Sciences | **Amount**: $100,000/year for 2 years | **Deadline**: Typically February
+**Organization**: Schmidt Sciences | **Amount**: Funded 12-24 month research placement (nomination by PhD institution) | **Deadline**: Typically February
 
 Postdoctoral program for STEM PhDs to pivot to new fields
 
@@ -307,11 +267,43 @@ Various programs supporting biomedical research and AI
 
 *Domains*: Life Sciences & Biomedicine, Computer Science & AI
 
-### [Fast Grants](https://fastgrants.org/)
+### [Branco Weiss Fellowship](https://brancoweissfellowship.org/)
 
-**Organization**: Fast Grants | **Amount**: $10,000-$500,000 | **Deadline**: Rolling (rapid decisions)
+**Organization**: Branco Weiss Fellowship – Society in Science | **Amount**: Up to CHF 600,000 over up to five years | **Deadline**: January 15, 2027, 5 p.m. CET (2027 intake)
 
-Rapid funding for COVID and science projects (varies by availability)
+For postdocs within five years of their PhD with a project that departs from the mainstream; hold it anywhere in the world
+
+*Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
+
+### [Wenner-Gren Post-Ph.D. Research Grant](https://wennergren.org/program/post-phd-research-grant/)
+
+**Organization**: Wenner-Gren Foundation | **Amount**: Up to $25,000 | **Deadline**: May 1 (for grants starting the following year)
+
+Individual research projects by anthropologists of any nationality who hold a doctorate
+
+*Domains*: Social Sciences & Policy, Humanities & Arts
+
+### [Leakey Foundation Research Grants](https://leakeyfoundation.org/grant/research/)
+
+**Organization**: Leakey Foundation | **Amount**: Up to $20,000 (PhD candidates) or $30,000 (post-PhD) | **Deadline**: January 10 and July 15
+
+Research on human origins and evolution for PhD candidates and post-PhD researchers anywhere in the world
+
+*Domains*: Life Sciences & Biomedicine, Social Sciences & Policy
+
+### [Rufford Small Grants for Nature Conservation](https://apply.ruffordsmallgrants.org/)
+
+**Organization**: Rufford Foundation | **Amount**: £7,000-£18,000 (staged grants) | **Deadline**: Rolling (no deadlines)
+
+Conservation projects in emerging and developing economies, mainly for MSc and PhD students and recent graduates; apply any time
+
+*Domains*: Environment & Earth, Life Sciences & Biomedicine
+
+### [Company of Biologists Travelling Fellowships](https://www.biologists.com/grants/travelling-fellowships/)
+
+**Organization**: The Company of Biologists | **Amount**: Up to £3,000 | **Deadline**: February 5, May 7, August 6 and November 5, 2027
+
+Collaborative lab visits for graduate students and postdocs in developmental, cell or experimental biology; no nationality restriction
 
 *Domains*: Life Sciences & Biomedicine
 
@@ -321,7 +313,7 @@ Rapid funding for COVID and science projects (varies by availability)
 
 ### [Google Summer of Code](https://summerofcode.withgoogle.com/)
 
-**Organization**: Google | **Amount**: $1,500-$3,000 (stipends) | **Deadline**: March-April (annually)
+**Organization**: Google | **Amount**: $750-$6,600 (stipends) | **Deadline**: March-April (annually)
 
 Summer program for students contributing to open source
 
@@ -337,31 +329,23 @@ Diversity initiative for open source internships
 
 ### [Emergent Ventures](https://www.mercatus.org/emergent-ventures)
 
-**Organization**: Mercatus Center | **Amount**: $1,000-$100,000 | **Deadline**: Rolling applications
+**Organization**: Mercatus Center | **Amount**: Project-specific (no typical range) | **Deadline**: Rolling applications
 
 Supporting innovative ideas and moonshot projects
 
 *Domains*: Computer Science & AI, Social Sciences & Policy, Open Tech / OSS / Internet
 
-### [1517 Fund](https://www.1517fund.com/)
-
-**Organization**: 1517 Fund | **Amount**: Variable (equity investment) | **Deadline**: Rolling applications
-
-Supporting young founders dropping out to build companies
-
-*Domains*: Computer Science & AI, Engineering & Physical Sciences, Open Tech / OSS / Internet
-
 ### [Thiel Fellowship](https://thielfellowship.org/)
 
-**Organization**: Thiel Foundation | **Amount**: $100,000 over 2 years | **Deadline**: Typically summer
+**Organization**: Thiel Foundation | **Amount**: $250,000 over 2 years | **Deadline**: Typically summer
 
 For young people to pursue ideas outside traditional education
 
 *Domains*: Computer Science & AI, Engineering & Physical Sciences, Life Sciences & Biomedicine
 
-### [O'Shaughnessy Fellowships](https://www.osv.llc/fellowships)
+### [O'Shaughnessy Fellowships](https://www.osvfellowship.com/)
 
-**Organization**: O'Shaughnessy Ventures | **Amount**: $100,000 | **Deadline**: Rolling applications
+**Organization**: O'Shaughnessy Ventures | **Amount**: Up to $100,000 (equity-free) | **Deadline**: Annual application window
 
 For ambitious individuals working on breakthrough ideas
 
@@ -369,17 +353,41 @@ For ambitious individuals working on breakthrough ideas
 
 ### [AI Grant](https://aigrant.org/)
 
-**Organization**: AI Grant | **Amount**: $2,500-$5,000 | **Deadline**: Varies
+**Organization**: AI Grant | **Amount**: $5,000-$50,000 (open source projects) | **Deadline**: Varies
 
-Supporting AI researchers and builders
+Grants for open source AI projects, no strings attached
 
 *Domains*: Computer Science & AI
+
+### [Wenner-Gren Dissertation Fieldwork Grant](https://wennergren.org/program/dissertation-fieldwork-grant/)
+
+**Organization**: Wenner-Gren Foundation | **Amount**: Up to $25,000 | **Deadline**: May 1 and November 1
+
+Dissertation research in any branch of anthropology, including archaeology; open to students of any nationality
+
+*Domains*: Social Sciences & Policy, Humanities & Arts
+
+### [Leakey Foundation Research Grants](https://leakeyfoundation.org/grant/research/)
+
+**Organization**: Leakey Foundation | **Amount**: Up to $20,000 (PhD candidates) or $30,000 (post-PhD) | **Deadline**: January 10 and July 15
+
+Research on human origins and evolution for PhD candidates and post-PhD researchers anywhere in the world
+
+*Domains*: Life Sciences & Biomedicine, Social Sciences & Policy
+
+### [Rufford Small Grants for Nature Conservation](https://apply.ruffordsmallgrants.org/)
+
+**Organization**: Rufford Foundation | **Amount**: £7,000-£18,000 (staged grants) | **Deadline**: Rolling (no deadlines)
+
+Conservation projects in emerging and developing economies, mainly for MSc and PhD students and recent graduates; apply any time
+
+*Domains*: Environment & Earth, Life Sciences & Biomedicine
 
 ### Travel Grants
 
 #### [Microsoft Research India Travel Grants](https://cmtint.research.microsoft.com/User/Login?ReturnUrl=/TravelGrants/)
 
-**Organization**: Microsoft Research India | **Amount**: Up to $2,500 USD | **Deadline**: Apply 45+ days in advance
+**Organization**: Microsoft Research India | **Amount**: Varies | **Deadline**: Apply at least 45 days before the conference
 
 Travel grants for Indian students attending top-tier CS conferences
 
@@ -387,7 +395,7 @@ Travel grants for Indian students attending top-tier CS conferences
 
 #### [Google Conference and Travel Scholarships](https://buildyourfuture.withgoogle.com/scholarships/google-travel-scholarships/)
 
-**Organization**: Google | **Amount**: $1,000-$3,000 USD | **Deadline**: Rolling applications
+**Organization**: Google | **Amount**: Varies by call | **Deadline**: Periodic calls (check the scholarships portal)
 
 Travel scholarships for students in India, Africa, and APAC regions attending top-tier CS conferences
 
@@ -403,21 +411,21 @@ Travel grants for students and faculty at Indian institutions attending computin
 
 #### [ANRF International Travel Support (ITS)](https://anrfonline.in/ANRF/its)
 
-**Organization**: Anusandhan National Research Foundation | **Amount**: ₹1,50,000 INR + Registration up to ₹50,000 | **Deadline**: Apply 60-90 days before event
+**Organization**: Anusandhan National Research Foundation | **Amount**: Economy airfare, airport tax and visa fees; registration up to ₹50,000 for young scientists | **Deadline**: Apply 60-90 days before the event
 
 International travel support for Indian researchers in all science & engineering fields
 
 *Domains*: Multiple
 
-#### [CSIR Travel Grant](https://csirhrdg.res.in/Home/Index/1/Default/775/69)
+#### [CSIR Travel Grant](https://csirhrdg.res.in/Home/Index/1/Default/2677/69)
 
-**Organization**: Council of Scientific & Industrial Research | **Amount**: ₹50,000 INR | **Deadline**: Rolling applications
+**Organization**: Council of Scientific & Industrial Research | **Amount**: Up to the full actual airfare | **Deadline**: Rolling applications
 
-Travel grants for CSIR-affiliated researchers in India
+For young Indian researchers (PhD students, research associates, resident doctors), emeritus scientists and non-regular researchers presenting at international scientific events
 
 *Domains*: Multiple
 
-#### [UGC Travel Grant Scheme](http://164.100.228.160/funding-opportunities/grants-for-conference-seminars/ugc-travel-grant-scheme)
+#### [UGC Travel Grant Scheme](https://www.indiascienceandtechnology.gov.in/funding-opportunities/grants-for-conference-seminars/ugc-travel-grant-scheme)
 
 **Organization**: University Grants Commission | **Amount**: ₹1,00,000 INR | **Deadline**: Rolling applications
 
@@ -443,7 +451,7 @@ International travel grants for Indian researchers in various fields
 
 #### [Inlaks Research and Travel Grant](https://inlaksfoundation.org/opportunities/grants/inlaks-research-and-travel-grant/)
 
-**Organization**: Inlaks Foundation | **Amount**: Up to $1,000 + $2,000/month (max 3 months) | **Deadline**: Rolling applications
+**Organization**: Inlaks Foundation | **Amount**: Travel up to $1,000 + up to $2,000/month for up to 3 months | **Deadline**: Annual (applications for the 2026 round have closed)
 
 Research and travel grants for PhD students at Indian universities in Humanities & Social Sciences
 
@@ -459,19 +467,27 @@ Travel grants for mathematicians in India
 
 #### [IEEE WIE Travel Grants](https://wie.ieee.org/grants-scholarships/travel-grants/)
 
-**Organization**: IEEE Women in Engineering | **Amount**: Varies | **Deadline**: Rolling deadlines
+**Organization**: IEEE Women in Engineering | **Amount**: Varies | **Deadline**: Monthly, about two months before the event (e.g., December 1, 2026 for February 2027 events)
 
-Travel grants for IEEE WIE members (women) attending any IEEE-sponsored conference
+Travel grants for IEEE WIE members (at least two years of continuous membership) attending IEEE conferences; one grant per 12 months
 
 *Domains*: Computer Science & AI, Engineering & Physical Sciences
 
-### [Internet Archive Scholar Program](https://blog.archive.org/category/books-archive/internet-archive-scholar/)
+#### [ACM-W Research Conference Scholarships](https://women.acm.org/scholarships/)
 
-**Organization**: Internet Archive | **Amount**: Free access to resources | **Deadline**: Rolling applications
+**Organization**: ACM-W (ACM's Women in Computing) | **Amount**: Up to $600 (same continent) or $1,200 (intercontinental) | **Deadline**: Six rounds a year (December 15, 2026 for conferences February 1 to March 31, 2027)
 
-Free access to books and resources for scholars
+Conference travel for undergraduate and graduate students in computing (no paper needed), aimed at advancing women's participation in computing research
 
-*Domains*: Computer Science & AI, Humanities & Arts, Social Sciences & Policy
+*Domains*: Computer Science & AI
+
+#### [Company of Biologists Travelling Fellowships](https://www.biologists.com/grants/travelling-fellowships/)
+
+**Organization**: The Company of Biologists | **Amount**: Up to £3,000 | **Deadline**: February 5, May 7, August 6 and November 5, 2027
+
+Collaborative lab visits for graduate students and postdocs in developmental, cell or experimental biology; no nationality restriction
+
+*Domains*: Life Sciences & Biomedicine
 
 ---
 

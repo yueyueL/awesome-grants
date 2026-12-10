@@ -7,7 +7,7 @@ nav_order: 5
 
 # United Kingdom Grants
 
-**7 funding opportunities for UK-based researchers**
+**Funding opportunities for UK-based researchers**
 
 UKRI, Wellcome Trust, Royal Society, and other major UK funding bodies.
 
@@ -15,33 +15,25 @@ UKRI, Wellcome Trust, Royal Society, and other major UK funding bodies.
 
 ## Faculty / PI
 
-### [UKRI Future Leaders Fellowships](https://www.ukri.org/what-we-do/developing-people-and-skills/future-leaders-fellowships/)
+### [UKRI Future Leaders Fellowships](https://www.ukri.org/apply-for-funding/our-fellowship-opportunities/future-leaders-fellowships/)
 
-**Organization**: UK Research and Innovation | **Amount**: £1-1.5 million over 4-7 years | **Deadline**: Varies (typically biannual)
+**Organization**: UK Research and Innovation | **Amount**: Four years of funding (80% FEC, no fixed maximum), with an option to apply for up to three more years | **Deadline**: Varies by round
 
 Support for early career researchers and innovators
 
 *Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
 
-### [Wellcome Trust Senior Research Fellowships](https://wellcome.org/grant-funding/schemes/senior-research-fellowships)
-
-**Organization**: Wellcome Trust | **Amount**: Up to £3 million over 5-8 years | **Deadline**: Rolling
-
-For exceptional researchers with independent track record
-
-*Domains*: Life Sciences & Biomedicine
-
 ### [Leverhulme Trust Research Fellowships](https://www.leverhulme.ac.uk/research-fellowships)
 
-**Organization**: Leverhulme Trust | **Amount**: Salary + £6,000 research expenses | **Deadline**: January (annually)
+**Organization**: Leverhulme Trust | **Amount**: Up to £70,000 for replacement salary and/or research costs (3-24 months) | **Deadline**: Annual (the 2026 round closed November 5, 2026)
 
 For experienced researchers to undertake significant research
 
 *Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
 
-### [EPSRC New Investigator Awards](https://www.ukri.org/councils/epsrc/guidance-for-applicants/types-of-funding-we-offer/)
+### [EPSRC New Investigator Awards](https://www.ukri.org/opportunity/epsrc-new-investigator-award-applicant-led-mode/)
 
-**Organization**: EPSRC | **Amount**: Up to £250,000 | **Deadline**: Rolling
+**Organization**: EPSRC | **Amount**: No upper limit (EPSRC funds 80% FEC) | **Deadline**: Rolling (open, no closing date)
 
 For early career principal investigators in engineering and physical sciences
 
@@ -51,25 +43,25 @@ For early career principal investigators in engineering and physical sciences
 
 ## Postdocs / ECRs
 
-### [UKRI Future Leaders Fellowships](https://www.ukri.org/what-we-do/developing-people-and-skills/future-leaders-fellowships/)
+### [UKRI Future Leaders Fellowships](https://www.ukri.org/apply-for-funding/our-fellowship-opportunities/future-leaders-fellowships/)
 
-**Organization**: UK Research and Innovation | **Amount**: £1-1.5 million over 4-7 years | **Deadline**: Varies (typically biannual)
+**Organization**: UK Research and Innovation | **Amount**: Four years of funding (80% FEC, no fixed maximum), with an option to apply for up to three more years | **Deadline**: Varies by round
 
 Support for early career researchers and innovators
 
 *Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
 
-### [Wellcome Trust Career Development Awards](https://wellcome.org/grant-funding/schemes/career-development-awards)
+### [Wellcome Trust Career Development Awards](https://wellcome.org/research-funding/schemes/wellcome-career-development-awards)
 
-**Organization**: Wellcome Trust | **Amount**: £1-2 million over 5 years | **Deadline**: Rolling
+**Organization**: Wellcome Trust | **Amount**: Salary + research costs, usually for 8 years (annual costs usually under £250,000, excluding salary) | **Deadline**: Rolling
 
 For postdocs and early career researchers in biomedical science
 
 *Domains*: Life Sciences & Biomedicine
 
-### [Royal Society University Research Fellowships](https://royalsociety.org/grants-schemes-awards/grants/university-research/)
+### [Royal Society University Research Fellowships](https://royalsociety.org/grants/university-research/)
 
-**Organization**: Royal Society | **Amount**: Up to 8 years of salary + research costs | **Deadline**: September (annually)
+**Organization**: Royal Society | **Amount**: Up to £1,907,400 over 8 years (salary + research costs) | **Deadline**: September (annually)
 
 For outstanding early career scientists
 
@@ -77,7 +69,7 @@ For outstanding early career scientists
 
 ### [British Academy Postdoctoral Fellowships](https://www.thebritishacademy.ac.uk/funding/postdoctoral-fellowships/)
 
-**Organization**: British Academy | **Amount**: 3 years salary + research costs (£350k total) | **Deadline**: October (annually)
+**Organization**: British Academy | **Amount**: 3 years: 80% of salary costs (FEC) + up to £10,000 research expenses | **Deadline**: Annual (the 2026-27 outline stage closed September 30, 2026)
 
 For early career researchers in humanities and social sciences
 
@@ -85,9 +77,21 @@ For early career researchers in humanities and social sciences
 
 ### [Leverhulme Trust Research Fellowships](https://www.leverhulme.ac.uk/research-fellowships)
 
-**Organization**: Leverhulme Trust | **Amount**: Salary + £6,000 research expenses | **Deadline**: January (annually)
+**Organization**: Leverhulme Trust | **Amount**: Up to £70,000 for replacement salary and/or research costs (3-24 months) | **Deadline**: Annual (the 2026 round closed November 5, 2026)
 
 For experienced researchers to undertake significant research
+
+*Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
+
+---
+
+## Students / PhD
+
+### [Chevening Scholarships](https://www.chevening.org/scholarships/)
+
+**Organization**: UK Foreign, Commonwealth & Development Office (Chevening) | **Amount**: Fully funded one-year master's degree in the UK | **Deadline**: Annual: applications open in August and close in October (the 2027-28 round has closed)
+
+Fully funded one-year master's in the UK for emerging leaders from around the world; work experience required
 
 *Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
 

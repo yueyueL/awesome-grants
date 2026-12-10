@@ -8,8 +8,6 @@ permalink: /docs/domains/engineering-physical-sciences
 
 # Engineering & Physical Sciences
 
-**29 funding opportunities**
-
 *Electrical engineering, mechanical, materials science, physics, chemistry*
 
 ---
@@ -30,7 +28,6 @@ permalink: /docs/domains/engineering-physical-sciences
 
 ### Asia-Pacific
 - NRF Fellowship (Singapore)
-- A*STAR Investigatorship
 - ARC (Australia)
 - JSPS (Japan)
 

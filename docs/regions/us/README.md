@@ -7,7 +7,7 @@ nav_order: 2
 
 # United States Grants
 
-**15 funding opportunities for US-based researchers**
+**Funding opportunities for US-based researchers**
 
 Federal funding agencies and major US foundations supporting research and innovation.
 
@@ -15,9 +15,9 @@ Federal funding agencies and major US foundations supporting research and innova
 
 ## Faculty / PI
 
-### [NSF CAREER Award](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503214)
+### [NSF CAREER Award](https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program)
 
-**Organization**: National Science Foundation | **Amount**: $400,000 - $500,000 over 5 years | **Deadline**: July (annually)
+**Organization**: National Science Foundation | **Amount**: At least $400,000 over 5 years ($500,000 for BIO, ENG and OPP) | **Deadline**: Fourth Wednesday of July (annually)
 
 Early-career faculty development award
 
@@ -33,7 +33,7 @@ Major NIH grant for independent research projects
 
 ### [DOE Early Career Research Program](https://science.osti.gov/early-career)
 
-**Organization**: Department of Energy | **Amount**: $750,000 over 5 years | **Deadline**: Typically May (annually)
+**Organization**: Department of Energy | **Amount**: About $875,000 over 5 years (university researchers) | **Deadline**: Typically May (annually)
 
 Support for early-career university faculty in energy-related research
 
@@ -49,7 +49,7 @@ Support for innovative research by junior faculty
 
 ### [NEH Fellowships](https://www.neh.gov/grants/research/fellowships)
 
-**Organization**: National Endowment for the Humanities | **Amount**: $5,000/month for 6-12 months | **Deadline**: April (annually)
+**Organization**: National Endowment for the Humanities | **Amount**: $5,000/month for 6-12 months | **Deadline**: April (annually); the current competition only accepts projects on American history and culture and Western civilization
 
 Support for advanced research in the humanities
 
@@ -65,13 +65,13 @@ For early-career scholars of exceptional promise
 
 ### [Packard Fellowships for Science and Engineering](https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/)
 
-**Organization**: David and Lucile Packard Foundation | **Amount**: $875,000 over 5 years | **Deadline**: Nomination-based
+**Organization**: David and Lucile Packard Foundation | **Amount**: $875,000 over 5 years ($1.017M from the 2027 class) | **Deadline**: Nomination-based
 
 For innovative early-career scientists and engineers
 
 *Domains*: Computer Science & AI, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth
 
-### [Pew Scholars Program in Biomedical Sciences](https://www.pewtrusts.org/en/projects/pew-biomedical-scholars)
+### [Pew Scholars Program in Biomedical Sciences](https://www.pew.org/en/projects/pew-biomedical-scholars)
 
 **Organization**: Pew Charitable Trusts | **Amount**: $300,000 over 4 years | **Deadline**: Nomination-based (October)
 
@@ -81,7 +81,7 @@ For early-career biomedical researchers
 
 ### [Howard Hughes Medical Institute (HHMI) Investigators](https://www.hhmi.org/programs/investigators)
 
-**Organization**: HHMI | **Amount**: ~$9-11 million over 7 years | **Deadline**: Nomination-based (every ~3 years)
+**Organization**: HHMI | **Amount**: Up to $10 million over the first 7-year term | **Deadline**: Open competition; the next one opens September 28, 2027
 
 Major support for outstanding biomedical researchers
 
@@ -109,7 +109,7 @@ Major NIH grant for independent research projects
 
 ### [NIH K99/R00 Pathway to Independence Award](https://www.niddk.nih.gov/research-funding/process/apply/funding-mechanisms/k-awards/k99-r00)
 
-**Organization**: National Institutes of Health | **Amount**: Up to $249,000 (K99) + $249,000/year (R00) | **Deadline**: February, June, October
+**Organization**: National Institutes of Health | **Amount**: K99 phase capped by each NIH institute (e.g., $90,000/year at NIDDK); R00 phase up to $249,000/year | **Deadline**: February, June, October
 
 Transition award from postdoc to independent researcher
 
@@ -117,15 +117,15 @@ Transition award from postdoc to independent researcher
 
 ### [NASA Postdoctoral Program](https://npp.orau.org/)
 
-**Organization**: NASA | **Amount**: $60,000-$80,000/year | **Deadline**: March, July, November
+**Organization**: NASA | **Amount**: Stipends from $70,000/year | **Deadline**: Not accepting applications at the moment; next cycle to be announced
 
 Postdoctoral fellowships at NASA centers
 
 *Domains*: Engineering & Physical Sciences, Environment & Earth, Computer Science & AI
 
-### [NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/education.jsp?fund_type=3)
+### [NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/postdocs)
 
-**Organization**: National Science Foundation | **Amount**: $69,000/year salary + $10,000 research | **Deadline**: Varies by program
+**Organization**: National Science Foundation | **Amount**: Varies by program (e.g., PRFB: $110,000/year total) | **Deadline**: Varies by program
 
 Postdoctoral fellowships across NSF disciplines
 
@@ -133,7 +133,7 @@ Postdoctoral fellowships across NSF disciplines
 
 ### [NEH Fellowships](https://www.neh.gov/grants/research/fellowships)
 
-**Organization**: National Endowment for the Humanities | **Amount**: $5,000/month for 6-12 months | **Deadline**: April (annually)
+**Organization**: National Endowment for the Humanities | **Amount**: $5,000/month for 6-12 months | **Deadline**: April (annually); the current competition only accepts projects on American history and culture and Western civilization
 
 Support for advanced research in the humanities
 
@@ -143,9 +143,9 @@ Support for advanced research in the humanities
 
 ## Students / PhD
 
-### [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsfgrfp.org/)
+### [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/initiatives/grfp)
 
-**Organization**: National Science Foundation | **Amount**: $37,000/year stipend + $12,000 cost of education | **Deadline**: October (annually)
+**Organization**: National Science Foundation | **Amount**: $37,000/year stipend + $16,000 cost of education | **Deadline**: October (annually)
 
 Fellowship for graduate students in STEM and social sciences
 

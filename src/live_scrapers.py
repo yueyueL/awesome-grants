@@ -8,7 +8,7 @@ import json
 import logging
 import re
 import time
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import List, Dict, Any
 import xml.etree.ElementTree as ET
@@ -24,15 +24,16 @@ logger = logging.getLogger(__name__)
 # regardless of the current working directory.
 ROOT = Path(__file__).resolve().parent.parent
 
+# Identify the scraper honestly so site owners can see who is crawling.
+USER_AGENT = 'awesome-grants-bot/1.0 (+https://github.com/yueyueL/awesome-grants)'
+
 
 class GrantScraper:
     """Base class for grant scrapers"""
 
     def __init__(self):
         self.session = requests.Session()
-        self.session.headers.update({
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
-        })
+        self.session.headers.update({'User-Agent': USER_AGENT})
         adapter = HTTPAdapter(
             max_retries=Retry(
                 total=3,
@@ -62,39 +63,50 @@ class GrantsGovScraper(GrantScraper):
         self.search_url = "https://www.grants.gov/search-grants"
         self.api_url = "https://apply07.grants.gov/grantsws/rest/opportunities/search"
 
+    # Focused searches instead of "newest of everything", which is mostly
+    # notices for states, cities and service providers. Shares of max_grants.
+    QUERIES = [
+        # "Science and Technology and other Research and Development" (all agencies)
+        ("science & technology R&D", {"fundingCategories": "ST"}, 0.6),
+        # NIH research (NIH's own feed blocks automated clients)
+        ("NIH", {"agencies": "HHS-NIH11"}, 0.4),
+    ]
+
     def scrape(self, max_grants: int = 100) -> List[Dict[str, Any]]:
         """Scrape active grants from Grants.gov"""
         print(f"\n🔍 Scraping Grants.gov...")
         grants = []
+        seen_ids = set()
 
         try:
-            # Use the REST API endpoint
-            # Note: This is a public search endpoint
-            payload = {
-                "oppStatuses": "forecasted|posted",
-                "sortBy": "openDate|desc",
-                "rows": max_grants,
-                "startRecordNum": 0
-            }
+            for label, filters, share in self.QUERIES:
+                payload = {
+                    "oppStatuses": "forecasted|posted",
+                    "sortBy": "openDate|desc",
+                    "rows": max(1, int(max_grants * share)),
+                    "startRecordNum": 0,
+                    **filters,
+                }
 
-            print(f"  → Fetching from API: {self.api_url}")
-            response = self.session.post(
-                self.api_url,
-                json=payload,
-                timeout=30
-            )
+                print(f"  → Fetching {label} from API: {self.api_url}")
+                response = self.session.post(
+                    self.api_url,
+                    json=payload,
+                    timeout=30
+                )
+                if response.status_code != 200:
+                    raise RuntimeError(f"Grants.gov API returned HTTP {response.status_code}")
 
-            if response.status_code == 200:
-                data = response.json()
-
-                # Parse opportunities
-                opps = data.get('oppHits', [])
-                print(f"  ✓ Found {len(opps)} opportunities")
+                opps = response.json().get('oppHits', [])
+                print(f"  ✓ Found {len(opps)} opportunities ({label})")
 
                 skipped = 0
-                for opp in opps[:max_grants]:
+                for opp in opps:
+                    if opp.get('id') in seen_ids:
+                        continue
                     grant = self._parse_opportunity(opp)
                     if grant:
+                        seen_ids.add(opp.get('id'))
                         grants.append(grant)
                     else:
                         skipped += 1
@@ -104,20 +116,14 @@ class GrantsGovScraper(GrantScraper):
                         skipped
                     )
 
-            else:
-                logger.warning(
-                    "Grants.gov API returned HTTP %d", response.status_code
-                )
-                # Fallback: Try scraping the website
-                grants = self._scrape_website(max_grants)
-
         except Exception as e:
             logger.warning("Grants.gov API error: %s", e)
-            # Try scraping as fallback
-            try:
-                grants = self._scrape_website(max_grants)
-            except Exception as e:
-                logger.warning("Grants.gov website fallback failed: %s", e)
+            # Fall back to the website only if the API gave us nothing
+            if not grants:
+                try:
+                    grants = self._scrape_website(max_grants)
+                except Exception as e:
+                    logger.warning("Grants.gov website fallback failed: %s", e)
 
         print(f"  ✓ Scraped {len(grants)} grants from Grants.gov")
         return grants
@@ -157,7 +163,7 @@ class GrantsGovScraper(GrantScraper):
                 "agency_code": opp.get('agencyCode', ''),
                 "posted_date": opp.get('openDate', ''),
                 "source": "Grants.gov (API)",
-                "scraped_at": datetime.now().isoformat()
+                "scraped_at": datetime.now(timezone.utc).isoformat()
             }
         except Exception as e:
             logger.warning("Grants.gov: error parsing opportunity: %s", e)
@@ -215,7 +221,7 @@ class GrantsGovScraper(GrantScraper):
                 "organization": "Federal Government",
                 "url": url,
                 "source": "Grants.gov (Web)",
-                "scraped_at": datetime.now().isoformat()
+                "scraped_at": datetime.now(timezone.utc).isoformat()
             }
         except Exception as e:
             logger.warning("Grants.gov: error parsing HTML grant: %s", e)
@@ -296,7 +302,7 @@ class NSFScraper(GrantScraper):
                     "url": link.text,
                     "description": self.clean_text(desc.text) if desc is not None else "",
                     "source": "NSF (RSS)",
-                    "scraped_at": datetime.now().isoformat()
+                    "scraped_at": datetime.now(timezone.utc).isoformat()
                 }
         except Exception as e:
             logger.warning("NSF: error parsing RSS item: %s", e)
@@ -353,7 +359,7 @@ class NSFScraper(GrantScraper):
                 "url": url,
                 "description": desc[:300],
                 "source": "NSF (Web)",
-                "scraped_at": datetime.now().isoformat()
+                "scraped_at": datetime.now(timezone.utc).isoformat()
             }
         except Exception as e:
             logger.warning("NSF: error parsing HTML opportunity: %s", e)
@@ -419,7 +425,7 @@ class EUFundingScraper(GrantScraper):
                 "organization": "European Commission",
                 "url": url,
                 "source": "EU Portal (Web)",
-                "scraped_at": datetime.now().isoformat()
+                "scraped_at": datetime.now(timezone.utc).isoformat()
             }
         except Exception as e:
             logger.warning("EU Portal: error parsing call: %s", e)
@@ -445,12 +451,6 @@ class NIHScraper(GrantScraper):
         try:
             response = self.session.get(
                 self.guide_url,
-                headers={
-                    'User-Agent': (
-                        'awesome-grants scraper '
-                        '(+https://yueyuel.github.io/awesome-grants/)'
-                    )
-                },
                 timeout=30
             )
             if response.status_code == 200:
@@ -492,7 +492,7 @@ class NIHScraper(GrantScraper):
                     "url": link.text,
                     "description": self.clean_text(desc.text) if desc is not None else "",
                     "source": "NIH (XML)",
-                    "scraped_at": datetime.now().isoformat()
+                    "scraped_at": datetime.now(timezone.utc).isoformat()
                 }
         except Exception as e:
             logger.warning("NIH: error parsing XML item: %s", e)
@@ -558,7 +558,7 @@ class UKRIScraper(GrantScraper):
                 "organization": "UK Research and Innovation",
                 "url": url,
                 "source": "UKRI (Web)",
-                "scraped_at": datetime.now().isoformat()
+                "scraped_at": datetime.now(timezone.utc).isoformat()
             }
         except Exception as e:
             logger.warning("UKRI: error parsing opportunity: %s", e)
@@ -612,7 +612,7 @@ class LiveGrantCollector:
         path.parent.mkdir(parents=True, exist_ok=True)
 
         data = {
-            "scraped_at": datetime.now().isoformat(),
+            "scraped_at": datetime.now(timezone.utc).isoformat(),
             "total_grants": len(self.all_grants),
             "grants": self.all_grants
         }

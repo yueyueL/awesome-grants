@@ -8,8 +8,6 @@ permalink: /docs/domains/environment-earth
 
 # Environment & Earth
 
-**18 funding opportunities**
-
 *Climate science, ecology, earth and planetary science*
 
 ---

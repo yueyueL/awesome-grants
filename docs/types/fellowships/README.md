@@ -8,8 +8,6 @@ permalink: /docs/types/fellowships
 
 # Fellowships
 
-**29 funding opportunities**
-
 *Individual awards providing salary and research support for researchers at various career stages.*
 
 ---
@@ -30,8 +28,8 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 
 ### PhD Students
 
-**[NSF Graduate Research Fellowship Program (GRFP)](https://www.nsfgrfp.org/)**
-- Amount: $37,000/year stipend + $12,000 cost of education
+**[NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/initiatives/grfp)**
+- Amount: $37,000/year stipend + $16,000 cost of education
 - Deadline: October (annually)
 - Region: US
 - Domains: STEM and social sciences
@@ -45,7 +43,7 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 - Description: Individual predoctoral fellowship for biomedical research
 
 **[Thiel Fellowship](https://thielfellowship.org/)**
-- Amount: $100,000 over 2 years
+- Amount: $250,000 over 2 years
 - Deadline: Typically summer
 - Region: Global
 - Domains: All fields
@@ -60,44 +58,44 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 
 ### Postdocs / Early Career Researchers
 
-**[Marie Skłodowska-Curie Individual Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)**
-- Amount: €5,000/month + mobility allowance
-- Deadline: September (annually)
+**[Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)**
+- Amount: €6,350/month living allowance (adjusted by country) + €710/month mobility allowance
+- Deadline: September (2027 call opens April 7, closes September 8, 2027)
 - Region: EU / Horizon, Global
 - Domains: All fields
 - Description: Postdoctoral fellowships for researchers of any nationality
 
 **[NIH K99/R00 Pathway to Independence Award](https://www.niddk.nih.gov/research-funding/process/apply/funding-mechanisms/k-awards/k99-r00)**
-- Amount: Up to $249,000 (K99) + $249,000/year (R00)
+- Amount: K99 phase capped by each NIH institute (e.g., $90,000/year at NIDDK); R00 phase up to $249,000/year
 - Deadline: February, June, October
 - Region: US
 - Domains: Life Sciences & Biomedicine
 - Description: Transition award from postdoc to independent researcher
 
-**[NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/education.jsp?fund_type=3)**
-- Amount: $69,000/year salary + $10,000 research
+**[NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/postdocs)**
+- Amount: Varies by program (e.g., PRFB: $110,000/year total)
 - Deadline: Varies by program
 - Region: US
 - Domains: All NSF disciplines
 - Description: Postdoctoral fellowships across NSF disciplines
 
-**[EMBO Long-Term Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/)**
-- Amount: ~€5,000/month + travel/family allowances
-- Deadline: February, August
+**[EMBO Postdoctoral Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/)**
+- Amount: Salary or stipend (rate set by host country) + relocation and child allowances, up to 2 years
+- Deadline: Year-round; next cut-off January 22, 2027
 - Region: EU / Horizon, Global
 - Domains: Life Sciences
 - Description: Postdoctoral fellowships in life sciences
 
 **[Schmidt Science Fellows](https://schmidtsciencefellows.org/)**
-- Amount: $100,000/year for 2 years
+- Amount: Funded 12-24 month research placement (nomination by PhD institution)
 - Deadline: Typically February
 - Region: Global
 - Domains: STEM fields
 - Description: Postdoctoral program for STEM PhDs to pivot to new fields
 
 **[NASA Postdoctoral Program](https://npp.orau.org/)**
-- Amount: $60,000-$80,000/year
-- Deadline: March, July, November
+- Amount: Stipends from $70,000/year
+- Deadline: Not accepting applications at the moment; next cycle to be announced
 - Region: US
 - Domains: Space, Earth, Engineering
 - Description: Postdoctoral fellowships at NASA centers
@@ -110,36 +108,36 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 - Description: Postdoctoral fellowships for research in Japan
 
 **[ARC DECRA (Australia)](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra)**
-- Amount: A$465,000 over 3 years
-- Deadline: March (annually)
+- Amount: Salary + up to A$50,000/year project costs for 3 years
+- Deadline: Being replaced by ARC Initiate Fellowships (expected to open in Q2 2027)
 - Region: Australia
 - Domains: All fields
 - Description: Discovery Early Career Researcher Award
 
 **[NRF Fellowship (Singapore)](https://www.nrf.gov.sg/grants/nrff/)**
-- Amount: Up to S$3.5 million over 5 years
+- Amount: Five-year research grant (personnel, equipment and consumables)
 - Deadline: Typically June
 - Region: Singapore
 - Domains: All fields
 - Description: For outstanding early-career researchers to start independent careers in Singapore
 
-**[Royal Society University Research Fellowships](https://royalsociety.org/grants-schemes-awards/grants/university-research/)**
-- Amount: Up to 8 years of salary + research costs
+**[Royal Society University Research Fellowships](https://royalsociety.org/grants/university-research/)**
+- Amount: Up to £1,907,400 over 8 years (salary + research costs)
 - Deadline: September (annually)
 - Region: UK
 - Domains: Natural sciences
 - Description: For outstanding early career scientists
 
-**[Wellcome Trust Career Development Awards](https://wellcome.org/grant-funding/schemes/career-development-awards)**
-- Amount: £1-2 million over 5 years
+**[Wellcome Trust Career Development Awards](https://wellcome.org/research-funding/schemes/wellcome-career-development-awards)**
+- Amount: Salary + research costs, usually for 8 years (annual costs usually under £250,000, excluding salary)
 - Deadline: Rolling
 - Region: UK
 - Domains: Biomedical science
 - Description: For postdocs and early career researchers in biomedical science
 
 **[British Academy Postdoctoral Fellowships](https://www.thebritishacademy.ac.uk/funding/postdoctoral-fellowships/)**
-- Amount: 3 years salary + research costs (£350k total)
-- Deadline: October (annually)
+- Amount: 3 years: 80% of salary costs (FEC) + up to £10,000 research expenses
+- Deadline: Annual (the 2026-27 outline stage closed September 30, 2026)
 - Region: UK
 - Domains: Humanities and social sciences
 - Description: For early career researchers in humanities and social sciences
@@ -160,15 +158,15 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 
 ### Faculty / Principal Investigators
 
-**[UKRI Future Leaders Fellowships](https://www.ukri.org/what-we-do/developing-people-and-skills/future-leaders-fellowships/)**
-- Amount: £1-1.5 million over 4-7 years
-- Deadline: Varies (typically biannual)
+**[UKRI Future Leaders Fellowships](https://www.ukri.org/apply-for-funding/our-fellowship-opportunities/future-leaders-fellowships/)**
+- Amount: Four years of funding (80% FEC, no fixed maximum), with an option to apply for up to three more years
+- Deadline: Varies by round
 - Region: UK
 - Domains: All fields
 - Description: Support for early career researchers and innovators
 
 **[Packard Fellowships for Science and Engineering](https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/)**
-- Amount: $875,000 over 5 years
+- Amount: $875,000 over 5 years ($1.017M from the 2027 class)
 - Deadline: Nomination-based
 - Region: US
 - Domains: Natural sciences and engineering
@@ -177,11 +175,11 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 **[Sloan Research Fellowships](https://sloan.org/fellowships)**
 - Amount: $75,000 over 2 years
 - Deadline: September (annually)
-- Region: US, Global
+- Region: US, Canada
 - Domains: STEM fields
 - Description: For early-career scholars of exceptional promise
 
-**[Pew Scholars Program in Biomedical Sciences](https://www.pewtrusts.org/en/projects/pew-biomedical-scholars)**
+**[Pew Scholars Program in Biomedical Sciences](https://www.pew.org/en/projects/pew-biomedical-scholars)**
 - Amount: $300,000 over 4 years
 - Deadline: Nomination-based (October)
 - Region: US
@@ -189,21 +187,21 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 - Description: For early-career biomedical researchers
 
 **[Leverhulme Trust Research Fellowships](https://www.leverhulme.ac.uk/research-fellowships)**
-- Amount: Salary + £6,000 research expenses
-- Deadline: January (annually)
+- Amount: Up to £70,000 for replacement salary and/or research costs (3-24 months)
+- Deadline: Annual (the 2026 round closed November 5, 2026)
 - Region: UK
 - Domains: All fields
 - Description: For experienced researchers to undertake significant research
 
 **[Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship)**
-- Amount: €2,670-€3,170/month
-- Deadline: Rolling applications
+- Amount: €3,000/month (postdocs) or €3,600/month (experienced researchers)
+- Deadline: Three calls a year; the next opens March 15, 2027
 - Region: Germany (for research)
 - Domains: All fields
 - Description: Research stays in Germany for experienced researchers
 
 **[ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes)**
-- Amount: A$1.1 million over 4 years
+- Amount: Salary + up to A$60,000/year project funding for 4 years
 - Deadline: Varies
 - Region: Australia
 - Domains: All fields
@@ -216,23 +214,16 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 - Domains: Life sciences, physical sciences, mathematics
 - Description: Recognition and support for women scientists
 
-**[Wellcome Trust Senior Research Fellowships](https://wellcome.org/grant-funding/schemes/senior-research-fellowships)**
-- Amount: Up to £3 million over 5-8 years
-- Deadline: Rolling
-- Region: UK
-- Domains: Biomedical science
-- Description: For exceptional researchers with independent track record
-
-**[O'Shaughnessy Fellowships](https://www.osv.llc/fellowships)**
-- Amount: $100,000
-- Deadline: Rolling applications
+**[O'Shaughnessy Fellowships](https://www.osvfellowship.com/)**
+- Amount: Up to $100,000 (equity-free)
+- Deadline: Annual application window
 - Region: Global
 - Domains: All fields
 - Description: For ambitious individuals working on breakthrough ideas
 
 **[NEH Fellowships](https://www.neh.gov/grants/research/fellowships)**
 - Amount: $5,000/month for 6-12 months
-- Deadline: April (annually)
+- Deadline: April (annually); the current competition only accepts projects on American history and culture and Western civilization
 - Region: US
 - Domains: Humanities
 - Description: Support for advanced research in the humanities

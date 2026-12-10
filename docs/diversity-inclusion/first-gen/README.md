@@ -25,7 +25,7 @@ Support for first-generation college students and those from low-income backgrou
 
 ## McNair Scholars Program (Most Important for FGLI)
 
-### [Ronald E. McNair Postbaccalaureate Achievement Program](https://mcnairscholars.com/)
+### [Ronald E. McNair Postbaccalaureate Achievement Program](https://www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/ronald-e-mcnair-postbaccalaureate-achievement-program)
 
 **Organization**: U.S. Department of Education (TRIO Programs)
 **Type**: Institutional program (200+ universities)
@@ -48,7 +48,7 @@ McNair Programs are federally funded at universities nationwide. They provide:
 
 ---
 
-### [McNair Graduate Fellowships (Institutional)](https://mcnairscholars.com/graduate-school/)
+### [McNair Graduate Fellowships (Institutional)](https://www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/ronald-e-mcnair-postbaccalaureate-achievement-program)
 
 **Organization**: Individual graduate schools
 **Amount**: Varies by institution
@@ -71,56 +71,18 @@ Check with individual graduate programs for McNair-specific benefits.
 
 These programs explicitly recognize first-generation and/or low-income status **alongside other identities**.
 
-### [Ford Foundation Fellowship Program](https://nrc58.nas.edu/FordFellows)
-
-**Organization**: National Academies of Sciences, Engineering, and Medicine
-**Amount**: $27,000 (Predoctoral), $25,000 (Dissertation), $50,000 (Postdoctoral)
-**Deadline**: December (annually)
-**Eligibility**: Individuals from backgrounds underrepresented in academia (includes FGLI)
-
-**One of the most prestigious diversity fellowships in the United States.**
-
-**Three levels:**
-- **Predoctoral Fellowship**: $27,000 annually for 3 years
-- **Dissertation Fellowship**: $25,000 for 9-12 months of dissertation writing
-- **Postdoctoral Fellowship**: $50,000 for 1-2 years of postdoctoral research
-
-Ford explicitly considers first-generation and low-income backgrounds as evidence of barriers overcome. Strongly encourages applications from FGLI scholars.
-
----
-
-### [Graduate Fellowships for STEM Diversity (GFSD)](https://www.swe.org/scholarships/graduate-fellowships-for-stem-diversity/)
-
-**Organization**: Multiple STEM societies
-**Amount**: $20,000/year
-**Deadline**: Varies
-**Eligibility**: Underrepresented groups in STEM (includes FGLI)
-
-Collaborative program across scientific societies supporting graduate students from underrepresented backgrounds, including first-generation and low-income students.
-
----
-
-### [Robert Wood Johnson Foundation (RWJF) New Connections Grant](https://www.rwjf.org/en/grants/programs.html)
-
-**Organization**: Robert Wood Johnson Foundation
-**Amount**: $50,000
-**Deadline**: Varies
-**Eligibility**: Scholars from underrepresented backgrounds, including FGLI
-
-Supports postdoctoral and early-career researchers from underrepresented backgrounds (includes FGLI) in health-related fields.
-
 ---
 
 ### [Point Foundation Access Scholarship](https://pointfoundation.org/scholarships/access)
 
 **Organization**: Point Foundation
-**Amount**: Varies (need-based)
-**Deadline**: January (annually)
+**Amount**: $1,500 for one academic term
+**Deadline**: Annual (the most recent round ran September 9 to October 22)
 **Eligibility**: LGBTQ+ & ally students who are first-generation and/or low-income
 
 **Cross-listed: LGBTQ+ + FGLI**
 
-Specifically targets students at the intersection of LGBTQ+ identity and first-generation/low-income status. Provides multi-year support and mentorship.
+Specifically targets students at the intersection of LGBTQ+ identity and first-generation/low-income status. Open to associate, undergraduate, graduate and professional students at U.S. not-for-profit colleges, with leadership and professional development alongside the funding. Students can receive it for up to four terms.
 
 ---
 
@@ -152,7 +114,7 @@ Supports research on reducing inequality in youth outcomes. Explicitly encourage
 
 ## High School to College Transition
 
-### [Jack Kent Cooke Foundation College Scholarship](https://www.jkcf.org/our-scholarships/college-scholarship/)
+### [Jack Kent Cooke Foundation College Scholarship](https://www.jkcf.org/our-scholarships/college-scholarship-program/)
 
 **Organization**: Jack Kent Cooke Foundation
 **Amount**: Up to $55,000/year (up to $220,000 total over 4 years)
@@ -277,31 +239,13 @@ For minority doctoral students who plan to become faculty members. Participating
 
 ---
 
-### [Health Policy Research Scholars Program](https://healthpolicyresearchscholars.org/)
-
-**Organization**: Robert Wood Johnson Foundation
-**Amount**: $30,000/year × 4 years + up to $10,000 dissertation grant
-**Deadline**: Annual (check current cycle)
-**Eligibility**: 2nd year PhD candidates from historically marginalized communities in public health policy
-
-For PhD students from underrepresented communities (including first-gen) studying health policy. Provides multiyear funding, mentorship, and professional development. Focus on building diverse health policy workforce.
-
-**Impact**: Cohort-based program connecting scholars nationally in health policy research.
-
----
-
 ## 📋 Complete Grant Table
 
 | Grant Name | Organization | Amount | Type | Eligibility | Link |
 |------------|--------------|--------|------|-------------|------|
-| McNair Scholars Program | U.S. Dept of Education | Varies | Institutional | First-gen + Low-income | [Find Programs](https://mcnairscholars.com/) |
-| McNair Graduate Fellowships | Individual Institutions | Varies | Institutional | McNair Scholars | [Find Programs](https://mcnairscholars.com/graduate-school/) |
-| Ford Foundation Predoctoral | National Academies | $27,000/yr × 3 | Intersectional | Underrepresented (incl FGLI) | [Apply](https://nrc58.nas.edu/FordFellows) |
-| Ford Foundation Dissertation | National Academies | $25,000 | Intersectional | Underrepresented (incl FGLI) | [Apply](https://nrc58.nas.edu/FordFellows) |
-| Ford Foundation Postdoctoral | National Academies | $50,000 | Intersectional | Underrepresented (incl FGLI) | [Apply](https://nrc58.nas.edu/FordFellows) |
-| GFSD Fellowship | STEM Societies | $20,000/yr | Intersectional | STEM Diversity (incl FGLI) | [Apply](https://www.swe.org/scholarships/) |
-| RWJF New Connections | RWJF | $50,000 | Intersectional | Health Fields (incl FGLI) | [Apply](https://www.rwjf.org/) |
-| Point Access Scholarship | Point Foundation | Varies | Intersectional | LGBTQ+ + FGLI | [Apply](https://pointfoundation.org/scholarships/access) |
+| McNair Scholars Program | U.S. Dept of Education | Varies | Institutional | First-gen + Low-income | [Find Programs](https://www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/ronald-e-mcnair-postbaccalaureate-achievement-program) |
+| McNair Graduate Fellowships | Individual Institutions | Varies | Institutional | McNair Scholars | [Find Programs](https://www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/ronald-e-mcnair-postbaccalaureate-achievement-program) |
+| Point Access Scholarship | Point Foundation | $1,500 (one term) | Intersectional | LGBTQ+ + FGLI | [Apply](https://pointfoundation.org/scholarships/access) |
 | Editor World Scholarship | Editor World | $1,000 | Direct | Grad Students (FGLI pref) | [Apply](https://www.editorworld.com/scholarship) |
 | W.T. Grant Research Grants | W.T. Grant Foundation | Varies | Research | Inequality Researchers | [Apply](https://wtgrantfoundation.org/) |
 
@@ -314,7 +258,7 @@ For PhD students from underrepresented communities (including first-gen) studyin
 Unlike other diversity categories, **standalone FGLI funding is rare**. Most support comes through:
 1. **Institutional programs** (McNair)
 2. **Intersectional programs** (FGLI + another identity)
-3. **Criteria in broader diversity programs** (Ford, NSF GRFP)
+3. **Criteria in broader diversity programs**
 
 ### Recommended Approach
 
@@ -324,16 +268,12 @@ Unlike other diversity categories, **standalone FGLI funding is rare**. Most sup
 3. Apply to intersectional scholarships that include FGLI (Point Access if LGBTQ+)
 
 **For Graduate Students:**
-1. **Ford Foundation Fellowships** are THE flagship opportunity for FGLI scholars
-   - Predoctoral: Apply during first 3 years of PhD
-   - Dissertation: Apply when ABD (All But Dissertation)
-2. Check if your institution offers McNair Scholar benefits
-3. Apply to field-specific diversity programs that value FGLI (GFSD for STEM)
+1. Check if your institution offers McNair Scholar benefits
+2. Apply to field-specific diversity programs that value FGLI
+3. If you are LGBTQ+ or an ally, the Point Access Scholarship is open to graduate students too
 
 **For Postdocs:**
-1. **Ford Postdoctoral Fellowship** ($50,000)
-2. **RWJF New Connections** if in health fields ($50,000)
-3. Look for "diversity" postdoc programs that explicitly list FGLI
+1. Look for "diversity" postdoc programs that explicitly list FGLI
 
 **For Researchers:**
 1. If studying inequality, apply to **W.T. Grant Foundation**
@@ -356,9 +296,6 @@ Unlike other diversity categories, **standalone FGLI funding is rare**. Most sup
 ### McNair Scholars Program
 The federal government's primary vehicle for supporting FGLI students' pathways to PhDs. If your institution has McNair, **join it**. If it doesn't, transfer to one that does (seriously considered by many FGLI students).
 
-### Ford Foundation Fellowship Program
-Most prestigious diversity fellowship in the U.S. Explicitly values first-generation and low-income backgrounds. Three-stage support (predoc, dissertation, postdoc).
-
 ### TRIO Programs
 McNair is part of the larger TRIO suite of federal programs for FGLI students:
 - Upward Bound (high school)
@@ -379,11 +316,8 @@ McNair is part of the larger TRIO suite of federal programs for FGLI students:
 
 **Cross-listed opportunities:**
 - [Point Foundation Access Scholarship](../lgbtq/README.md) - LGBTQ+ + FGLI
-- [Ford Foundation Fellowships](../README.md) - Appears in multiple D&I categories
 
-**Remember**: Many "general" diversity programs explicitly consider FGLI:
-- NSF Graduate Research Fellowship Program (GRFP)
-- NIH Diversity Supplements
+**Remember**: General fellowships also value the perspective a first-generation or low-income background brings. Where it is relevant, describe it in your personal statement.
 - Institutional diversity fellowships
 
 **Always check if FGLI is listed in eligibility criteria, even if not in the program title.**

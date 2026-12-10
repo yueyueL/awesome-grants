@@ -8,8 +8,6 @@ permalink: /docs/types/microgrants
 
 # Microgrants
 
-**11 funding opportunities**
-
 *Smaller awards (typically <$50,000) for early-stage projects, experiments, and individual builders.*
 
 ---
@@ -32,7 +30,7 @@ Microgrants are small, flexible funding opportunities designed for quick experim
 ### General Purpose
 
 **[Emergent Ventures](https://www.mercatus.org/emergent-ventures)**
-- Amount: $1,000-$100,000
+- Amount: Project-specific (no typical range)
 - Deadline: Rolling applications
 - Region: Global
 - Domains: All fields
@@ -45,53 +43,53 @@ Microgrants are small, flexible funding opportunities designed for quick experim
 - Domains: All fields
 - Description: Monthly microgrants for awesome projects
 
-**[1517 Fund](https://www.1517fund.com/)**
-- Amount: Variable (equity investment)
+**[1517 Fund Medici Project](https://www.1517fund.com/medici)**
+- Amount: Minimum $1,000 grant
 - Deadline: Rolling applications
-- Region: Global
+- Region: North America
 - Domains: Technology, science
-- Description: Supporting young founders dropping out to build companies
+- Description: Grants of at least $1,000 for young makers in high school or college (North America)
 
 ### AI & Machine Learning
 
 **[AI Grant](https://aigrant.org/)**
-- Amount: $2,500-$5,000
+- Amount: $5,000-$50,000 (open source projects)
 - Deadline: Varies
 - Region: Global
 - Domains: AI, machine learning
-- Description: Supporting AI researchers and builders
+- Description: Grants for open source AI projects, no strings attached
 
 ### Open Source & Technology
 
 **[Google Summer of Code](https://summerofcode.withgoogle.com/)**
-- Amount: $1,500-$3,000 (stipends)
+- Amount: $750-$6,600 (stipends)
 - Deadline: March-April (annually)
 - Region: Global
 - Domains: Open source software
 - Description: Summer program for students contributing to open source
 
-**[Mozilla Grants](https://foundation.mozilla.org/en/what-we-fund/)**
-- Amount: $10,000-$50,000 (Common Awards)
+**[Mozilla Foundation Grants](https://www.mozillafoundation.org/en/what-we-do/grantmaking/)**
+- Amount: Varies by program
 - Deadline: Varies by program
 - Region: Global
 - Domains: Open internet, privacy, web technologies
-- Description: Support for open internet and privacy projects
+- Description: Grants and fellowships from the Mozilla Foundation; check the grantmaking page for open calls
 
 **[NumFOCUS Small Development Grants](https://numfocus.org/programs/small-development-grants)**
-- Amount: $2,000-$10,000
-- Deadline: Twice yearly
+- Amount: Up to $10,000 (NumFOCUS-sponsored or affiliated projects)
+- Deadline: Three cycles a year
 - Region: Global
 - Domains: Scientific computing, data science
 - Description: For scientific computing open source projects
 
 **[Python Software Foundation Grants](https://www.python.org/psf/grants/)**
-- Amount: Typically $500-$5,000
-- Deadline: Rolling applications
+- Amount: Up to $2,000 (conferences) or $1,500 (workshops)
+- Deadline: Two funding rounds a year
 - Region: Global
 - Domains: Python ecosystem
 - Description: Support for Python community projects and events
 
-**[Unitary Fund Microgrants](https://unitary.fund/)**
+**[Unitary Foundation Microgrants](https://unitary.foundation/)**
 - Amount: $4,000
 - Deadline: Rolling applications
 - Region: Global
@@ -100,21 +98,7 @@ Microgrants are small, flexible funding opportunities designed for quick experim
 
 ### Science & Research
 
-**[Fast Grants](https://fastgrants.org/)**
-- Amount: $10,000-$500,000
-- Deadline: Rolling (rapid decisions)
-- Region: Global
-- Domains: Life sciences, COVID research
-- Description: Rapid funding for science projects (availability varies)
-
 ### Academic Resources
-
-**[Internet Archive Scholar Program](https://blog.archive.org/category/books-archive/internet-archive-scholar/)**
-- Amount: Free access to resources
-- Deadline: Rolling applications
-- Region: Global
-- Domains: All fields
-- Description: Free access to books and resources for scholars
 
 ---
 

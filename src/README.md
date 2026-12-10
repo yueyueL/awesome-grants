@@ -23,9 +23,10 @@ This directory contains the automation that keeps the docs and datasets fresh.
 ## Files
 
 - **`master_scraper.py`** – Orchestrates every scraper/source
-- **`live_scrapers.py`** – Government/API scrapers (Grants.gov, NSF, NIH, EU, UKRI)
+- **`live_scrapers.py`** – Government/API scrapers (Grants.gov, NSF, NIH, EU, UKRI). The Grants.gov scraper runs two focused searches: science & technology R&D across agencies, and NIH.
 - **`foundation_scrapers.py`** – Foundation scrapers (Sloan, Mozilla, NLnet, Prototype Fund, Wellcome)
-- **`enhanced_wiki_generator.py`** – Turns `data/grants_live_master.json` into the Markdown wiki
+- **`validate_data.py`** – Checks `data/grants.json` (required fields, allowed filter labels, duplicates, and that `assets/data/grants.json` matches). Runs in CI on every change to the file.
+- **`enhanced_wiki_generator.py`** – Builds the two data-driven pages: *Grants by Organization* (from the curated `data/grants.json`) and the *Live Dashboard* (from `data/grants_live_master.json`). Every other page under `docs/` is hand-written.
 
 Legacy curated JSON files are still present in `../data/` for reference, but the automation now focuses on the live pipeline above.
 
@@ -52,14 +53,18 @@ python3 src/enhanced_wiki_generator.py
 ```
 
 Outputs:
-- Updates `docs/` (Home, by-audience, by-type, live-dashboard, etc.)
-- Pulls metadata (scraped_at, source counts) from `grants_live_master.json`
+- `docs/organizations/README.md` – curated grants grouped by funder (from `data/grants.json`)
+- `docs/reference/live-dashboard.md` – scraped opportunities (from `data/grants_live_master.json`)
+
+Hand-written pages (Home, audience, region, type, domain, FAQ, How to Use, Search Guide, …) are never touched by the generator.
 
 ### 3) Commit
 
+Copy the JSON the website serves, then commit (the scheduled *Refresh Data* workflow does the same):
+
 ```bash
-cd ..
-git add data/ docs/
+cp data/grants.json data/grants_live_master.json assets/data/
+git add data/ assets/data/ docs/
 git commit -m "Refresh live grants"
 ```
 
@@ -70,7 +75,7 @@ git commit -m "Refresh live grants"
 1. Create a new subclass of `GrantScraper`
 2. Implement `scrape(max_grants=...)`
 3. Append it to the list inside `MasterGrantScraper.scrape_all`
-4. Test with `python3 master_scraper.py`
+4. Test with `python3 src/master_scraper.py`
 
 ### Foundations (`foundation_scrapers.py`)
 

@@ -10,7 +10,7 @@ from bs4 import BeautifulSoup
 import json
 import logging
 import re
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import List, Dict, Any
 
@@ -18,6 +18,9 @@ logger = logging.getLogger(__name__)
 
 # Repository root (this file lives in src/), so output paths work from any CWD
 ROOT = Path(__file__).resolve().parent.parent
+
+# Identify the scraper honestly so site owners can see who is crawling.
+USER_AGENT = 'awesome-grants-bot/1.0 (+https://github.com/yueyueL/awesome-grants)'
 
 # NOTE: These amounts are static defaults, NOT scraped from the sites.
 # They reflect the programs' typical/published ranges and may drift out of date.
@@ -31,9 +34,7 @@ class FoundationScraper:
 
     def __init__(self):
         self.session = requests.Session()
-        self.session.headers.update({
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'
-        })
+        self.session.headers.update({'User-Agent': USER_AGENT})
         retry = Retry(
             total=3,
             backoff_factor=1,
@@ -112,7 +113,7 @@ class SloanFoundationScraper(FoundationScraper):
                 "url": url,
                 "description": desc[:300],
                 "source": "Sloan Foundation (Web)",
-                "scraped_at": datetime.now().isoformat()
+                "scraped_at": datetime.now(timezone.utc).isoformat()
             }
         except Exception as e:
             logging.warning(f"Failed to parse Sloan program element: {e}")
@@ -172,7 +173,7 @@ class MozillaGrantsScraper(FoundationScraper):
                 "organization": "Mozilla Foundation",
                 "url": url,
                 "source": "Mozilla (Web)",
-                "scraped_at": datetime.now().isoformat()
+                "scraped_at": datetime.now(timezone.utc).isoformat()
             }
         except Exception as e:
             logging.warning(f"Failed to parse Mozilla program element: {e}")
@@ -234,7 +235,7 @@ class NLnetScraper(FoundationScraper):
                 "amount": NLNET_TYPICAL_AMOUNT,
                 "amount_note": AMOUNT_NOTE,
                 "source": "NLnet (Web)",
-                "scraped_at": datetime.now().isoformat()
+                "scraped_at": datetime.now(timezone.utc).isoformat()
             }
         except Exception as e:
             logging.warning(f"Failed to parse NLnet call element: {e}")
@@ -273,7 +274,7 @@ class PrototypeFundScraper(FoundationScraper):
                         "amount_note": AMOUNT_NOTE,
                         "description": "Funding for public interest technology projects",
                         "source": "Prototype Fund (Web)",
-                        "scraped_at": datetime.now().isoformat()
+                        "scraped_at": datetime.now(timezone.utc).isoformat()
                     })
 
                 if not grants:
@@ -339,7 +340,7 @@ class WellcomeTrustScraper(FoundationScraper):
                 "organization": "Wellcome Trust",
                 "url": url,
                 "source": "Wellcome (Web)",
-                "scraped_at": datetime.now().isoformat()
+                "scraped_at": datetime.now(timezone.utc).isoformat()
             }
         except Exception as e:
             logging.warning(f"Failed to parse Wellcome scheme element: {e}")
@@ -401,7 +402,7 @@ class FoundationCollector:
                 logging.warning(f"Could not inspect existing output file {target}: {e}")
 
         data = {
-            "scraped_at": datetime.now().isoformat(),
+            "scraped_at": datetime.now(timezone.utc).isoformat(),
             "total_grants": len(self.all_grants),
             "grants": self.all_grants
         }

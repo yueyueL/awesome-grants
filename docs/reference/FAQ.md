@@ -16,15 +16,15 @@ Common questions about finding and applying for grants.
 
 ### What is this repository?
 
-Awesome Grants is a curated and automatically updated database of funding opportunities for researchers, open-source maintainers, and builders. It includes:
-- **252+ grants** from government agencies, foundations, and organizations
-- **70+ live-scraped** opportunities updated automatically from Grants.gov and NSF
-- **182 curated grants** with detailed information about major programs
+Awesome Grants is a community-curated list of funding opportunities for researchers, open-source maintainers, and builders. It includes:
+- **190+ curated grants** from government agencies, foundations, and companies, each linked to its official page
+- **90+ AI and compute programs** (research awards, API and cloud credits) on the [AI & ML Funding](../ai/README.md) page
+- **A live feed** of newly posted US research funding notices (NSF, NIH, Grants.gov) on the [Live Dashboard](./live-dashboard.md), collected automatically and not reviewed
 
 ### How current is the data?
 
-- **Live-scraped grants**: Updated automatically when you run the scraper (see [How to Use](./how-to-use.md))
-- **Curated grants**: Manually maintained and verified periodically
+- **Curated grants**: Maintained by hand and checked against official pages from time to time. Deadlines and amounts change, so always confirm on the funder's site.
+- **Live-scraped grants**: Collected by a weekly GitHub Action (or by running the scraper yourself)
 - Check the [Live Dashboard](./live-dashboard.md) to see when data was last collected
 
 ### Is this list complete?
@@ -80,9 +80,9 @@ No funding database is ever complete. This is a community-maintained resource fo
 **Yes!** Go to [By Type → OSS Grants](../types/README.md#oss-grants) or [By Audience → OSS Maintainers](../audience/oss/README.md)
 
 **Top recommendations:**
-- Sovereign Tech Fund (Germany) - €50,000-€300,000
-- NLnet Foundation - €5,000-€50,000
-- Mozilla Grants - $10,000-$50,000
+- Sovereign Tech Fund (Germany) - projects costing more than €50,000
+- NLnet Foundation - €5,000-€50,000 for a first grant
+- FLOSS/fund - up to $100,000 a year for widely used projects
 - GitHub Sponsors - Community-funded
 - Prototype Fund - Up to €47,500
 
@@ -251,11 +251,12 @@ Many grants have flexible eligibility windows:
 Run the scraper to get fresh data:
 
 ```bash
-cd src/
-python master_scraper.py
+pip install -r requirements.txt
+python3 src/master_scraper.py
+python3 src/enhanced_wiki_generator.py
 ```
 
-This will collect the latest opportunities from Grants.gov and NSF. See [How to Use](./how-to-use.md#updating-data) for details.
+This collects the latest opportunities from NSF and Grants.gov and rebuilds the Live Dashboard. A scheduled GitHub Action does the same every week and opens a pull request.
 
 ### Can I contribute new grants to the curated list?
 
@@ -328,4 +329,4 @@ See the [main README](../README.md#contributing) for full contribution guideline
 
 ---
 
-**Last updated**: July 2026
+**Last updated**: December 2026
