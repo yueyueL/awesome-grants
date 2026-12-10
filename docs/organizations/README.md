@@ -7,7 +7,7 @@ permalink: /docs/by-organization
 
 # 🏛️ Browse by Organization
 
-All 178 curated grants, grouped by the 131 organizations that fund them (A–Z). Looking for something specific? [Search all grants](../search/README.md) instead.
+All 176 curated grants, grouped by the 131 organizations that fund them (A–Z). Looking for something specific? [Search all grants](../search/README.md) instead.
 {: .ag-section-intro }
 
 [0–9](#num) · [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w) · [Z](#letter-z)
@@ -39,7 +39,7 @@ All 178 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 ### Advanced Research and Invention Agency (ARIA)
 
-- **[ARIA Safeguarded AI (Mathematics for Safe AI)](https://aria.org.uk/opportunity-spaces/mathematics-for-safe-ai/safeguarded-ai/funding)** — Grants up to £3.5M per team (programme backed by £59M; £20M cybersecurity call) · Deadline: Cybersecurity call deadline Jul 1, 2026 · For: Faculty / PI, Indie builders / microgrants
+- **[ARIA Safeguarded AI](https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/safeguarded-ai/funding)** — Grants up to £3.5M per team (programme backed by £59M; £20M cybersecurity call) · Deadline: Rolling (cybersecurity call reviewed in quarterly batches) · For: Faculty / PI, Indie builders / microgrants
 
 ### Agence Nationale de la Recherche (ANR)
 
@@ -74,7 +74,6 @@ All 178 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 - **[AWS Activate](https://aws.amazon.com/startups/credits/)** — $1,000 to $300,000 AWS credits · Deadline: Rolling · For: Indie builders / microgrants
 - **[AWS Imagine Grant for Nonprofits](https://aws.amazon.com/government-education/nonprofits/aws-imagine-grant-program/)** — Cash grants + AWS credits + technical support (varies by award tier) · Deadline: Annual (Round One closes ~June) · For: Indie builders / microgrants
-- **[AWS Public Sector Generative AI Impact Initiative](https://aws.amazon.com/blogs/publicsector/aws-announces-50-million-generative-ai-impact-initiative-for-public-sector-organizations/)** — Part of $50M in AWS credits and expert support · Deadline: Applications open through June 30, 2026 · For: Faculty / PI, Indie builders / microgrants
 
 ### American Association for Cancer Research (AACR)
 
@@ -106,9 +105,9 @@ All 178 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 ### Anthropic
 
-- **[Anthropic AI for Science Program](https://www.anthropic.com/news/ai-for-science-program)** — Up to $20,000 in Claude API credits (6 months) · Deadline: Rolling · For: Students / PhD, Postdocs / ECRs, Faculty / PI
+- **[Anthropic AI for Science Program](https://www.anthropic.com/news/expanding-support-for-scientists)** — Up to $50,000 in Claude API credits per project · Deadline: Rolling (reviewed monthly) · For: Students / PhD, Postdocs / ECRs, Faculty / PI
 - **[Anthropic Economic Futures Research Awards](https://www.anthropic.com/economic-futures/program)** — $10,000-$50,000 grant + $5,000 Claude API credits · Deadline: Rolling (periodic RFP rounds) · For: Students / PhD, Postdocs / ECRs, Faculty / PI
-- **[Anthropic External Researcher Access Program](https://support.claude.com/en/articles/9125743-what-is-the-external-researcher-access-program)** — Free Claude API credits (volume varies) · Deadline: Rolling (monthly evaluation) · For: Students / PhD, Postdocs / ECRs, Faculty / PI
+- **[Anthropic External Researcher Access Program](https://support.claude.com/en/articles/9125743-what-is-the-external-researcher-access-program)** — $1,000 in Claude API credits · Deadline: Rolling (reviewed the first Monday of each month) · For: Students / PhD, Postdocs / ECRs, Faculty / PI
 - **[Claude for Startups (Anthropic Startup Program)](https://claude.com/programs/startups)** — Up to $100,000+ in Claude API credits (12-month validity) · Deadline: Rolling · For: Indie builders / microgrants
 
 ### Arts and Humanities Research Council (UKRI)
@@ -304,7 +303,7 @@ All 178 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 ### Google
 
-- **[Gemini for Research (Gemini API credits)](https://ai.google.dev/gemini-api/docs/gemini-for-research)** — Gemini API credits + higher rate limits (amount unspecified) · Deadline: Rolling (reviewed monthly) · For: Faculty / PI, Postdocs / ECRs, Students / PhD
+- **[Gemini for Research (Gemini API credits)](https://aistudio.google.com/docs/gemini-for-research)** — Gemini API credits + higher rate limits (amount unspecified) · Deadline: Rolling (reviewed monthly) · For: Faculty / PI, Postdocs / ECRs, Students / PhD
 - **[Google Summer of Code](https://summerofcode.withgoogle.com/)** — $750-$6,600 (stipends) · Deadline: March-April (annually) · For: Students / PhD
 
 ### Google Cloud / Google for Startups
@@ -420,7 +419,6 @@ All 178 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 ### Microsoft
 
-- **[Microsoft AI for Accessibility Grant](https://www.microsoft.com/en-us/accessibility/innovation)** — $10K / $15K / $20K Azure compute credits + support · Deadline: Rolling (rounds; Jan 13, 2026) · For: Faculty / PI, OSS maintainers, Indie builders / microgrants
 - **[Microsoft for Startups Founders Hub](https://www.microsoft.com/en-us/startups)** — Up to $150K Azure credits + Azure OpenAI access · Deadline: Rolling · For: Indie builders / microgrants
 
 ### Microsoft AI for Good Lab

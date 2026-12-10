@@ -227,13 +227,13 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 - [Awesome Foundation](https://www.awesomefoundation.org/) - $1,000 monthly microgrants (Global, by chapter)
 - [AI Grant](https://aigrant.org/) - $5,000-$50,000 grants for open source AI projects (Global)
 - [Unitary Foundation](https://unitary.foundation/) - $4,000 microgrants for quantum technology projects (Global)
-- [OpenAI Researcher Access Program](https://openai.smapply.org/prog/openai_researcher_access_program/) - Up to $1,000 API credits (Quarterly reviews)
+- [OpenAI Researcher Access Program](https://openai.com/form/researcher-access-program/) - Up to $1,000 API credits (Quarterly reviews)
 - [Transformative AI Fund (EA Funds)](https://funds.effectivealtruism.org/funds/transformative-ai) - Typically $10K-$150K for work on reducing catastrophic risks from advanced AI (always open)
 
 **Fellowships**
 - [O'Shaughnessy Fellowships](https://www.osvfellowship.com/) - Up to $100,000 equity-free for a one-year fellowship (Global)
 - [1517 Fund - Medici Project](https://www.1517fund.com/medici) - Minimum $1,000 grant for young makers in high school or college (North America)
-- [Anthropic Fellows Program](https://alignment.anthropic.com/2024/anthropic-fellows-program/) - $2,100/week stipend + ~$10,000/month research budget (6-month AI safety program)
+- [Anthropic Fellows Program](https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/) - $4,615/week stipend (US rate) + ~$15,000/month compute (4-month AI safety program)
 
 **Domain-Specific**
 - [FUTO Grants](https://futo.tech/grants) - $1,000-$5,000 microgrants, plus larger grants for established open source projects (Global)
@@ -808,66 +808,62 @@ Comprehensive resources for researchers, open-source maintainers, and builders t
 
 ## Compute & Cloud Resources
 
-Beyond traditional grants, researchers can access substantial computational resources through cloud credits, GPU programs, and supercomputing allocations worth billions of dollars combined.
+Beyond traditional grants, researchers can get cloud credits, GPU and accelerator time, and supercomputing allocations.
 
 ### Cloud Computing Credits
 
 **Major Cloud Providers**
-- [Google Cloud Research Credits](https://edu.google.com/programs/credits/research/) - Up to $1,000 for PhD students; uncapped for faculty based on proposals (365-day validity)
-- [AWS Cloud Credits for Research](https://pages.awscloud.com/aws-cloud-credit-for-research.html) - Up to $5,000 for students; uncapped for faculty (1-year validity)
-- [Microsoft Azure for Research](https://www.microsoft.com/en-us/azure-academic-research/) - Case-by-case credits for academic research (currently US only)
+- [Google Cloud Research Credits](https://edu.google.com/programs/credits/research/) - Up to $5,000 for faculty and postdocs (one award); up to $1,000 for PhD students (credits last 365 days)
+- [AWS Cloud Credits for Research](https://pages.awscloud.com/aws-cloud-credit-for-research.html) - Up to $5,000 for students; uncapped for faculty (1-year validity; Free Tier accounts not eligible since February 2026)
+- [Microsoft Azure for Research](https://www.microsoft.com/en-us/azure-academic-research/) - Azure credits for research proofs of concept and for moving research workloads to the cloud (no published amounts; contact Microsoft)
 - [Azure for Students](https://azure.microsoft.com/en-us/free/students) - $100/year renewable annually, includes Azure OpenAI Service access
-- [Oracle for Research](https://www.oracle.com/cis/research/project-awards/) - £50,000 average per project with dedicated Solutions Architect support
-- [IBM Cloud Academic Initiative](https://www.ibm.com/academic/technology/cloud) - Free access to most IBM Cloud services for registered institutions
+- [Oracle for Research Project Awards](https://www.oracle.com/research/project-awards/) - Oracle Cloud credits sized to each proposal, plus technical consultations (not available in every region)
+- [IBM Cloud for academia](https://www.ibm.com/products/cloud/free) - IBM Cloud trial accounts for faculty and students at accredited institutions (through IBM SkillsBuild), plus 40+ always-free Lite products
 
 **Specialized Research Awards**
-- [Amazon Research Awards](https://www.amazon.science/research-awards/call-for-proposals) - $70,000-$100,000 cash + $20,000-$100,000 AWS credits per topic-specific CFP
-- [Google Academic Research Awards (GARA)](https://research.google/programs-and-events/google-academic-research-awards/) - Up to $100,000 + potential cloud credits
-- [AWS Build on Trainium](https://aws.amazon.com/ai/machine-learning/trainium/research/) - Up to $11M in Trainium credits for strategic university partnerships; up to $500K for individual researchers
+- [Amazon Research Awards](https://www.amazon.science/research-awards/call-for-proposals) - Up to $50,000-$80,000 in unrestricted funds + up to $40,000-$50,000 in AWS credits, depending on the call
+- [Google Academic Research Awards (GARA)](https://research.google/programs-and-events/google-academic-research-awards/) - Up to $100,000 unrestricted gift (larger amounts considered for exceptional proposals)
+- [AWS Build on Trainium](https://aws.amazon.com/ai/machine-learning/trainium/research/) - AWS credits from a $110M program; recent research calls offered up to $50,000 or $250,000+ in credits
 
 ### GPU & Accelerator Access
 
 **Academic GPU Programs**
-- [NVIDIA Academic Grant Program](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/) - Up to 32,000 A100 80GB GPU hours + hardware grants (quarterly reviews)
-- [Lambda Labs Research Grant](https://lambda.ai/research) - Up to $5,000 in cloud credits + mentoring from Chief Scientific Officer
-- [RunPod Academic Research Program](https://www.runpod.io/research-credits) - Free GPU credits up to $25,000 for universities and research labs
-- [Google TPU Research Cloud](https://sites.research.google/trc) - Free access to Cloud TPU v2/v3/v4 clusters (30-day renewable periods)
-- [Cerebras Inference Research Grant](https://www.cerebras.ai/blog/grantfrp) - Up to $50,000 in Wafer-Scale Engine credits (quarterly reviews)
-- [AMD University Program](https://www.amd.com/en/corporate/university-program.html) - Cluster access for up to 1 year (donated $31M+ in compute power)
+- [NVIDIA Academic Grant Program](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/) - Not accepting new applications at the moment (awards have included up to 30,000 H100 GPU-hours or up to eight RTX PRO 6000 GPUs)
+- [Lambda Research Grant](https://lambda.com/research) - Up to $5,000 in cloud credits for qualifying researchers
+- [Google TPU Research Cloud](https://sites.research.google/trc) - Free, temporary access to a cluster of 1,000+ Cloud TPU devices; results must be shared openly
+- [AMD University Program](https://www.amd.com/en/corporate/university-program.html) - AI & HPC Cluster access for up to one year (node-hour allocations reviewed quarterly)
 
 **AI Model Access**
-- [OpenAI Researcher Access Program](https://openai.smapply.org/prog/openai_researcher_access_program/) - Up to $1,000 API credits (quarterly reviews)
-- [Anthropic External Researcher Access](https://support.anthropic.com/en/articles/9125743) - Subsidized Claude API credits for AI safety research (monthly evaluations)
-- [Anthropic AI for Science Program](https://docs.google.com/forms/d/e/1FAIpQLSfwDGfVg2lHJ0cc0oF_ilEnjvr_r4_paYi7VLlr5cLNXASdvA/viewform) - Up to $20,000 API credits for biology/life sciences (monthly evaluations)
-- [Google AI Studio](https://ai.google.dev/) - Completely free Gemini API access, no credit card required
+- [OpenAI Researcher Access Program](https://openai.com/form/researcher-access-program/) - Up to $1,000 API credits (quarterly reviews)
+- [Anthropic External Researcher Access](https://support.claude.com/en/articles/9125743-what-is-the-external-researcher-access-program) - $1,000 in Claude API credits for AI safety research (reviewed monthly)
+- [Anthropic AI for Science Program](https://www.anthropic.com/news/expanding-support-for-scientists) - Up to $50,000 in Claude API credits per project for scientific research (reviewed monthly)
+- [Google AI Studio](https://aistudio.google.com/) - Free tier with rate-limited access to some Gemini models (free-tier data may be used to improve Google's products)
 
 ### Supercomputing & HPC
 
 **US National Resources**
-- [ACCESS (NSF)](https://allocations.access-ci.org) - Free nationwide supercomputing access; tiers from small-scale testing to large allocations
-- [DOE INCITE](https://science.osti.gov/ascr/Facilities/Accessing-ASCR-Facilities/INCITE) - Millions of node-hours on exascale supercomputers (Frontier, Aurora); open worldwide
-- [DOE ALCC](https://science.osti.gov/ascr/Facilities/Accessing-ASCR-Facilities/ALCC) - 10-30% of DOE resources for high-risk, high-payoff research; open worldwide
-- [NAIRR Pilot](http://www.nairrpilot.org) - Multi-agency AI research infrastructure including NVIDIA DGX Cloud, Groq, Hugging Face resources
+- [ACCESS (NSF)](https://allocations.access-ci.org) - Free US supercomputing allocations, from small starter projects to large allocations; project leads must be U.S.-based researchers or educators (graduate students and above)
+- [DOE INCITE](https://www.alcf.anl.gov/science/incite-allocation-program) - Large allocations on DOE supercomputers such as Aurora and Frontier (typically 0.5-1 million node-hours); annual call from mid-April to June; open to researchers worldwide
+- [DOE ALCC](https://science.osti.gov/ascr/Facilities/Accessing-ASCR-Facilities/ALCC) - Annual call for time on DOE supercomputers (allocation year runs July to June); open to researchers from universities, industry and government
+- [NAIRR Pilot](https://nairrpilot.org/) - AI computing, data and model resources for U.S. researchers and educators; still open while the program moves to the new NAIRR Operations Center
 
 ### Student Developer Tools
 
 **Comprehensive Packages**
-- [GitHub Student Developer Pack](https://education.github.com/pack) - $10,000+ total value across 100+ tools including GitHub Pro, Copilot, $100 Azure, $200 DigitalOcean, JetBrains IDEs, MongoDB, Canva, Notion, DataCamp
-- [Google Colab Pro for Education](https://research.google.com/colaboratory/) - Free 1-year subscription ($120 value) for US students/faculty with enhanced GPU resources
-- [Gemini for Education](https://gemini.google/students/) - Free for students at 1,000+ US institutions; unlimited API access via GitHub Student Pack until June 2026
+- [GitHub Student Developer Pack](https://education.github.com/pack) - Free developer tools for verified students, including GitHub Pro, Copilot, $100 in Azure credit, JetBrains IDEs, MongoDB Atlas credits, Notion and DataCamp
+- [Google AI Pro for students](https://gemini.google/us/students/) - Free for one year for US college students aged 18+ (redeem by December 31, 2026; payment method required)
 
 ### Institutional Programs
 
 **University-Wide Access**
 - [ChatGPT Edu](https://openai.com/chatgpt/education/) - Institution-wide GPT-4o/GPT-5 access with enterprise security
 - [Claude for Education](https://www.anthropic.com/education) - University-wide Claude access with learning mode and enterprise features
-- [AWS Academy](https://aws.amazon.com/training/awsacademy/) - $100 per student per class in AWS credits through Learner Labs
+- [AWS Academy](https://aws.amazon.com/training/awsacademy/) - Free membership for accredited institutions, with a Learner Lab sandbox covering 100+ AWS services
 - [Oracle Academy Cloud Program](https://academy.oracle.com/en/solutions-cloud-program.html) - $300 free credits for 1 year for member institutions
 
 **Quick Access (No Application)**
 - [Oracle Cloud Free Tier](https://www.oracle.com/cloud/free/) - $300 for 30 days + Always Free resources (unlimited time)
-- [Google Cloud Free Trial](https://cloud.google.com/free) - $300 for 90 days across all GCP services
-- [DigitalOcean Free Trial](https://www.digitalocean.com/landing/do-for-higher-education) - $100 for 60 days (higher education) or $200 for students via GitHub Pack
+- [Google Cloud Free Trial](https://cloud.google.com/free) - $300 for 90 days (can't be used for the Gemini API in AI Studio)
 
 ### AI & ML Funding
 
@@ -882,11 +878,10 @@ A fast-growing set of fellowships, research awards, and free compute/API credits
 | [AI Safety Fund](https://www.frontiermodelforum.org/ai-safety-fund/) | Frontier Model Forum | $10M+ fund; grants vary by RFP |
 | [Amazon AI PhD Fellowship](https://www.amazon.science/news/amazon-launches-68-million-ai-phd-fellowship-program) | Amazon / AWS | 2 yrs funding + AWS credits ($68M program) |
 | [Meta Research Awards / RFPs](https://research.facebook.com/research-awards/) | Meta | ~$25K–$200K per award |
-| [Microsoft AI for Accessibility Grant](https://www.microsoft.com/en-us/accessibility/innovation) | Microsoft | $10K–$20K Azure credits + support |
 | [NVIDIA Applied Research Accelerator](https://www.nvidia.com/en-us/industries/higher-education-research/applied-research-program/) | NVIDIA | Up to $160K in hardware, cloud, and/or cash |
 | [Technical AI Safety Research RFP](https://coefficientgiving.org/funds/navigating-transformative-ai/request-for-proposals-technical-ai-safety-research/) | Coefficient Giving | Often $50K–$1M+ (large pool) |
 | [AI2050 Fellowship](https://ai2050.schmidtsciences.org/) | Schmidt Sciences | $300K–$500K over 3 years |
-| [Safeguarded AI](https://aria.org.uk/opportunity-spaces/mathematics-for-safe-ai/safeguarded-ai/funding) | ARIA (UK) | Up to £3.5M per team |
+| [Safeguarded AI](https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/safeguarded-ai/funding) | ARIA (UK) | Up to £3.5M per team |
 | [MATS (ML Alignment & Theory Scholars)](https://www.matsprogram.org/) | MATS Research | ~$12.5K stipend + housing / compute |
 | [Survival and Flourishing Fund](https://survivalandflourishing.fund/2026/application) | SFF | $20M–$40M distributed across 2026 rounds |
 | [Transformative AI Fund (EA Funds)](https://funds.effectivealtruism.org/funds/transformative-ai) | EA Funds | Typically $10K–$150K |

@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-10T07:57:13+00:00",
-  "total_grants": 178,
+  "total_grants": 176,
   "grants": [
     {
       "name": "NSF Graduate Research Fellowship Program (GRFP)",
@@ -2125,7 +2125,7 @@
     {
       "name": "Gemini for Research (Gemini API credits)",
       "organization": "Google",
-      "url": "https://ai.google.dev/gemini-api/docs/gemini-for-research",
+      "url": "https://aistudio.google.com/docs/gemini-for-research",
       "amount": "Gemini API credits + higher rate limits (amount unspecified)",
       "audience": [
         "Faculty / PI",
@@ -2296,7 +2296,7 @@
       "name": "Anthropic External Researcher Access Program",
       "organization": "Anthropic",
       "url": "https://support.claude.com/en/articles/9125743-what-is-the-external-researcher-access-program",
-      "amount": "Free Claude API credits (volume varies)",
+      "amount": "$1,000 in Claude API credits",
       "audience": [
         "Students / PhD",
         "Postdocs / ECRs",
@@ -2312,14 +2312,14 @@
         "Computer Science & AI",
         "Data & Math"
       ],
-      "deadline": "Rolling (monthly evaluation)",
+      "deadline": "Rolling (reviewed the first Monday of each month)",
       "description": "Free Claude API credits for researchers working on AI safety and alignment topics that Anthropic considers high priority"
     },
     {
       "name": "Anthropic AI for Science Program",
       "organization": "Anthropic",
-      "url": "https://www.anthropic.com/news/ai-for-science-program",
-      "amount": "Up to $20,000 in Claude API credits (6 months)",
+      "url": "https://www.anthropic.com/news/expanding-support-for-scientists",
+      "amount": "Up to $50,000 in Claude API credits per project",
       "audience": [
         "Students / PhD",
         "Postdocs / ECRs",
@@ -2335,8 +2335,8 @@
         "Computer Science & AI",
         "Data & Math"
       ],
-      "deadline": "Rolling",
-      "description": "Free Claude API credits for academic and nonprofit researchers working on high-impact scientific projects, with a focus on biology and life sciences"
+      "deadline": "Rolling (reviewed monthly)",
+      "description": "Claude API credits for high-impact scientific research; any researcher can apply (amount per Anthropic's August 2026 announcement)"
     },
     {
       "name": "Anthropic Economic Futures Research Awards",
@@ -2488,27 +2488,6 @@
       ],
       "deadline": "Annual (applications ~Nov-Dec)",
       "description": "University competition giving 10 selected teams $250K sponsorship plus monthly AWS credits to advance trusted AI, with the 2026 track focused on trusted software agents"
-    },
-    {
-      "name": "AWS Public Sector Generative AI Impact Initiative",
-      "organization": "Amazon Web Services",
-      "url": "https://aws.amazon.com/blogs/publicsector/aws-announces-50-million-generative-ai-impact-initiative-for-public-sector-organizations/",
-      "amount": "Part of $50M in AWS credits and expert support",
-      "audience": [
-        "Faculty / PI",
-        "Indie builders / microgrants"
-      ],
-      "region": [
-        "Global"
-      ],
-      "type": [
-        "Compute Credits"
-      ],
-      "domains": [
-        "Computer Science & AI"
-      ],
-      "deadline": "Applications open through June 30, 2026",
-      "description": "A $50M initiative providing AWS credits and Generative AI Innovation Center expertise to public sector and education organizations building generative AI solutions"
     },
     {
       "name": "Meta Research Awards / Requests for Proposals",
@@ -2677,29 +2656,6 @@
       ],
       "deadline": "Annual (varies)",
       "description": "Open call offering two-year scientific collaboration with the AI for Good Lab plus Azure service credits for climate, health, accessibility, and humanitarian projects"
-    },
-    {
-      "name": "Microsoft AI for Accessibility Grant",
-      "organization": "Microsoft",
-      "url": "https://www.microsoft.com/en-us/accessibility/innovation",
-      "amount": "$10K / $15K / $20K Azure compute credits + support",
-      "audience": [
-        "Faculty / PI",
-        "OSS maintainers",
-        "Indie builders / microgrants"
-      ],
-      "region": [
-        "Global"
-      ],
-      "type": [
-        "Research Project Grants"
-      ],
-      "domains": [
-        "Computer Science & AI",
-        "Open Tech / OSS / Internet"
-      ],
-      "deadline": "Rolling (rounds; Jan 13, 2026)",
-      "description": "Grants of Azure compute credits and developer support for projects using generative AI to help people with disabilities"
     },
     {
       "name": "Microsoft for Startups Founders Hub",
@@ -3506,9 +3462,9 @@
       "description": "Fellowships for early-career and senior researchers pursuing ambitious work on ensuring AI benefits society and mitigating its risks"
     },
     {
-      "name": "ARIA Safeguarded AI (Mathematics for Safe AI)",
+      "name": "ARIA Safeguarded AI",
       "organization": "Advanced Research and Invention Agency (ARIA)",
-      "url": "https://aria.org.uk/opportunity-spaces/mathematics-for-safe-ai/safeguarded-ai/funding",
+      "url": "https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/safeguarded-ai/funding",
       "amount": "Grants up to £3.5M per team (programme backed by £59M; £20M cybersecurity call)",
       "audience": [
         "Faculty / PI",
@@ -3524,8 +3480,8 @@
         "Computer Science & AI",
         "Data & Math"
       ],
-      "deadline": "Cybersecurity call deadline Jul 1, 2026",
-      "description": "UK government R&D programme funding mathematical and formal-methods approaches to provably safe AI and high-assurance verified systems"
+      "deadline": "Rolling (cybersecurity call reviewed in quarterly batches)",
+      "description": "UK government R&D programme funding formal-methods approaches to provably safe AI; most project work must normally be done in the UK"
     },
     {
       "name": "Foresight Institute — AI for Safety & Science Nodes",

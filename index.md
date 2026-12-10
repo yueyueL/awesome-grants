@@ -10,7 +10,7 @@ permalink: /
 # 🎓 Awesome Grants
 {: .no_toc }
 
-Find fellowships, research grants, and free compute: 180+ hand-picked funding opportunities for researchers, open-source maintainers, and builders, each linked to its official page.
+Find fellowships, research grants, and free compute: 170+ hand-picked funding opportunities for researchers, open-source maintainers, and builders, each linked to its official page.
 {: .ag-hero-lede }
 
 <div class="ag-hero-actions">
@@ -24,7 +24,7 @@ Find fellowships, research grants, and free compute: 180+ hand-picked funding op
 
 <div class="stats-grid">
   <div class="stat-card">
-    <div class="stat-value">180+</div>
+    <div class="stat-value">170+</div>
     <div class="stat-label">Curated grants</div>
   </div>
   <div class="stat-card">
@@ -32,7 +32,7 @@ Find fellowships, research grants, and free compute: 180+ hand-picked funding op
     <div class="stat-label">Funders</div>
   </div>
   <div class="stat-card">
-    <div class="stat-value">100+</div>
+    <div class="stat-value">90+</div>
     <div class="stat-label">AI &amp; compute programs</div>
   </div>
   <div class="stat-card">

@@ -7,7 +7,7 @@ permalink: /docs/Home
 
 # 💰 Awesome Grants Wiki
 
-Find funding for your research, your open source project, or your next big idea — 180+ hand-picked opportunities, sorted so you can start where you are.
+Find funding for your research, your open source project, or your next big idea — 170+ hand-picked opportunities, sorted so you can start where you are.
 {: .ag-hero-lede }
 
 <div class="ag-hero-actions">
@@ -55,7 +55,7 @@ Pick the card that sounds like you — it takes you straight to your grant list.
   <a href="{{ '/docs/ai' | relative_url }}" class="ag-card ag-card--rose">
     <span class="ag-card-icon">🤖</span>
     <span class="ag-card-title">AI researchers</span>
-    <span class="ag-card-desc">Compute credits, API access, and 100+ programs from AI providers like Google, OpenAI, and Anthropic.</span>
+    <span class="ag-card-desc">Compute credits, API access, and 90+ programs from AI providers like Google, OpenAI, and Anthropic.</span>
     <span class="ag-card-go">See AI programs →</span>
   </a>
 </div>
