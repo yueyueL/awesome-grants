@@ -60,9 +60,11 @@ Hand-written pages (Home, audience, region, type, domain, FAQ, How to Use, Searc
 
 ### 3) Commit
 
+Copy the JSON the website serves, then commit (the scheduled *Refresh Data* workflow does the same):
+
 ```bash
-cd ..
-git add data/ docs/
+cp data/grants.json data/grants_live_master.json assets/data/
+git add data/ assets/data/ docs/
 git commit -m "Refresh live grants"
 ```
 
@@ -73,7 +75,7 @@ git commit -m "Refresh live grants"
 1. Create a new subclass of `GrantScraper`
 2. Implement `scrape(max_grants=...)`
 3. Append it to the list inside `MasterGrantScraper.scrape_all`
-4. Test with `python3 master_scraper.py`
+4. Test with `python3 src/master_scraper.py`
 
 ### Foundations (`foundation_scrapers.py`)
 
