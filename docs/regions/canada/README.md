@@ -29,6 +29,14 @@ Replaces the former Banting Postdoctoral Fellowships. Support for top-tier postd
 
 **Website**: https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program
 
+### [SSHRC Insight Development Grants](https://sshrc-crsh.canada.ca/en/funding/opportunities/insight-development-grants.aspx)
+
+**Organization**: Social Sciences and Humanities Research Council (SSHRC) | **Amount**: CAD $10,000-$100,000 over 1-2 years | **Audience**: Faculty / PI
+
+Projects of up to two years that develop new research questions, methods or theories in the social sciences and humanities
+
+**Website**: https://sshrc-crsh.canada.ca/en/funding/opportunities/insight-development-grants.aspx
+
 ### NSERC Discovery Grants
 
 **Organization**: Natural Sciences and Engineering Research Council of Canada | **Amount**: Variable | **Audience**: Faculty / PI

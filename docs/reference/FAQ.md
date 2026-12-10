@@ -17,7 +17,7 @@ Common questions about finding and applying for grants.
 ### What is this repository?
 
 Awesome Grants is a community-curated list of funding opportunities for researchers, open-source maintainers, and builders. It includes:
-- **170+ curated grants** from government agencies, foundations, and companies, each linked to its official page
+- **190+ curated grants** from government agencies, foundations, and companies, each linked to its official page
 - **90+ AI and compute programs** (research awards, API and cloud credits) on the [AI & ML Funding](../ai/README.md) page
 - **A live feed** of newly posted US research funding notices (NSF, NIH, Grants.gov) on the [Live Dashboard](./live-dashboard.md), collected automatically and not reviewed
 

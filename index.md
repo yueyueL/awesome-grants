@@ -10,7 +10,7 @@ permalink: /
 # 🎓 Awesome Grants
 {: .no_toc }
 
-Find fellowships, research grants, and free compute: 170+ hand-picked funding opportunities for researchers, open-source maintainers, and builders, each linked to its official page.
+Find fellowships, research grants, and free compute: 190+ hand-picked funding opportunities for researchers, open-source maintainers, and builders, each linked to its official page.
 {: .ag-hero-lede }
 
 <div class="ag-hero-actions">
@@ -24,11 +24,11 @@ Find fellowships, research grants, and free compute: 170+ hand-picked funding op
 
 <div class="stats-grid">
   <div class="stat-card">
-    <div class="stat-value">170+</div>
+    <div class="stat-value">190+</div>
     <div class="stat-label">Curated grants</div>
   </div>
   <div class="stat-card">
-    <div class="stat-value">130+</div>
+    <div class="stat-value">140+</div>
     <div class="stat-label">Funders</div>
   </div>
   <div class="stat-card">
@@ -176,7 +176,7 @@ Spotted a missing grant? It takes two minutes to add — just [suggest a grant](
 
 <div class="ag-cta">
   <h2>Ready to find your funding? 🚀</h2>
-  <p>Search 170+ grants from 130+ funders worldwide and find the one that fits you.</p>
+  <p>Search 190+ grants from 140+ funders worldwide and find the one that fits you.</p>
   <a class="ag-btn ag-btn-primary" href="{{ '/docs/search' | relative_url }}">Search all grants →</a>
 </div>
 

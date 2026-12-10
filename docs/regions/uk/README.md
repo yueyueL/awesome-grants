@@ -85,4 +85,16 @@ For experienced researchers to undertake significant research
 
 ---
 
+## Students / PhD
+
+### [Chevening Scholarships](https://www.chevening.org/scholarships/)
+
+**Organization**: UK Foreign, Commonwealth & Development Office (Chevening) | **Amount**: Fully funded one-year master's degree in the UK | **Deadline**: Annual: applications open in August and close in October (the 2027-28 round has closed)
+
+Fully funded one-year master's in the UK for emerging leaders from around the world; work experience required
+
+*Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
+
+---
+
 [← Back to Regions](../README.md) | [View All UK Grants](./README.md)

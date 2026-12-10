@@ -105,6 +105,29 @@ Research project grants support specific research questions and programs. Unlike
 
 ### Asia-Pacific
 
+**[JSPS KAKENHI Grant-in-Aid for Early-Career Scientists](https://www.jsps.go.jp/english/e-grants/grants01.html)**
+- Amount: Up to ¥5 million over 2-5 years
+- Deadline: Annual call
+- Audience: Researchers in Japan less than 8 years past their PhD
+- Domains: All fields
+- Description: Individual research grants for researchers in Japan less than 8 years past their PhD
+
+**[ANRF Prime Minister Early Career Research Grant (PM ECRG)](https://anrfonline.in/ANRF/ecrg_anrf?HomePage=New)**
+- Amount: Up to ₹60 lakh + overheads over 3 years
+- Deadline: Calls announced on anrfonline.in
+- Audience: Indian researchers within two years of joining a regular post
+- Domains: Science and engineering
+- Description: Start-up research grant for Indian researchers within two years of joining a regular post (age 42 or under, with relaxations); replaces SERB's Startup Research Grant
+
+### Canada
+
+**[SSHRC Insight Development Grants](https://sshrc-crsh.canada.ca/en/funding/opportunities/insight-development-grants.aspx)**
+- Amount: CAD $10,000-$100,000 over 1-2 years
+- Deadline: February 2, 2027 (8 p.m. Eastern)
+- Audience: Individual researchers or teams
+- Domains: Social sciences and humanities
+- Description: Projects of up to two years that develop new research questions, methods or theories in the social sciences and humanities
+
 ### Global/Private Foundations
 
 **[Chan Zuckerberg Initiative - Science](https://chanzuckerberg.com/science/)**
@@ -120,6 +143,20 @@ Research project grants support specific research questions and programs. Unlike
 - Audience: Established faculty
 - Domains: Math, physics, computer science, life sciences
 - Description: Support for outstanding theoretical scientists
+
+**[Wenner-Gren Post-Ph.D. Research Grant](https://wennergren.org/program/post-phd-research-grant/)**
+- Amount: Up to $25,000
+- Deadline: May 1 (for grants starting the following year)
+- Audience: Anthropologists with a doctorate (any nationality)
+- Domains: Anthropology, including archaeology
+- Description: Individual research projects by anthropologists of any nationality who hold a doctorate
+
+**[Leakey Foundation Research Grants](https://leakeyfoundation.org/grant/research/)**
+- Amount: Up to $20,000 (PhD candidates) or $30,000 (post-PhD)
+- Deadline: January 10 and July 15
+- Audience: PhD candidates and post-PhD researchers (any nationality)
+- Domains: Human origins and evolution
+- Description: Research on human origins and evolution for PhD candidates and post-PhD researchers anywhere in the world
 
 ---
 

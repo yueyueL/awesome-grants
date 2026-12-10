@@ -7,7 +7,7 @@ permalink: /docs/Home
 
 # 💰 Awesome Grants Wiki
 
-Find funding for your research, your open source project, or your next big idea — 170+ hand-picked opportunities, sorted so you can start where you are.
+Find funding for your research, your open source project, or your next big idea — 190+ hand-picked opportunities, sorted so you can start where you are.
 {: .ag-hero-lede }
 
 <div class="ag-hero-actions">
@@ -86,7 +86,7 @@ Pick the card that sounds like you — it takes you straight to your grant list.
   <a href="{{ '/docs/by-organization' | relative_url }}" class="ag-card ag-card--amber">
     <span class="ag-card-icon">🏢</span>
     <span class="ag-card-title">Organization</span>
-    <span class="ag-card-desc">130+ agencies and foundations, from NSF to NLnet.</span>
+    <span class="ag-card-desc">140+ agencies and foundations, from NSF to NLnet.</span>
     <span class="ag-card-go">Browse funders →</span>
   </a>
   <a href="{{ '/docs/diversity-inclusion' | relative_url }}" class="ag-card ag-card--rose">

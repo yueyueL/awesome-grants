@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T07:57:13+00:00",
-  "total_grants": 176,
+  "generated_at": "2026-12-10T10:10:30+00:00",
+  "total_grants": 199,
   "grants": [
     {
       "name": "NSF Graduate Research Fellowship Program (GRFP)",
@@ -3958,6 +3958,561 @@
       ],
       "deadline": "January 31, 2027 (2027 cycle)",
       "description": "Merit-based fellowship for U.S. citizens in full-time graduate study (mostly PhDs) in the physical sciences and related engineering fields, with paid summer internships at a sponsoring employer; support usually lasts 2-6 years"
+    },
+    {
+      "name": "Chevening Scholarships",
+      "organization": "UK Foreign, Commonwealth & Development Office (Chevening)",
+      "url": "https://www.chevening.org/scholarships/",
+      "amount": "Fully funded one-year master's degree in the UK",
+      "audience": [
+        "Students / PhD"
+      ],
+      "region": [
+        "UK"
+      ],
+      "type": [
+        "Fellowships"
+      ],
+      "domains": [
+        "Computer Science & AI",
+        "Data & Math",
+        "Engineering & Physical Sciences",
+        "Life Sciences & Biomedicine",
+        "Environment & Earth",
+        "Social Sciences & Policy",
+        "Humanities & Arts"
+      ],
+      "deadline": "Annual: applications open in August and close in October (the 2027-28 round has closed)",
+      "description": "UK government scholarships for emerging leaders from around the world to take a one-year master's degree in the UK. Applicants need work experience and apply through their country's Chevening page"
+    },
+    {
+      "name": "Erasmus Mundus Joint Masters Scholarships",
+      "organization": "European Commission",
+      "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+      "amount": "Full scholarship: participation costs + contribution to travel, visa and living costs (1-2 years)",
+      "audience": [
+        "Students / PhD"
+      ],
+      "region": [
+        "EU"
+      ],
+      "type": [
+        "Fellowships"
+      ],
+      "domains": [
+        "Computer Science & AI",
+        "Data & Math",
+        "Engineering & Physical Sciences",
+        "Life Sciences & Biomedicine",
+        "Environment & Earth",
+        "Social Sciences & Policy",
+        "Humanities & Arts"
+      ],
+      "deadline": "Set by each master's programme",
+      "description": "Joint master's programmes taught at several universities in Europe and beyond. Students from anywhere in the world apply directly to the programme, and the best-ranked applicants receive full scholarships"
+    },
+    {
+      "name": "Swiss Government Excellence Scholarships for Researchers",
+      "organization": "Swiss Confederation (SERI)",
+      "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
+      "amount": "CHF 2,450/month",
+      "audience": [
+        "Students / PhD",
+        "Postdocs / ECRs"
+      ],
+      "region": [
+        "EU"
+      ],
+      "type": [
+        "Fellowships"
+      ],
+      "domains": [
+        "Computer Science & AI",
+        "Data & Math",
+        "Engineering & Physical Sciences",
+        "Life Sciences & Biomedicine",
+        "Environment & Earth",
+        "Social Sciences & Policy",
+        "Humanities & Arts"
+      ],
+      "deadline": "Annual: the 2027-28 call opened August 20, 2026; deadlines vary by country",
+      "description": "Research scholarships for early-career researchers from 183 countries who hold a Master's degree, to do research in any field at a Swiss university or federal institute of technology. Age limit 35; applications go through the Swiss embassy in your country"
+    },
+    {
+      "name": "DAAD Scholarships for Study and Research in Germany",
+      "organization": "DAAD (German Academic Exchange Service)",
+      "url": "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/",
+      "amount": "Monthly stipend (currently €992 for Master's students, €1,300 for doctoral students) + travel allowance",
+      "audience": [
+        "Students / PhD"
+      ],
+      "region": [
+        "EU"
+      ],
+      "type": [
+        "Fellowships"
+      ],
+      "domains": [
+        "Computer Science & AI",
+        "Data & Math",
+        "Engineering & Physical Sciences",
+        "Life Sciences & Biomedicine",
+        "Environment & Earth",
+        "Social Sciences & Policy",
+        "Humanities & Arts"
+      ],
+      "deadline": "Varies by programme (see the DAAD scholarship database)",
+      "description": "Scholarships for international students and doctoral researchers in Germany. Research grants are open to PhD students from almost all countries; full doctoral grants are mainly for applicants from developing and emerging countries. Health insurance is often included"
+    },
+    {
+      "name": "MEXT Scholarship for Research Students (Japan)",
+      "organization": "Japanese Ministry of Education (MEXT)",
+      "url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+      "amount": "Monthly stipend (amount set in each year's guidelines)",
+      "audience": [
+        "Students / PhD"
+      ],
+      "region": [
+        "Asia-Pacific"
+      ],
+      "type": [
+        "Fellowships"
+      ],
+      "domains": [
+        "Computer Science & AI",
+        "Data & Math",
+        "Engineering & Physical Sciences",
+        "Life Sciences & Biomedicine",
+        "Environment & Earth",
+        "Social Sciences & Policy",
+        "Humanities & Arts"
+      ],
+      "deadline": "Embassy route: April-May, for arrival in Japan the following April or September/October",
+      "description": "Japanese government scholarship for international students to do graduate study or research at a Japanese university. On the embassy route, Japanese embassies and consulates run the first screening (May-July); schedules differ by country"
+    },
+    {
+      "name": "Mandela Rhodes Scholarship",
+      "organization": "Mandela Rhodes Foundation",
+      "url": "https://www.mandelarhodes.org/scholarship/apply/",
+      "amount": "Tuition and fees for a one-year Honours or two-year Master's + allowances (accommodation, meals, medical aid, study materials)",
+      "audience": [
+        "Students / PhD"
+      ],
+      "region": [
+        "Other"
+      ],
+      "type": [
+        "Fellowships"
+      ],
+      "domains": [
+        "Computer Science & AI",
+        "Data & Math",
+        "Engineering & Physical Sciences",
+        "Life Sciences & Biomedicine",
+        "Environment & Earth",
+        "Social Sciences & Policy",
+        "Humanities & Arts"
+      ],
+      "deadline": "March 9 to April 14, 2027 (2028 intake)",
+      "description": "Postgraduate scholarship for citizens of African countries aged 19 to 29 to take an Honours or Master's degree in any field at a South African university"
+    },
+    {
+      "name": "OAS Academic Scholarship Program",
+      "organization": "Organization of American States (OAS)",
+      "url": "https://www.oas.org/en/scholarships/",
+      "amount": "Up to US$10,000 per academic year",
+      "audience": [
+        "Students / PhD"
+      ],
+      "region": [
+        "Other"
+      ],
+      "type": [
+        "Fellowships"
+      ],
+      "domains": [
+        "Computer Science & AI",
+        "Data & Math",
+        "Engineering & Physical Sciences",
+        "Life Sciences & Biomedicine",
+        "Environment & Earth",
+        "Social Sciences & Policy",
+        "Humanities & Arts"
+      ],
+      "deadline": "Varies by call",
+      "description": "Scholarships for citizens and permanent residents of OAS member states to pursue a master's degree, a doctorate or graduate research"
+    },
+    {
+      "name": "Branco Weiss Fellowship",
+      "organization": "Branco Weiss Fellowship – Society in Science",
+      "url": "https://brancoweissfellowship.org/",
+      "amount": "Up to CHF 600,000 over up to five years",
+      "audience": [
+        "Postdocs / ECRs"
+      ],
+      "region": [
+        "Global"
+      ],
+      "type": [
+        "Fellowships"
+      ],
+      "domains": [
+        "Computer Science & AI",
+        "Data & Math",
+        "Engineering & Physical Sciences",
+        "Life Sciences & Biomedicine",
+        "Environment & Earth",
+        "Social Sciences & Policy",
+        "Humanities & Arts"
+      ],
+      "deadline": "January 15, 2027, 5 p.m. CET (2027 intake)",
+      "description": "Up to five years of funding for postdocs (PhD within the last five years, no permanent or faculty-level post) to pursue a research project that departs from the mainstream, anywhere in the world. Funds can cover salary, equipment, travel and other research costs"
+    },
+    {
+      "name": "Fyssen Foundation Postdoctoral Study Grants",
+      "organization": "Fyssen Foundation",
+      "url": "https://www.fondationfyssen.fr/en/our-actions/study-grants/",
+      "amount": "Up to €45,000 a year for 12 months (24 months on approval)",
+      "audience": [
+        "Postdocs / ECRs"
+      ],
+      "region": [
+        "EU"
+      ],
+      "type": [
+        "Fellowships"
+      ],
+      "domains": [
+        "Life Sciences & Biomedicine",
+        "Social Sciences & Policy",
+        "Humanities & Arts"
+      ],
+      "deadline": "Annual (the 2026 call closed March 31, 2026)",
+      "description": "First-postdoc grants for researchers aged 35 or under with a PhD less than two years old, in ethology, palaeontology, archaeology, anthropology, psychology, epistemology, logic or the nervous-system sciences. Open to all nationalities: a foreign PhD for research in France, or a French PhD for research abroad"
+    },
+    {
+      "name": "FWF ESPRIT Programme",
+      "organization": "Austrian Science Fund (FWF)",
+      "url": "https://www.fwf.ac.at/en/funding/portfolio/careers/esprit",
+      "amount": "Own salary (senior postdoc rate) + €45,000-€75,000 project costs over 36 months",
+      "audience": [
+        "Postdocs / ECRs"
+      ],
+      "region": [
+        "EU"
+      ],
+      "type": [
+        "Fellowships"
+      ],
+      "domains": [
+        "Computer Science & AI",
+        "Data & Math",
+        "Engineering & Physical Sciences",
+        "Life Sciences & Biomedicine",
+        "Environment & Earth",
+        "Social Sciences & Policy",
+        "Humanities & Arts"
+      ],
+      "deadline": "Rolling (submit any time)",
+      "description": "Lets postdocs within four years of their PhD lead their own three-year research project, with a mentor, at an Austrian research institution. All disciplines; you can apply from abroad"
+    },
+    {
+      "name": "FAPESP Post-Doctoral Fellowship",
+      "organization": "São Paulo Research Foundation (FAPESP)",
+      "url": "https://fapesp.br/en/postdoc",
+      "amount": "Fellowship for up to 36 months",
+      "audience": [
+        "Postdocs / ECRs"
+      ],
+      "region": [
+        "Other"
+      ],
+      "type": [
+        "Fellowships"
+      ],
+      "domains": [
+        "Computer Science & AI",
+        "Data & Math",
+        "Engineering & Physical Sciences",
+        "Life Sciences & Biomedicine",
+        "Environment & Earth",
+        "Social Sciences & Policy",
+        "Humanities & Arts"
+      ],
+      "deadline": "Rolling (applications accepted any time)",
+      "description": "Postdoctoral fellowships at institutions in São Paulo state, Brazil, for researchers from Brazil or abroad whose PhD is less than seven years old. The host supervisor submits the application"
+    },
+    {
+      "name": "Taiwan Fellowship",
+      "organization": "Ministry of Foreign Affairs, Taiwan",
+      "url": "https://taiwanfellowship.ncl.edu.tw/eng/about_02.aspx",
+      "amount": "NT$50,000-NT$60,000/month for 3-12 months + round-trip airfare subsidy",
+      "audience": [
+        "Students / PhD",
+        "Postdocs / ECRs",
+        "Faculty / PI"
+      ],
+      "region": [
+        "Asia-Pacific"
+      ],
+      "type": [
+        "Fellowships"
+      ],
+      "domains": [
+        "Social Sciences & Policy",
+        "Humanities & Arts"
+      ],
+      "deadline": "Annual call (see the Taiwan Fellowship website)",
+      "description": "Research stays of 3 to 12 months in Taiwan for foreign professors, postdocs and doctoral students in the social sciences and humanities, on topics related to Taiwan, cross-strait relations, mainland China, the Asia-Pacific or Sinology"
+    },
+    {
+      "name": "SSHRC Insight Development Grants",
+      "organization": "Social Sciences and Humanities Research Council (SSHRC)",
+      "url": "https://sshrc-crsh.canada.ca/en/funding/opportunities/insight-development-grants.aspx",
+      "amount": "CAD $10,000-$100,000 over 1-2 years",
+      "audience": [
+        "Faculty / PI"
+      ],
+      "region": [
+        "Other"
+      ],
+      "type": [
+        "Research Project Grants"
+      ],
+      "domains": [
+        "Social Sciences & Policy",
+        "Humanities & Arts"
+      ],
+      "deadline": "February 2, 2027 (8 p.m. Eastern)",
+      "description": "Supports social sciences and humanities research in its early stages: new research questions, methods or theoretical approaches. Projects last up to two years and can be led by individuals or teams"
+    },
+    {
+      "name": "JSPS KAKENHI Grant-in-Aid for Early-Career Scientists",
+      "organization": "Japan Society for the Promotion of Science",
+      "url": "https://www.jsps.go.jp/english/e-grants/grants01.html",
+      "amount": "Up to ¥5 million over 2-5 years",
+      "audience": [
+        "Postdocs / ECRs",
+        "Faculty / PI"
+      ],
+      "region": [
+        "Asia-Pacific"
+      ],
+      "type": [
+        "Research Project Grants"
+      ],
+      "domains": [
+        "Computer Science & AI",
+        "Data & Math",
+        "Engineering & Physical Sciences",
+        "Life Sciences & Biomedicine",
+        "Environment & Earth",
+        "Social Sciences & Policy",
+        "Humanities & Arts"
+      ],
+      "deadline": "Annual call",
+      "description": "Individual research grants for researchers in Japan who are less than 8 years past their PhD (periods of maternity leave or raising preschool children can be excluded)"
+    },
+    {
+      "name": "ANRF Prime Minister Early Career Research Grant (PM ECRG)",
+      "organization": "Anusandhan National Research Foundation (ANRF)",
+      "url": "https://anrfonline.in/ANRF/ecrg_anrf?HomePage=New",
+      "amount": "Up to ₹60 lakh + overheads over 3 years",
+      "audience": [
+        "Faculty / PI"
+      ],
+      "region": [
+        "Asia-Pacific"
+      ],
+      "type": [
+        "Research Project Grants"
+      ],
+      "domains": [
+        "Computer Science & AI",
+        "Data & Math",
+        "Engineering & Physical Sciences",
+        "Life Sciences & Biomedicine",
+        "Environment & Earth"
+      ],
+      "deadline": "Calls announced on anrfonline.in",
+      "description": "One-time research grant for Indian citizens within two years of joining a regular academic or research post in India (age 42 or under, with a three-year relaxation for some groups). Up to 700 grants a year; it replaces SERB's Startup Research Grant"
+    },
+    {
+      "name": "ACM-W Research Conference Scholarships",
+      "organization": "ACM-W (ACM's Women in Computing)",
+      "url": "https://women.acm.org/scholarships/",
+      "amount": "Up to $600 (same continent) or $1,200 (intercontinental)",
+      "audience": [
+        "Students / PhD"
+      ],
+      "region": [
+        "Global"
+      ],
+      "type": [
+        "Travel & Conference Grants"
+      ],
+      "domains": [
+        "Computer Science & AI"
+      ],
+      "deadline": "Six rounds a year (December 15, 2026 for conferences February 1 to March 31, 2027)",
+      "description": "Travel support for undergraduate and graduate students in computing to attend computer science research conferences, aimed at advancing the participation of women in computing research. You don't need to present a paper"
+    },
+    {
+      "name": "Company of Biologists Travelling Fellowships",
+      "organization": "The Company of Biologists",
+      "url": "https://www.biologists.com/grants/travelling-fellowships/",
+      "amount": "Up to £3,000",
+      "audience": [
+        "Students / PhD",
+        "Postdocs / ECRs"
+      ],
+      "region": [
+        "Global"
+      ],
+      "type": [
+        "Travel & Conference Grants"
+      ],
+      "domains": [
+        "Life Sciences & Biomedicine"
+      ],
+      "deadline": "February 5, May 7, August 6 and November 5, 2027",
+      "description": "For graduate students and postdocs to make collaborative visits to other laboratories, covering travel, accommodation and related costs. No nationality restriction; apply through the journal that matches your field (Development, Journal of Cell Science or Journal of Experimental Biology)"
+    },
+    {
+      "name": "EMBO Scientific Exchange Grants",
+      "organization": "EMBO",
+      "url": "https://www.embo.org/funding/fellowships-grants-and-career-support/scientific-exchange-grants/",
+      "amount": "Travel costs + subsistence (rates depend on the country visited)",
+      "audience": [
+        "Students / PhD",
+        "Postdocs / ECRs",
+        "Faculty / PI"
+      ],
+      "region": [
+        "EU"
+      ],
+      "type": [
+        "Travel & Conference Grants"
+      ],
+      "domains": [
+        "Life Sciences & Biomedicine"
+      ],
+      "deadline": "Rolling (applications accepted throughout the year)",
+      "description": "Funds research visits of one week to three months to a lab in another eligible country, to learn techniques or use infrastructure your own lab lacks. Open to life scientists at any career stage with at least one year of graduate-level research experience, working in an EMBC Member State or partner country"
+    },
+    {
+      "name": "TWAS-DFG Cooperation Visits Programme",
+      "organization": "TWAS & DFG",
+      "url": "https://twas.org/opportunity/twas-dfg-cooperation-visits-programme-ssa",
+      "amount": "Travel + subsistence for a 3-month visit to Germany",
+      "audience": [
+        "Postdocs / ECRs"
+      ],
+      "region": [
+        "Other"
+      ],
+      "type": [
+        "Travel & Conference Grants"
+      ],
+      "domains": [
+        "Computer Science & AI",
+        "Data & Math",
+        "Engineering & Physical Sciences",
+        "Life Sciences & Biomedicine",
+        "Environment & Earth",
+        "Social Sciences & Policy",
+        "Humanities & Arts"
+      ],
+      "deadline": "Annual (the 2026 call closed April 15, 2026)",
+      "description": "Three-month research visits to Germany for postdocs living and working in sub-Saharan Africa, to start collaborations with German researchers. PhD from 2021 or later (extended for women with children); all academic fields"
+    },
+    {
+      "name": "Wenner-Gren Dissertation Fieldwork Grant",
+      "organization": "Wenner-Gren Foundation",
+      "url": "https://wennergren.org/program/dissertation-fieldwork-grant/",
+      "amount": "Up to $25,000",
+      "audience": [
+        "Students / PhD"
+      ],
+      "region": [
+        "Global"
+      ],
+      "type": [
+        "Research Project Grants"
+      ],
+      "domains": [
+        "Social Sciences & Policy",
+        "Humanities & Arts"
+      ],
+      "deadline": "May 1 and November 1",
+      "description": "Funds doctoral dissertation research in anthropology (socio-cultural, linguistic and biological anthropology, and archaeology). Students of any nationality or institution can apply"
+    },
+    {
+      "name": "Wenner-Gren Post-Ph.D. Research Grant",
+      "organization": "Wenner-Gren Foundation",
+      "url": "https://wennergren.org/program/post-phd-research-grant/",
+      "amount": "Up to $25,000",
+      "audience": [
+        "Postdocs / ECRs",
+        "Faculty / PI"
+      ],
+      "region": [
+        "Global"
+      ],
+      "type": [
+        "Research Project Grants"
+      ],
+      "domains": [
+        "Social Sciences & Policy",
+        "Humanities & Arts"
+      ],
+      "deadline": "May 1 (for grants starting the following year)",
+      "description": "Funds individual research projects by scholars of any nationality who hold a doctorate in anthropology, or a related doctorate and an academic appointment in anthropology"
+    },
+    {
+      "name": "Rufford Small Grants for Nature Conservation",
+      "organization": "Rufford Foundation",
+      "url": "https://apply.ruffordsmallgrants.org/",
+      "amount": "£7,000-£18,000 (staged grants)",
+      "audience": [
+        "Students / PhD",
+        "Postdocs / ECRs"
+      ],
+      "region": [
+        "Global"
+      ],
+      "type": [
+        "Research Project Grants"
+      ],
+      "domains": [
+        "Environment & Earth",
+        "Life Sciences & Biomedicine"
+      ],
+      "deadline": "Rolling (no deadlines)",
+      "description": "Staged grants for nature conservation projects in emerging or developing economy countries, for people early in their conservation careers (mainly MSc and PhD students and recent graduates; not undergraduates)"
+    },
+    {
+      "name": "Leakey Foundation Research Grants",
+      "organization": "Leakey Foundation",
+      "url": "https://leakeyfoundation.org/grant/research/",
+      "amount": "Up to $20,000 (PhD candidates) or $30,000 (post-PhD)",
+      "audience": [
+        "Students / PhD",
+        "Postdocs / ECRs",
+        "Faculty / PI"
+      ],
+      "region": [
+        "Global"
+      ],
+      "type": [
+        "Research Project Grants"
+      ],
+      "domains": [
+        "Life Sciences & Biomedicine",
+        "Social Sciences & Policy"
+      ],
+      "deadline": "January 10 and July 15",
+      "description": "Research grants on human origins, evolution and behaviour for PhD candidates (advanced to candidacy) and post-PhD researchers. No citizenship requirements; applicants must be affiliated with a university, museum or similar institution"
     }
   ]
 }

@@ -36,6 +36,20 @@ Travel grants help researchers attend conferences, present work, network with co
 - Domains: Engineering, computer science
 - Description: Travel grants for attending IEEE conferences; one grant per 12 months
 
+**[ACM-W Research Conference Scholarships](https://women.acm.org/scholarships/)**
+- Amount: Up to $600 (same continent) or $1,200 (intercontinental)
+- Deadline: Six rounds a year (December 15, 2026 for conferences February 1 to March 31, 2027)
+- Audience: Undergraduate and graduate students in computing
+- Domains: Computer science
+- Description: Conference travel for undergraduate and graduate students in computing (no paper needed), aimed at advancing women's participation in computing research
+
+**[Company of Biologists Travelling Fellowships](https://www.biologists.com/grants/travelling-fellowships/)**
+- Amount: Up to £3,000
+- Deadline: February 5, May 7, August 6 and November 5, 2027
+- Audience: Graduate students and postdocs
+- Domains: Developmental, cell and experimental biology
+- Description: Collaborative lab visits for graduate students and postdocs in developmental, cell or experimental biology; no nationality restriction
+
 ### Asia-Pacific (India-focused)
 
 **[Microsoft Research India Travel Grants](https://cmtint.research.microsoft.com/User/Login?ReturnUrl=/TravelGrants/)**
@@ -107,6 +121,24 @@ Travel grants help researchers attend conferences, present work, network with co
 - Audience: Mathematicians in India
 - Domains: Mathematics
 - Description: Travel grants for mathematicians in India
+
+### Europe
+
+**[EMBO Scientific Exchange Grants](https://www.embo.org/funding/fellowships-grants-and-career-support/scientific-exchange-grants/)**
+- Amount: Travel costs + subsistence (rates depend on the country visited)
+- Deadline: Rolling (applications accepted throughout the year)
+- Audience: Life scientists at any career stage (at least one year of graduate research)
+- Domains: Life sciences
+- Description: 1-week to 3-month lab visits to learn techniques or use infrastructure your lab lacks; any career stage after one year of graduate research
+
+### Africa
+
+**[TWAS-DFG Cooperation Visits Programme](https://twas.org/opportunity/twas-dfg-cooperation-visits-programme-ssa)**
+- Amount: Travel + subsistence for a 3-month visit to Germany
+- Deadline: Annual (the 2026 call closed April 15, 2026)
+- Audience: Postdocs living and working in sub-Saharan Africa
+- Domains: All fields
+- Description: 3-month research visits to Germany for postdocs in sub-Saharan Africa (PhD from 2021 or later, extended for women with children)
 
 ---
 

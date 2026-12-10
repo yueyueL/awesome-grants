@@ -134,6 +134,104 @@ Harmonized tri-agency doctoral scholarship that replaced the Vanier CGS and the 
 
 ---
 
+## International Scholarships
+
+*Government and foundation scholarships for study or research in another country*
+
+### [Chevening Scholarships](https://www.chevening.org/scholarships/)
+
+**Organization**: UK Foreign, Commonwealth & Development Office (Chevening) | **Amount**: Fully funded one-year master's degree in the UK | **Deadline**: Annual: applications open in August and close in October (the 2027-28 round has closed)
+
+**Domains**: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
+
+Fully funded one-year master's in the UK for emerging leaders from around the world; work experience required
+
+### [Erasmus Mundus Joint Masters Scholarships](https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters)
+
+**Organization**: European Commission | **Amount**: Full scholarship: participation costs + contribution to travel, visa and living costs (1-2 years) | **Deadline**: Set by each master's programme
+
+**Domains**: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
+
+Joint master's degrees at several universities in Europe and beyond; apply directly to a programme, and top-ranked students from anywhere get full scholarships
+
+### [Swiss Government Excellence Scholarships for Researchers](https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships)
+
+**Organization**: Swiss Confederation (SERI) | **Amount**: CHF 2,450/month | **Deadline**: Annual: the 2027-28 call opened August 20, 2026; deadlines vary by country
+
+**Domains**: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
+
+Research in Switzerland for early-career researchers from 183 countries who hold a Master's degree (age 35 or under); apply through the Swiss embassy
+
+### [DAAD Scholarships for Study and Research in Germany](https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/)
+
+**Organization**: DAAD (German Academic Exchange Service) | **Amount**: Monthly stipend (currently €992 for Master's students, €1,300 for doctoral students) + travel allowance | **Deadline**: Varies by programme (see the DAAD scholarship database)
+
+**Domains**: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
+
+Master's and doctoral scholarships in Germany; research grants for PhD students from almost all countries
+
+### [MEXT Scholarship for Research Students (Japan)](https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html)
+
+**Organization**: Japanese Ministry of Education (MEXT) | **Amount**: Monthly stipend (amount set in each year's guidelines) | **Deadline**: Embassy route: April-May, for arrival in Japan the following April or September/October
+
+**Domains**: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
+
+Japanese government scholarship for international graduate students; apply through the Japanese embassy in your country (schedules differ by country)
+
+### [Mandela Rhodes Scholarship](https://www.mandelarhodes.org/scholarship/apply/)
+
+**Organization**: Mandela Rhodes Foundation | **Amount**: Tuition and fees for a one-year Honours or two-year Master's + allowances (accommodation, meals, medical aid, study materials) | **Deadline**: March 9 to April 14, 2027 (2028 intake)
+
+**Domains**: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
+
+For citizens of African countries aged 19-29 to take an Honours or Master's degree in any field at a South African university
+
+### [OAS Academic Scholarship Program](https://www.oas.org/en/scholarships/)
+
+**Organization**: Organization of American States (OAS) | **Amount**: Up to US$10,000 per academic year | **Deadline**: Varies by call
+
+**Domains**: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
+
+For citizens and permanent residents of OAS member states pursuing a master's, a doctorate or graduate research
+
+### [Taiwan Fellowship](https://taiwanfellowship.ncl.edu.tw/eng/about_02.aspx)
+
+**Organization**: Ministry of Foreign Affairs, Taiwan | **Amount**: NT$50,000-NT$60,000/month for 3-12 months + round-trip airfare subsidy | **Deadline**: Annual call (see the Taiwan Fellowship website)
+
+**Domains**: Social Sciences & Policy, Humanities & Arts
+
+3-12 month research stays in Taiwan for foreign scholars (doctoral students to professors) working on Taiwan, cross-strait relations, mainland China, the Asia-Pacific or Sinology
+
+---
+
+## Dissertation & Field Research Grants
+
+### [Wenner-Gren Dissertation Fieldwork Grant](https://wennergren.org/program/dissertation-fieldwork-grant/)
+
+**Organization**: Wenner-Gren Foundation | **Amount**: Up to $25,000 | **Deadline**: May 1 and November 1
+
+**Domains**: Social Sciences & Policy, Humanities & Arts
+
+Dissertation research in any branch of anthropology, including archaeology; open to students of any nationality
+
+### [Leakey Foundation Research Grants](https://leakeyfoundation.org/grant/research/)
+
+**Organization**: Leakey Foundation | **Amount**: Up to $20,000 (PhD candidates) or $30,000 (post-PhD) | **Deadline**: January 10 and July 15
+
+**Domains**: Life Sciences & Biomedicine, Social Sciences & Policy
+
+Research on human origins and evolution for PhD candidates and post-PhD researchers anywhere in the world
+
+### [Rufford Small Grants for Nature Conservation](https://apply.ruffordsmallgrants.org/)
+
+**Organization**: Rufford Foundation | **Amount**: £7,000-£18,000 (staged grants) | **Deadline**: Rolling (no deadlines)
+
+**Domains**: Environment & Earth, Life Sciences & Biomedicine
+
+Conservation projects in emerging and developing economies, mainly for MSc and PhD students and recent graduates; apply any time
+
+---
+
 ## Asia-Pacific Travel Grants
 
 *Primarily for students in India*
@@ -229,6 +327,30 @@ Travel grants for mathematicians in India
 **Domains**: Computer Science & AI, Engineering & Physical Sciences
 
 Travel grants for IEEE WIE members (at least two years of continuous membership) attending IEEE conferences; one grant per 12 months
+
+### [ACM-W Research Conference Scholarships](https://women.acm.org/scholarships/)
+
+**Organization**: ACM-W (ACM's Women in Computing) | **Amount**: Up to $600 (same continent) or $1,200 (intercontinental) | **Deadline**: Six rounds a year (December 15, 2026 for conferences February 1 to March 31, 2027)
+
+**Domains**: Computer Science & AI
+
+Conference travel for undergraduate and graduate students in computing (no paper needed), aimed at advancing women's participation in computing research
+
+### [Company of Biologists Travelling Fellowships](https://www.biologists.com/grants/travelling-fellowships/)
+
+**Organization**: The Company of Biologists | **Amount**: Up to £3,000 | **Deadline**: February 5, May 7, August 6 and November 5, 2027
+
+**Domains**: Life Sciences & Biomedicine
+
+Collaborative lab visits for graduate students and postdocs in developmental, cell or experimental biology; no nationality restriction
+
+### [EMBO Scientific Exchange Grants](https://www.embo.org/funding/fellowships-grants-and-career-support/scientific-exchange-grants/)
+
+**Organization**: EMBO | **Amount**: Travel costs + subsistence (rates depend on the country visited) | **Deadline**: Rolling (applications accepted throughout the year)
+
+**Domains**: Life Sciences & Biomedicine
+
+1-week to 3-month lab visits to learn techniques or use infrastructure your lab lacks; any career stage after one year of graduate research
 
 ### [AI Grant](https://aigrant.org/)
 

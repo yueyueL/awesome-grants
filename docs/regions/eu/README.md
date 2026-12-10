@@ -55,6 +55,14 @@ Research stays in Germany for experienced researchers
 
 *Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
 
+### [EMBO Scientific Exchange Grants](https://www.embo.org/funding/fellowships-grants-and-career-support/scientific-exchange-grants/)
+
+**Organization**: EMBO | **Amount**: Travel costs + subsistence (rates depend on the country visited) | **Deadline**: Rolling (applications accepted throughout the year)
+
+1-week to 3-month lab visits to learn techniques or use infrastructure your lab lacks; any career stage after one year of graduate research
+
+*Domains*: Life Sciences & Biomedicine
+
 ---
 
 ## Indie Builders / Microgrants
@@ -122,6 +130,74 @@ Research stays in Germany for experienced researchers
 Interdisciplinary postdoctoral positions at EMBL
 
 *Domains*: Life Sciences & Biomedicine, Computer Science & AI
+
+### [Fyssen Foundation Postdoctoral Study Grants](https://www.fondationfyssen.fr/en/our-actions/study-grants/)
+
+**Organization**: Fyssen Foundation | **Amount**: Up to €45,000 a year for 12 months (24 months on approval) | **Deadline**: Annual (the 2026 call closed March 31, 2026)
+
+First-postdoc grants (age 35 or under) in ethology, palaeontology, archaeology, anthropology, psychology, epistemology, logic and the nervous-system sciences; move into or out of France
+
+*Domains*: Life Sciences & Biomedicine, Social Sciences & Policy, Humanities & Arts
+
+### [FWF ESPRIT Programme](https://www.fwf.ac.at/en/funding/portfolio/careers/esprit)
+
+**Organization**: Austrian Science Fund (FWF) | **Amount**: Own salary (senior postdoc rate) + €45,000-€75,000 project costs over 36 months | **Deadline**: Rolling (submit any time)
+
+Lead your own 3-year project at an Austrian institution within four years of your PhD; you can apply from abroad
+
+*Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
+
+### [Swiss Government Excellence Scholarships for Researchers](https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships)
+
+**Organization**: Swiss Confederation (SERI) | **Amount**: CHF 2,450/month | **Deadline**: Annual: the 2027-28 call opened August 20, 2026; deadlines vary by country
+
+Research in Switzerland for early-career researchers from 183 countries who hold a Master's degree (age 35 or under); apply through the Swiss embassy
+
+*Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
+
+### [EMBO Scientific Exchange Grants](https://www.embo.org/funding/fellowships-grants-and-career-support/scientific-exchange-grants/)
+
+**Organization**: EMBO | **Amount**: Travel costs + subsistence (rates depend on the country visited) | **Deadline**: Rolling (applications accepted throughout the year)
+
+1-week to 3-month lab visits to learn techniques or use infrastructure your lab lacks; any career stage after one year of graduate research
+
+*Domains*: Life Sciences & Biomedicine
+
+---
+
+## Students / PhD
+
+### [Erasmus Mundus Joint Masters Scholarships](https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters)
+
+**Organization**: European Commission | **Amount**: Full scholarship: participation costs + contribution to travel, visa and living costs (1-2 years) | **Deadline**: Set by each master's programme
+
+Joint master's degrees at several universities in Europe and beyond; apply directly to a programme, and top-ranked students from anywhere get full scholarships
+
+*Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
+
+### [Swiss Government Excellence Scholarships for Researchers](https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships)
+
+**Organization**: Swiss Confederation (SERI) | **Amount**: CHF 2,450/month | **Deadline**: Annual: the 2027-28 call opened August 20, 2026; deadlines vary by country
+
+Research in Switzerland for early-career researchers from 183 countries who hold a Master's degree (age 35 or under); apply through the Swiss embassy
+
+*Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
+
+### [DAAD Scholarships for Study and Research in Germany](https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/)
+
+**Organization**: DAAD (German Academic Exchange Service) | **Amount**: Monthly stipend (currently €992 for Master's students, €1,300 for doctoral students) + travel allowance | **Deadline**: Varies by programme (see the DAAD scholarship database)
+
+Master's and doctoral scholarships in Germany; research grants for PhD students from almost all countries
+
+*Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
+
+### [EMBO Scientific Exchange Grants](https://www.embo.org/funding/fellowships-grants-and-career-support/scientific-exchange-grants/)
+
+**Organization**: EMBO | **Amount**: Travel costs + subsistence (rates depend on the country visited) | **Deadline**: Rolling (applications accepted throughout the year)
+
+1-week to 3-month lab visits to learn techniques or use infrastructure your lab lacks; any career stage after one year of graduate research
+
+*Domains*: Life Sciences & Biomedicine
 
 ---
 

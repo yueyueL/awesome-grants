@@ -39,6 +39,22 @@ Support for outstanding theoretical scientists
 
 *Domains*: Data & Math, Engineering & Physical Sciences, Computer Science & AI, Life Sciences & Biomedicine
 
+### [Wenner-Gren Post-Ph.D. Research Grant](https://wennergren.org/program/post-phd-research-grant/)
+
+**Organization**: Wenner-Gren Foundation | **Amount**: Up to $25,000 | **Deadline**: May 1 (for grants starting the following year)
+
+Individual research projects by anthropologists of any nationality who hold a doctorate
+
+*Domains*: Social Sciences & Policy, Humanities & Arts
+
+### [Leakey Foundation Research Grants](https://leakeyfoundation.org/grant/research/)
+
+**Organization**: Leakey Foundation | **Amount**: Up to $20,000 (PhD candidates) or $30,000 (post-PhD) | **Deadline**: January 10 and July 15
+
+Research on human origins and evolution for PhD candidates and post-PhD researchers anywhere in the world
+
+*Domains*: Life Sciences & Biomedicine, Social Sciences & Policy
+
 ---
 
 ## Indie Builders / Microgrants
@@ -251,6 +267,46 @@ Various programs supporting biomedical research and AI
 
 *Domains*: Life Sciences & Biomedicine, Computer Science & AI
 
+### [Branco Weiss Fellowship](https://brancoweissfellowship.org/)
+
+**Organization**: Branco Weiss Fellowship – Society in Science | **Amount**: Up to CHF 600,000 over up to five years | **Deadline**: January 15, 2027, 5 p.m. CET (2027 intake)
+
+For postdocs within five years of their PhD with a project that departs from the mainstream; hold it anywhere in the world
+
+*Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
+
+### [Wenner-Gren Post-Ph.D. Research Grant](https://wennergren.org/program/post-phd-research-grant/)
+
+**Organization**: Wenner-Gren Foundation | **Amount**: Up to $25,000 | **Deadline**: May 1 (for grants starting the following year)
+
+Individual research projects by anthropologists of any nationality who hold a doctorate
+
+*Domains*: Social Sciences & Policy, Humanities & Arts
+
+### [Leakey Foundation Research Grants](https://leakeyfoundation.org/grant/research/)
+
+**Organization**: Leakey Foundation | **Amount**: Up to $20,000 (PhD candidates) or $30,000 (post-PhD) | **Deadline**: January 10 and July 15
+
+Research on human origins and evolution for PhD candidates and post-PhD researchers anywhere in the world
+
+*Domains*: Life Sciences & Biomedicine, Social Sciences & Policy
+
+### [Rufford Small Grants for Nature Conservation](https://apply.ruffordsmallgrants.org/)
+
+**Organization**: Rufford Foundation | **Amount**: £7,000-£18,000 (staged grants) | **Deadline**: Rolling (no deadlines)
+
+Conservation projects in emerging and developing economies, mainly for MSc and PhD students and recent graduates; apply any time
+
+*Domains*: Environment & Earth, Life Sciences & Biomedicine
+
+### [Company of Biologists Travelling Fellowships](https://www.biologists.com/grants/travelling-fellowships/)
+
+**Organization**: The Company of Biologists | **Amount**: Up to £3,000 | **Deadline**: February 5, May 7, August 6 and November 5, 2027
+
+Collaborative lab visits for graduate students and postdocs in developmental, cell or experimental biology; no nationality restriction
+
+*Domains*: Life Sciences & Biomedicine
+
 ---
 
 ## Students / PhD
@@ -302,6 +358,30 @@ For ambitious individuals working on breakthrough ideas
 Grants for open source AI projects, no strings attached
 
 *Domains*: Computer Science & AI
+
+### [Wenner-Gren Dissertation Fieldwork Grant](https://wennergren.org/program/dissertation-fieldwork-grant/)
+
+**Organization**: Wenner-Gren Foundation | **Amount**: Up to $25,000 | **Deadline**: May 1 and November 1
+
+Dissertation research in any branch of anthropology, including archaeology; open to students of any nationality
+
+*Domains*: Social Sciences & Policy, Humanities & Arts
+
+### [Leakey Foundation Research Grants](https://leakeyfoundation.org/grant/research/)
+
+**Organization**: Leakey Foundation | **Amount**: Up to $20,000 (PhD candidates) or $30,000 (post-PhD) | **Deadline**: January 10 and July 15
+
+Research on human origins and evolution for PhD candidates and post-PhD researchers anywhere in the world
+
+*Domains*: Life Sciences & Biomedicine, Social Sciences & Policy
+
+### [Rufford Small Grants for Nature Conservation](https://apply.ruffordsmallgrants.org/)
+
+**Organization**: Rufford Foundation | **Amount**: £7,000-£18,000 (staged grants) | **Deadline**: Rolling (no deadlines)
+
+Conservation projects in emerging and developing economies, mainly for MSc and PhD students and recent graduates; apply any time
+
+*Domains*: Environment & Earth, Life Sciences & Biomedicine
 
 ### Travel Grants
 
@@ -392,6 +472,22 @@ Travel grants for mathematicians in India
 Travel grants for IEEE WIE members (at least two years of continuous membership) attending IEEE conferences; one grant per 12 months
 
 *Domains*: Computer Science & AI, Engineering & Physical Sciences
+
+#### [ACM-W Research Conference Scholarships](https://women.acm.org/scholarships/)
+
+**Organization**: ACM-W (ACM's Women in Computing) | **Amount**: Up to $600 (same continent) or $1,200 (intercontinental) | **Deadline**: Six rounds a year (December 15, 2026 for conferences February 1 to March 31, 2027)
+
+Conference travel for undergraduate and graduate students in computing (no paper needed), aimed at advancing women's participation in computing research
+
+*Domains*: Computer Science & AI
+
+#### [Company of Biologists Travelling Fellowships](https://www.biologists.com/grants/travelling-fellowships/)
+
+**Organization**: The Company of Biologists | **Amount**: Up to £3,000 | **Deadline**: February 5, May 7, August 6 and November 5, 2027
+
+Collaborative lab visits for graduate students and postdocs in developmental, cell or experimental biology; no nationality restriction
+
+*Domains*: Life Sciences & Biomedicine
 
 ---
 

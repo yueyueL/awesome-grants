@@ -7,7 +7,7 @@ permalink: /docs/by-organization
 
 # 🏛️ Browse by Organization
 
-All 176 curated grants, grouped by the 131 organizations that fund them (A–Z). Looking for something specific? [Search all grants](../search/README.md) instead.
+All 199 curated grants, grouped by the 149 organizations that fund them (A–Z). Looking for something specific? [Search all grants](../search/README.md) instead.
 {: .ag-section-intro }
 
 [0–9](#num) · [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w) · [Z](#letter-z)
@@ -36,6 +36,10 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 ### ACM SIGPLAN
 
 - **[ACM SIGPLAN Professional Activities Committee (PAC) Grants](https://www.sigplan.org/PAC/)** — Typically $1,000-$2,500 · Deadline: Rolling applications · For: Students / PhD
+
+### ACM-W (ACM's Women in Computing)
+
+- **[ACM-W Research Conference Scholarships](https://women.acm.org/scholarships/)** — Up to $600 (same continent) or $1,200 (intercontinental) · Deadline: Six rounds a year (December 15, 2026 for conferences February 1 to March 31, 2027) · For: Students / PhD
 
 ### Advanced Research and Invention Agency (ARIA)
 
@@ -110,6 +114,10 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 - **[Anthropic External Researcher Access Program](https://support.claude.com/en/articles/9125743-what-is-the-external-researcher-access-program)** — $1,000 in Claude API credits · Deadline: Rolling (reviewed the first Monday of each month) · For: Students / PhD, Postdocs / ECRs, Faculty / PI
 - **[Claude for Startups (Anthropic Startup Program)](https://claude.com/programs/startups)** — Up to $100,000+ in Claude API credits (12-month validity) · Deadline: Rolling · For: Indie builders / microgrants
 
+### Anusandhan National Research Foundation (ANRF)
+
+- **[ANRF Prime Minister Early Career Research Grant (PM ECRG)](https://anrfonline.in/ANRF/ecrg_anrf?HomePage=New)** — Up to ₹60 lakh + overheads over 3 years · Deadline: Calls announced on anrfonline.in · For: Faculty / PI
+
 ### Arts and Humanities Research Council (UKRI)
 
 - **[AHRC Research Grants & Fellowships (UKRI)](https://www.ukri.org/councils/ahrc/guidance-for-applicants/)** — £300K–£1.5M FEC (80% funded) · Deadline: Rolling (responsive mode) · For: Faculty / PI, Postdocs / ECRs
@@ -118,6 +126,10 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 - **[ARC DECRA (Australia)](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra)** — Salary + up to A$50,000/year project costs for 3 years · Deadline: Being replaced by ARC Initiate Fellowships (expected to open in Q2 2027) · For: Postdocs / ECRs
 - **[ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/arc-future-fellowships)** — Salary + up to A$60,000/year project funding for 4 years · Deadline: Varies · For: Faculty / PI
+
+### Austrian Science Fund (FWF)
+
+- **[FWF ESPRIT Programme](https://www.fwf.ac.at/en/funding/portfolio/careers/esprit)** — Own salary (senior postdoc rate) + €45,000-€75,000 project costs over 36 months · Deadline: Rolling (submit any time) · For: Postdocs / ECRs
 
 ### Awesome Foundation
 
@@ -137,6 +149,10 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 ### Bloomberg
 
 - **[Bloomberg Data Science Ph.D. Fellowship](https://www.bloomberg.com/company/values/tech-at-bloomberg/data-science/academic-engagement-programs/data-science-ph-d-fellowship/)** — Full tuition + $45,000 stipend · Deadline: Annual (mid-December) · For: Students / PhD
+
+### Branco Weiss Fellowship – Society in Science
+
+- **[Branco Weiss Fellowship](https://brancoweissfellowship.org/)** — Up to CHF 600,000 over up to five years · Deadline: January 15, 2027, 5 p.m. CET (2027 intake) · For: Postdocs / ECRs
 
 ### British Academy
 
@@ -175,6 +191,10 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 - **[Cohere Labs Catalyst Grants (Research Grant Program)](https://cohere.com/research/grants)** — Free Cohere API access / compute credits · Deadline: Rolling · For: Students / PhD, Postdocs / ECRs, Faculty / PI, OSS maintainers
 - **[Cohere Labs Open Science Community](https://cohere.com/research/open-science)** — Free membership (no cash); access to talks, collaborations, and program resources · Deadline: Rolling · For: Students / PhD, Postdocs / ECRs, Faculty / PI, OSS maintainers, Indie builders / microgrants
 
+### The Company of Biologists
+
+- **[Company of Biologists Travelling Fellowships](https://www.biologists.com/grants/travelling-fellowships/)** — Up to £3,000 · Deadline: February 5, May 7, August 6 and November 5, 2027 · For: Students / PhD, Postdocs / ECRs
+
 ### Constellation Institute
 
 - **[Constellation Astra Fellowship](https://constellation.org/programs/astra)** — $8,400/month stipend; empirical fellows get ~$15K/month compute · Deadline: Cohort-based (Jan 2026 closed; expression of interest open) · For: Students / PhD, Postdocs / ECRs, Indie builders / microgrants
@@ -191,6 +211,10 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 ## D
 {: #letter-d }
+
+### DAAD (German Academic Exchange Service)
+
+- **[DAAD Scholarships for Study and Research in Germany](https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/)** — Monthly stipend (currently €992 for Master's students, €1,300 for doctoral students) + travel allowance · Deadline: Varies by programme (see the DAAD scholarship database) · For: Students / PhD
 
 ### DARPA
 
@@ -240,6 +264,7 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 ### EMBO
 
 - **[EMBO Postdoctoral Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/)** — Salary or stipend (rate set by host country) + relocation and child allowances, up to 2 years · Deadline: Year-round; next cut-off January 22, 2027 · For: Postdocs / ECRs
+- **[EMBO Scientific Exchange Grants](https://www.embo.org/funding/fellowships-grants-and-career-support/scientific-exchange-grants/)** — Travel costs + subsistence (rates depend on the country visited) · Deadline: Rolling (applications accepted throughout the year) · For: Students / PhD, Postdocs / ECRs, Faculty / PI
 
 ### EPSRC
 
@@ -247,6 +272,7 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 ### European Commission
 
+- **[Erasmus Mundus Joint Masters Scholarships](https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters)** — Full scholarship: participation costs + contribution to travel, visa and living costs (1-2 years) · Deadline: Set by each master's programme · For: Students / PhD
 - **[Horizon Europe Research and Innovation Actions](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en)** — Variable (€3-10 million typical) · Deadline: Multiple calls throughout year · For: Faculty / PI
 - **[Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)** — €6,350/month living allowance (adjusted by country) + €710/month mobility allowance · Deadline: September (2027 call opens April 7, closes September 8, 2027) · For: Postdocs / ECRs
 - **[MSCA Doctoral Networks](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks)** — Funded PhD positions: €4,250/month living allowance (adjusted by country) + mobility allowance · Deadline: Network proposals: November (the 2027 call closes November 23, 2027); PhD positions are advertised on EURAXESS · For: Students / PhD, Faculty / PI
@@ -284,6 +310,10 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 ### FUTO
 
 - **[FUTO Grants](https://futo.tech/grants)** — $1,000-$5,000 microgrants; larger grants for established projects · Deadline: Rolling · For: OSS maintainers, Indie builders / microgrants
+
+### Fyssen Foundation
+
+- **[Fyssen Foundation Postdoctoral Study Grants](https://www.fondationfyssen.fr/en/our-actions/study-grants/)** — Up to €45,000 a year for 12 months (24 months on approval) · Deadline: Annual (the 2026 call closed March 31, 2026) · For: Postdocs / ECRs
 
 ## G
 {: #letter-g }
@@ -365,7 +395,12 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 ### Japan Society for the Promotion of Science
 
+- **[JSPS KAKENHI Grant-in-Aid for Early-Career Scientists](https://www.jsps.go.jp/english/e-grants/grants01.html)** — Up to ¥5 million over 2-5 years · Deadline: Annual call · For: Postdocs / ECRs, Faculty / PI
 - **[JSPS Postdoctoral Fellowship (Japan)](https://www.jsps.go.jp/english/e-fellow/)** — ¥362,000/month + research allowance · Deadline: Varies by country · For: Postdocs / ECRs
+
+### Japanese Ministry of Education (MEXT)
+
+- **[MEXT Scholarship for Research Students (Japan)](https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html)** — Monthly stipend (amount set in each year's guidelines) · Deadline: Embassy route: April-May, for arrival in Japan the following April or September/October · For: Students / PhD
 
 ### John Templeton Foundation
 
@@ -385,6 +420,10 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 - **[L'Oréal-UNESCO For Women in Science](https://www.forwomeninscience.com/)** — €15,000 (International Rising Talents) · Deadline: Varies by country · For: Postdocs / ECRs, Faculty / PI
 
+### Leakey Foundation
+
+- **[Leakey Foundation Research Grants](https://leakeyfoundation.org/grant/research/)** — Up to $20,000 (PhD candidates) or $30,000 (post-PhD) · Deadline: January 10 and July 15 · For: Students / PhD, Postdocs / ECRs, Faculty / PI
+
 ### Leverhulme Trust
 
 - **[Leverhulme Trust Research Fellowships](https://www.leverhulme.ac.uk/research-fellowships)** — Up to £70,000 for replacement salary and/or research costs (3-24 months) · Deadline: Annual (the 2026 round closed November 5, 2026) · For: Faculty / PI, Postdocs / ECRs
@@ -395,6 +434,10 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 ## M
 {: #letter-m }
+
+### Mandela Rhodes Foundation
+
+- **[Mandela Rhodes Scholarship](https://www.mandelarhodes.org/scholarship/apply/)** — Tuition and fees for a one-year Honours or two-year Master's + allowances (accommodation, meals, medical aid, study materials) · Deadline: March 9 to April 14, 2027 (2028 intake) · For: Students / PhD
 
 ### Manifund
 
@@ -429,6 +472,10 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 - **[Agentic AI Research and Innovation (AARI)](https://www.microsoft.com/en-us/research/academic-program/agentic-ai-research-and-innovation/)** — Azure credits + advanced AI tools + MSR collaboration · Deadline: Annual (varies) · For: Faculty / PI, Postdocs / ECRs, Students / PhD
 - **[Microsoft Climate Research Initiative (MCRI)](https://www.microsoft.com/en-us/research/collaboration/microsoft-climate-research-initiative/)** — MSR collaboration + compute capacity · Deadline: Annual (varies) · For: Faculty / PI, Postdocs / ECRs
+
+### Ministry of Foreign Affairs, Taiwan
+
+- **[Taiwan Fellowship](https://taiwanfellowship.ncl.edu.tw/eng/about_02.aspx)** — NT$50,000-NT$60,000/month for 3-12 months + round-trip airfare subsidy · Deadline: Annual call (see the Taiwan Fellowship website) · For: Students / PhD, Postdocs / ECRs, Faculty / PI
 
 ### Mistral AI
 
@@ -518,6 +565,10 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 - **[OpenSats Grants](https://opensats.org/apply)** — Varies · Deadline: Open except in March, June, September and December · For: OSS maintainers, Indie builders / microgrants
 
+### Organization of American States (OAS)
+
+- **[OAS Academic Scholarship Program](https://www.oas.org/en/scholarships/)** — Up to US$10,000 per academic year · Deadline: Varies by call · For: Students / PhD
+
 ### OTF
 
 - **[Open Technology Fund](https://www.opentech.fund/)** — Variable (typically $10,000-$900,000) · Deadline: Rolling applications · For: OSS maintainers, Indie builders / microgrants
@@ -552,6 +603,10 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 - **[Marsden Fund](https://www.royalsociety.org.nz/what-we-do/funds-and-opportunities/marsden)** — Fast-Start: NZ$120,000/year for 3 years; Standard: flexible, 3 years (2026 round) · Deadline: No 2027 round: MBIE's one-off Transition Research Fund 2027 takes its place (Talent Development closes February 3, 2027; Projects closes April 28, 2027) · For: Students / PhD, Postdocs / ECRs, Faculty / PI
 
+### Rufford Foundation
+
+- **[Rufford Small Grants for Nature Conservation](https://apply.ruffordsmallgrants.org/)** — £7,000-£18,000 (staged grants) · Deadline: Rolling (no deadlines) · For: Students / PhD, Postdocs / ECRs
+
 ## S
 {: #letter-s }
 
@@ -580,6 +635,10 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 - **[Snap Research Fellowship](https://research.snap.com/)** — $10,000 academic award · Deadline: Annual (varies) · For: Students / PhD
 
+### Social Sciences and Humanities Research Council (SSHRC)
+
+- **[SSHRC Insight Development Grants](https://sshrc-crsh.canada.ca/en/funding/opportunities/insight-development-grants.aspx)** — CAD $10,000-$100,000 over 1-2 years · Deadline: February 2, 2027 (8 p.m. Eastern) · For: Faculty / PI
+
 ### Software Freedom Conservancy
 
 - **[Outreachy Internships](https://www.outreachy.org/)** — $7,000 stipend · Deadline: February and August · For: Students / PhD
@@ -596,12 +655,17 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 - **[Survival and Flourishing Fund (SFF) — S-Process Grant Round](https://survivalandflourishing.fund/2026/application)** — $20M-$40M distributed across all 2026 rounds · Deadline: Main round due Apr 22, 2026; Speculation Grants rolling · For: Faculty / PI, Indie builders / microgrants
 
+### Swiss Confederation (SERI)
+
+- **[Swiss Government Excellence Scholarships for Researchers](https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships)** — CHF 2,450/month · Deadline: Annual: the 2027-28 call opened August 20, 2026; deadlines vary by country · For: Students / PhD, Postdocs / ECRs
+
 ### Swiss National Science Foundation (SNSF)
 
 - **[SNSF Starting Grants](https://www.snf.ch/en/w728UqT1Yw256Mz2/funding/careers/snsf-starting-grants)** — Up to CHF 1M project funds + salary over 5 years · Deadline: May (annually) · For: Postdocs / ECRs, Faculty / PI
 
 ### São Paulo Research Foundation (FAPESP)
 
+- **[FAPESP Post-Doctoral Fellowship](https://fapesp.br/en/postdoc)** — Fellowship for up to 36 months · Deadline: Rolling (applications accepted any time) · For: Postdocs / ECRs
 - **[FAPESP Young Investigator Grant](https://fapesp.br/en/yia)** — Up to 48 months of project funding + fellowships · Deadline: Rolling (continuous calls); International call periodic · For: Postdocs / ECRs, Faculty / PI
 
 ## T
@@ -620,12 +684,20 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 - **[Together AI Research Credits Program](https://www.together.ai/research-credits-program-request)** — A few hundred $ in API/compute credits · Deadline: Rolling (invite/application-based) · For: Students / PhD, Postdocs / ECRs
 - **[Together AI Startup Accelerator](https://www.together.ai/startup-accelerator)** — Up to $50,000 in platform credits · Deadline: Rolling · For: Indie builders / microgrants
 
+### TWAS & DFG
+
+- **[TWAS-DFG Cooperation Visits Programme](https://twas.org/opportunity/twas-dfg-cooperation-visits-programme-ssa)** — Travel + subsistence for a 3-month visit to Germany · Deadline: Annual (the 2026 call closed April 15, 2026) · For: Postdocs / ECRs
+
 ### Two Sigma
 
 - **[Two Sigma PhD Fellowship](https://www.twosigma.com/graduate-students/phd-fellowships/)** — Up to $75K/yr for 2 yrs + $10K to recipient · Deadline: Annual (Aug–Sep) · For: Students / PhD
 
 ## U
 {: #letter-u }
+
+### UK Foreign, Commonwealth & Development Office (Chevening)
+
+- **[Chevening Scholarships](https://www.chevening.org/scholarships/)** — Fully funded one-year master's degree in the UK · Deadline: Annual: applications open in August and close in October (the 2027-28 round has closed) · For: Students / PhD
 
 ### UK Research and Innovation
 
@@ -648,6 +720,11 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 ### Wellcome Trust
 
 - **[Wellcome Trust Career Development Awards](https://wellcome.org/research-funding/schemes/wellcome-career-development-awards)** — Salary + research costs, usually for 8 years (annual costs usually under £250,000, excluding salary) · Deadline: Rolling · For: Postdocs / ECRs
+
+### Wenner-Gren Foundation
+
+- **[Wenner-Gren Dissertation Fieldwork Grant](https://wennergren.org/program/dissertation-fieldwork-grant/)** — Up to $25,000 · Deadline: May 1 and November 1 · For: Students / PhD
+- **[Wenner-Gren Post-Ph.D. Research Grant](https://wennergren.org/program/post-phd-research-grant/)** — Up to $25,000 · Deadline: May 1 (for grants starting the following year) · For: Postdocs / ECRs, Faculty / PI
 
 ## Z
 {: #letter-z }
