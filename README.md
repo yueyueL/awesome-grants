@@ -115,17 +115,17 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 - [Outreachy](https://www.outreachy.org/) - $7,000 stipend for underrepresented groups in tech
 
 **Travel Grants**
-- [Microsoft Research India Travel Grants](https://cmtint.research.microsoft.com/User/Login?ReturnUrl=/TravelGrants/) - Up to $2,500 USD (Indian students, top-tier CS conferences)
-- [Google Conference and Travel Scholarships](https://buildyourfuture.withgoogle.com/scholarships/google-travel-scholarships/) - $1,000-$3,000 USD (Students in India, Africa, APAC regions)
+- [Microsoft Research India Travel Grants](https://cmtint.research.microsoft.com/User/Login?ReturnUrl=/TravelGrants/) - Varies (Indian students, top-tier CS conferences)
+- [Google Conference and Travel Scholarships](https://buildyourfuture.withgoogle.com/scholarships/google-travel-scholarships/) - Varies by call (Students in India, Africa, APAC regions)
 - [ACM India-IARCS Travel Grants](https://www.iarcs.org.in/activities/grants.php) - ₹60,000-₹1,00,000 INR (Students/faculty at Indian institutions)
-- [ANRF International Travel Support (ITS)](https://anrfonline.in/ANRF/its) - ₹1,50,000 INR + Registration up to ₹50,000 (Indian researchers, all fields)
-- [CSIR Travel Grant](https://csirhrdg.res.in/Home/Index/1/Default/775/69) - ₹50,000 INR (CSIR-affiliated researchers in India)
-- [UGC Travel Grant Scheme](http://164.100.228.160/funding-opportunities/grants-for-conference-seminars/ugc-travel-grant-scheme) - ₹1,00,000 INR (Faculty/researchers at Indian universities)
+- [ANRF International Travel Support (ITS)](https://anrfonline.in/ANRF/its) - Economy airfare, airport tax and visa fees (researchers in India, science & engineering)
+- [CSIR Travel Grant](https://csirhrdg.res.in/Home/Index/1/Default/2677/69) - Up to the full actual airfare (young researchers in India)
+- [UGC Travel Grant Scheme](https://www.indiascienceandtechnology.gov.in/funding-opportunities/grants-for-conference-seminars/ugc-travel-grant-scheme) - ₹1,00,000 INR (Faculty/researchers at Indian universities)
 - [AICTE-INAE Travel Grant Scheme](https://www.inae.in/aicte-inae-travel-grant-scheme/) - ₹50,000 INR (Faculty/students at AICTE-approved institutions in India)
 - [Sir Ratan Tata Trust International Travel Grants](https://indiabioscience.org/grants/travel-grant-ratan-tata-trust-and-navajbai-ratan-tata-trust) - Varies (Indian researchers, various fields)
-- [Inlaks Research and Travel Grant](https://inlaksfoundation.org/opportunities/grants/inlaks-research-and-travel-grant/) - Up to $1,000 + $2,000/month (max 3 months) (PhD students at Indian universities, Humanities & Social Sciences)
+- [Inlaks Research and Travel Grant](https://inlaksfoundation.org/opportunities/grants/inlaks-research-and-travel-grant/) - Travel up to $1,000 + up to $2,000/month for up to 3 months (PhD students at Indian universities, Humanities & Social Sciences)
 - [NBHM Travel Grant](https://nbhm.dae.gov.in/travel.html) - Partial/Full travel support (Mathematicians in India)
-- [IEEE WIE Travel Grants](https://wie.ieee.org/grants-scholarships/travel-grants/) - Varies (IEEE WIE members, women, any IEEE-sponsored conference)
+- [IEEE WIE Travel Grants](https://wie.ieee.org/grants-scholarships/travel-grants/) - Varies (IEEE WIE members with 2+ years of membership, IEEE conferences)
 
 **Alternative Paths**
 - [Thiel Fellowship](https://thielfellowship.org/) - $250,000 over 2 years to pursue ideas outside traditional education

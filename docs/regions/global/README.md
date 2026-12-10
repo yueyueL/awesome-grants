@@ -307,7 +307,7 @@ Grants for open source AI projects, no strings attached
 
 #### [Microsoft Research India Travel Grants](https://cmtint.research.microsoft.com/User/Login?ReturnUrl=/TravelGrants/)
 
-**Organization**: Microsoft Research India | **Amount**: Up to $2,500 USD | **Deadline**: Apply 45+ days in advance
+**Organization**: Microsoft Research India | **Amount**: Varies | **Deadline**: Apply at least 45 days before the conference
 
 Travel grants for Indian students attending top-tier CS conferences
 
@@ -315,7 +315,7 @@ Travel grants for Indian students attending top-tier CS conferences
 
 #### [Google Conference and Travel Scholarships](https://buildyourfuture.withgoogle.com/scholarships/google-travel-scholarships/)
 
-**Organization**: Google | **Amount**: $1,000-$3,000 USD | **Deadline**: Rolling applications
+**Organization**: Google | **Amount**: Varies by call | **Deadline**: Periodic calls (check the scholarships portal)
 
 Travel scholarships for students in India, Africa, and APAC regions attending top-tier CS conferences
 
@@ -331,21 +331,21 @@ Travel grants for students and faculty at Indian institutions attending computin
 
 #### [ANRF International Travel Support (ITS)](https://anrfonline.in/ANRF/its)
 
-**Organization**: Anusandhan National Research Foundation | **Amount**: ₹1,50,000 INR + Registration up to ₹50,000 | **Deadline**: Apply 60-90 days before event
+**Organization**: Anusandhan National Research Foundation | **Amount**: Economy airfare, airport tax and visa fees; registration up to ₹50,000 for young scientists | **Deadline**: Apply 60-90 days before the event
 
 International travel support for Indian researchers in all science & engineering fields
 
 *Domains*: Multiple
 
-#### [CSIR Travel Grant](https://csirhrdg.res.in/Home/Index/1/Default/775/69)
+#### [CSIR Travel Grant](https://csirhrdg.res.in/Home/Index/1/Default/2677/69)
 
-**Organization**: Council of Scientific & Industrial Research | **Amount**: ₹50,000 INR | **Deadline**: Rolling applications
+**Organization**: Council of Scientific & Industrial Research | **Amount**: Up to the full actual airfare | **Deadline**: Rolling applications
 
-Travel grants for CSIR-affiliated researchers in India
+For young Indian researchers (PhD students, research associates, resident doctors), emeritus scientists and non-regular researchers presenting at international scientific events
 
 *Domains*: Multiple
 
-#### [UGC Travel Grant Scheme](http://164.100.228.160/funding-opportunities/grants-for-conference-seminars/ugc-travel-grant-scheme)
+#### [UGC Travel Grant Scheme](https://www.indiascienceandtechnology.gov.in/funding-opportunities/grants-for-conference-seminars/ugc-travel-grant-scheme)
 
 **Organization**: University Grants Commission | **Amount**: ₹1,00,000 INR | **Deadline**: Rolling applications
 
@@ -371,7 +371,7 @@ International travel grants for Indian researchers in various fields
 
 #### [Inlaks Research and Travel Grant](https://inlaksfoundation.org/opportunities/grants/inlaks-research-and-travel-grant/)
 
-**Organization**: Inlaks Foundation | **Amount**: Up to $1,000 + $2,000/month (max 3 months) | **Deadline**: Rolling applications
+**Organization**: Inlaks Foundation | **Amount**: Travel up to $1,000 + up to $2,000/month for up to 3 months | **Deadline**: Annual (applications for the 2026 round have closed)
 
 Research and travel grants for PhD students at Indian universities in Humanities & Social Sciences
 
@@ -387,9 +387,9 @@ Travel grants for mathematicians in India
 
 #### [IEEE WIE Travel Grants](https://wie.ieee.org/grants-scholarships/travel-grants/)
 
-**Organization**: IEEE Women in Engineering | **Amount**: Varies | **Deadline**: Rolling deadlines
+**Organization**: IEEE Women in Engineering | **Amount**: Varies | **Deadline**: Monthly, about two months before the event (e.g., December 1, 2026 for February 2027 events)
 
-Travel grants for IEEE WIE members (women) attending any IEEE-sponsored conference
+Travel grants for IEEE WIE members (at least two years of continuous membership) attending IEEE conferences; one grant per 12 months
 
 *Domains*: Computer Science & AI, Engineering & Physical Sciences
 

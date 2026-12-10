@@ -31,23 +31,23 @@ Travel grants help researchers attend conferences, present work, network with co
 
 **[IEEE WIE Travel Grants](https://wie.ieee.org/grants-scholarships/travel-grants/)**
 - Amount: Varies
-- Deadline: Rolling deadlines
-- Audience: IEEE WIE members (women)
+- Deadline: Monthly, about two months before the event
+- Audience: IEEE WIE members with at least two years of continuous membership
 - Domains: Engineering, computer science
-- Description: Travel grants for women attending IEEE-sponsored conferences
+- Description: Travel grants for attending IEEE conferences; one grant per 12 months
 
 ### Asia-Pacific (India-focused)
 
 **[Microsoft Research India Travel Grants](https://cmtint.research.microsoft.com/User/Login?ReturnUrl=/TravelGrants/)**
-- Amount: Up to $2,500 USD
-- Deadline: Apply 45+ days in advance
+- Amount: Varies
+- Deadline: Apply at least 45 days before the conference
 - Audience: Students at Indian institutions
 - Domains: Computer science
 - Description: Travel grants for Indian students attending top-tier CS conferences
 
 **[Google Conference and Travel Scholarships](https://buildyourfuture.withgoogle.com/scholarships/google-travel-scholarships/)**
-- Amount: $1,000-$3,000 USD
-- Deadline: Rolling applications
+- Amount: Varies by call
+- Deadline: Periodic calls (check the scholarships portal)
 - Audience: Students in India, Africa, APAC
 - Domains: Computer science
 - Description: Travel scholarships for attending top-tier CS conferences
@@ -60,20 +60,20 @@ Travel grants help researchers attend conferences, present work, network with co
 - Description: Travel grants for attending computing science conferences
 
 **[ANRF International Travel Support (ITS)](https://anrfonline.in/ANRF/its)**
-- Amount: ₹1,50,000 INR + Registration up to ₹50,000
-- Deadline: Apply 60-90 days before event
-- Audience: Indian researchers (age <35)
+- Amount: Economy airfare, airport tax and visa fees; registration up to ₹50,000 for young scientists
+- Deadline: Apply 60-90 days before the event
+- Audience: Active researchers in India (under-35s can also get support for training programmes and schools)
 - Domains: All science & engineering
 - Description: International travel support for Indian researchers
 
-**[CSIR Travel Grant](https://csirhrdg.res.in/Home/Index/1/Default/775/69)**
-- Amount: ₹50,000 INR
+**[CSIR Travel Grant](https://csirhrdg.res.in/Home/Index/1/Default/2677/69)**
+- Amount: Up to the full actual airfare
 - Deadline: Rolling applications
-- Audience: CSIR-affiliated researchers
+- Audience: Young researchers in India (PhD students, research associates, resident doctors), emeritus scientists and non-regular researchers
 - Domains: All sciences
-- Description: Travel grants for CSIR-affiliated researchers in India
+- Description: Support for presenting at international scientific events
 
-**[UGC Travel Grant Scheme](http://164.100.228.160/funding-opportunities/grants-for-conference-seminars/ugc-travel-grant-scheme)**
+**[UGC Travel Grant Scheme](https://www.indiascienceandtechnology.gov.in/funding-opportunities/grants-for-conference-seminars/ugc-travel-grant-scheme)**
 - Amount: ₹1,00,000 INR
 - Deadline: Rolling applications
 - Audience: Faculty and researchers at Indian universities
@@ -95,8 +95,8 @@ Travel grants help researchers attend conferences, present work, network with co
 - Description: International travel grants for Indian researchers
 
 **[Inlaks Research and Travel Grant](https://inlaksfoundation.org/opportunities/grants/inlaks-research-and-travel-grant/)**
-- Amount: Up to $1,000 + $2,000/month (max 3 months)
-- Deadline: Rolling applications
+- Amount: Travel up to $1,000 + up to $2,000/month for up to 3 months
+- Deadline: Annual (applications for the 2026 round have closed)
 - Audience: PhD students at Indian universities
 - Domains: Humanities & Social Sciences
 - Description: Research and travel grants for PhD students
