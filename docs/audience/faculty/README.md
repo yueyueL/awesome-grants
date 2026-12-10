@@ -2,12 +2,13 @@
 layout: default
 title: Grants for Faculty / PI
 parent: Grants by Audience
+nav_order: 3
 permalink: /docs/audience/faculty
 ---
 
 # Grants for Faculty / PI
 
-**30 funding opportunities** for research leaders and principal investigators establishing independent research programs.
+Funding opportunities for research leaders and principal investigators establishing independent research programs.
 
 ---
 

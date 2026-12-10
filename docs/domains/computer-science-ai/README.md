@@ -8,8 +8,6 @@ permalink: /docs/domains/computer-science-ai
 
 # Computer Science & AI
 
-**51 funding opportunities**
-
 *CS, software systems, security, machine learning, artificial intelligence*
 
 ---
@@ -42,23 +40,23 @@ permalink: /docs/domains/computer-science-ai
 
 ## Grants by Type
 
-### Fellowships (29 grants)
+### Fellowships
 
 [Full list in old content - includes NSF GRFP, Marie Curie, Sloan, Packard, UKRI Future Leaders, etc.]
 
-### Research Project Grants (11 grants)
+### Research Project Grants
 
 NSF CAREER, DARPA YFA, ERC Starting/Consolidator/Advanced, DOE Early Career, Chan Zuckerberg Initiative, Simons Foundation, Horizon Europe
 
-### OSS Grants (9 grants)
+### OSS Grants
 
 Sovereign Tech Fund, NLnet, Mozilla, GitHub Sponsors, Prototype Fund, Rust Foundation, OpenSSF, Core Infrastructure, FUTO
 
-### Microgrants (4 grants)
+### Microgrants
 
 AI Grant, Emergent Ventures, Google Summer of Code, NumFOCUS
 
-### Travel Grants (11 grants)
+### Travel Grants
 
 Microsoft Research India, Google Travel Scholarships, ACM India-IARCS, IEEE WIE, and various Indian funding agencies (ANRF, CSIR, UGC, etc.)
 

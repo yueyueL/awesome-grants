@@ -8,8 +8,6 @@ permalink: /docs/types/oss-grants
 
 # OSS Grants
 
-**12 funding opportunities**
-
 *Support for open source software development, maintenance, and infrastructure.*
 
 ---

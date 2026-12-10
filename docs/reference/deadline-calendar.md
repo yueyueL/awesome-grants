@@ -253,25 +253,25 @@ If rejected:
   <div class="quick-nav-item">
     <span class="icon">🔍</span>
     <h3>Find Deadlines</h3>
-    <p><a href="./live-dashboard.md">Live Dashboard</a> - Real-time opportunities</p>
+    <p><a href="{{ '/docs/live-dashboard' | relative_url }}">Live Dashboard</a> - Real-time opportunities</p>
   </div>
 
   <div class="quick-nav-item">
     <span class="icon">📚</span>
     <h3>By Program</h3>
-    <p><a href="../organizations/README.md">By Organization</a> - Agency-specific deadlines</p>
+    <p><a href="{{ '/docs/by-organization' | relative_url }}">By Organization</a> - Agency-specific deadlines</p>
   </div>
 
   <div class="quick-nav-item">
     <span class="icon">🎯</span>
     <h3>By Career Stage</h3>
-    <p><a href="../audience/README.md">By Audience</a> - Relevant to you</p>
+    <p><a href="{{ '/docs/audience' | relative_url }}">By Audience</a> - Relevant to you</p>
   </div>
 
   <div class="quick-nav-item">
     <span class="icon">❓</span>
     <h3>Get Help</h3>
-    <p><a href="./FAQ.md">FAQ</a> - Common questions</p>
+    <p><a href="{{ '/docs/FAQ' | relative_url }}">FAQ</a> - Common questions</p>
   </div>
 </div>
 

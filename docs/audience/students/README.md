@@ -2,12 +2,13 @@
 layout: default
 title: Grants for Students / PhD
 parent: Grants by Audience
+nav_order: 1
 permalink: /docs/audience/students
 ---
 
 # Grants for Students / PhD
 
-**31 funding opportunities** for PhD students, undergraduate researchers, and young scholars.
+Funding opportunities for PhD students, undergraduate researchers, and young scholars.
 
 ---
 

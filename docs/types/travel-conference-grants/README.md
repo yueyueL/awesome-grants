@@ -8,8 +8,6 @@ permalink: /docs/types/travel-conference-grants
 
 # Travel & Conference Grants
 
-**11 funding opportunities**
-
 *Support for attending conferences, workshops, research visits, and collaborative meetings.*
 
 ---

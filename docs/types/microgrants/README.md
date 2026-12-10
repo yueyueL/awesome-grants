@@ -8,8 +8,6 @@ permalink: /docs/types/microgrants
 
 # Microgrants
 
-**11 funding opportunities**
-
 *Smaller awards (typically <$50,000) for early-stage projects, experiments, and individual builders.*
 
 ---

@@ -8,8 +8,6 @@ permalink: /docs/types/fellowships
 
 # Fellowships
 
-**29 funding opportunities**
-
 *Individual awards providing salary and research support for researchers at various career stages.*
 
 ---

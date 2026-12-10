@@ -7,7 +7,7 @@ nav_order: 1
 
 # Global Grants
 
-**33 funding opportunities open to all nationalities**
+**Funding opportunities open to all nationalities**
 
 Grants in this section are available to researchers and builders worldwide, regardless of nationality or location.
 

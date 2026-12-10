@@ -142,7 +142,7 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 - [Thiel Fellowship](https://thielfellowship.org/) - $100,000 over 2 years to pursue ideas outside traditional education
 - [1517 Fund](https://www.1517fund.com/) - Equity investment for young founders
 
-[📚 See all 31 grants for Students/PhD in our wiki →](./docs/audience/students/README.md)
+[📚 See all grants for Students/PhD →](./docs/audience/students/README.md)
 
 ---
 
@@ -169,7 +169,7 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 - [Leverhulme Early Career Fellowships](https://www.leverhulme.ac.uk/early-career-fellowships) - ~£56K first year for 3 years (UK)
 - [Wellcome Career Development Awards](https://wellcome.org/grant-funding/schemes/wellcome-career-development-awards) - £250,000-£1,500,000 over 5-8 years (UK, biomedical)
 
-[📚 See all 27 grants for Postdocs/ECRs in our wiki →](./docs/audience/postdocs/README.md)
+[📚 See all grants for Postdocs/ECRs →](./docs/audience/postdocs/README.md)
 
 ---
 
@@ -200,7 +200,7 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 - [ARC Discovery Projects](https://www.arc.gov.au/funding-research/discovery-linkage/discovery-program/discovery-projects) - $30,000-$500,000/year for up to 5 years (Australia)
 - [Horizon Europe Research & Innovation](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en) - €3-10 million typical (EU, collaborative projects)
 
-[📚 See all 30 grants for Faculty/PI in our wiki →](./docs/audience/faculty/README.md)
+[📚 See all grants for Faculty/PI →](./docs/audience/faculty/README.md)
 
 ---
 
@@ -228,7 +228,7 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 - [Rust Foundation Grants](https://foundation.rust-lang.org/grants/) - Support for Rust ecosystem (Global)
 - [Google Season of Docs](https://developers.google.com/season-of-docs) - Project-based funding for documentation (Global)
 
-[📚 See all 14 grants for OSS Maintainers in our wiki →](./docs/audience/oss/README.md)
+[📚 See all grants for OSS Maintainers →](./docs/audience/oss/README.md)
 
 ---
 
@@ -252,7 +252,7 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 - [FUTO Grants](https://futo.org/) - Support for people-controlled technology (Global)
 - [Gates Grand Challenges - AI Use](https://gcgh.grandchallenges.org/) - Up to $100,000 for 3-month projects (LMIC priority)
 
-[📚 See all 13 grants for Indie Builders in our wiki →](./docs/audience/indie/README.md)
+[📚 See all grants for Indie Builders →](./docs/audience/indie/README.md)
 
 ---
 
@@ -270,7 +270,7 @@ Support for underrepresented researchers across all career stages - from high sc
 - [SWE Scholarships](https://swe.org/scholarships/) - $1,000-$15,000 (300+ awards annually)
 - [Schlumberger Faculty for the Future](https://www.fftf.slb.com/) - Full funding (770+ women from 84 countries)
 
-[📚 See all 15+ grants for Women in STEM →](./docs/diversity-inclusion/women-in-stem/README.md)
+[📚 See all grants for Women in STEM →](./docs/diversity-inclusion/women-in-stem/README.md)
 
 ### LGBTQ+ Researchers
 
@@ -329,7 +329,7 @@ Support for underrepresented researchers across all career stages - from high sc
 - Mozilla Grants ($10,000-$50,000)
 - Emergent Ventures ($1,000-$100,000)
 
-[📚 See all 33 global grants →](./docs/regions/global/README.md)
+[📚 See all global grants →](./docs/regions/global/README.md)
 
 ### United States
 
@@ -352,7 +352,7 @@ Support for underrepresented researchers across all career stages - from high sc
 - [HHMI Investigators](https://www.hhmi.org/programs/investigators)
 - [Simons Foundation Investigator Awards](https://www.simonsfoundation.org/funding-opportunities/)
 
-[📚 See all 15 US-specific grants →](./docs/regions/us/README.md)
+[📚 See all US grants →](./docs/regions/us/README.md)
 
 ### Canada
 
@@ -378,7 +378,7 @@ Support for underrepresented researchers across all career stages - from high sc
 - [Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship) - €2,670-€3,170/month
 - [Prototype Fund](https://prototypefund.de/en/) - €47,500 over 6 months
 
-[📚 See all 9 European grants →](./docs/regions/eu/README.md)
+[📚 See all European grants →](./docs/regions/eu/README.md)
 
 ### United Kingdom
 
@@ -389,7 +389,7 @@ Support for underrepresented researchers across all career stages - from high sc
 - [Leverhulme Trust Research Fellowships](https://www.leverhulme.ac.uk/research-fellowships) - Salary + £6,000 research
 - [EPSRC New Investigator Awards](https://www.ukri.org/councils/epsrc/guidance-for-applicants/types-of-funding-we-offer/) - Up to £250,000
 
-[📚 See all 7 UK grants →](./docs/regions/uk/README.md)
+[📚 See all UK grants →](./docs/regions/uk/README.md)
 
 ### Asia-Pacific
 
@@ -406,13 +406,13 @@ Support for underrepresented researchers across all career stages - from high sc
 **Japan**
 - [JSPS Postdoctoral Fellowship](https://www.jsps.go.jp/english/e-fellow/) - ¥362,000/month + research allowance
 
-[📚 See all 6 Asia-Pacific grants →](./docs/regions/asia-pacific/README.md)
+[📚 See all Asia-Pacific grants →](./docs/regions/asia-pacific/README.md)
 
 ---
 
 ## By Type
 
-### Fellowships (29 grants)
+### Fellowships
 Individual awards providing salary and research support
 - Graduate/PhD fellowships
 - Postdoctoral fellowships
@@ -421,7 +421,7 @@ Individual awards providing salary and research support
 
 [📚 View all fellowships →](./docs/types/README.md#fellowships)
 
-### Research Project Grants (14 grants)
+### Research Project Grants
 Funding for specific research projects and teams
 - Early career awards (NSF CAREER, ERC Starting)
 - Standard research grants (NIH R01)
@@ -429,7 +429,7 @@ Funding for specific research projects and teams
 
 [📚 View all research grants →](./docs/types/README.md#research-project-grants)
 
-### OSS Grants (12 grants)
+### OSS Grants
 Support for open source software
 - Infrastructure funding (Sovereign Tech Fund)
 - Development grants (NLnet, Mozilla)
@@ -438,7 +438,7 @@ Support for open source software
 
 [📚 View all OSS grants →](./docs/types/README.md#oss-grants)
 
-### Microgrants (11 grants)
+### Microgrants
 Smaller awards (<$50,000) for early-stage projects
 - Emergent Ventures ($1,000-$50,000)
 - Awesome Foundation ($1,000)
@@ -447,7 +447,7 @@ Smaller awards (<$50,000) for early-stage projects
 
 [📚 View all microgrants →](./docs/types/README.md#microgrants)
 
-### Travel & Conference Grants (11 grants)
+### Travel & Conference Grants
 Support for attending conferences and research visits
 - Microsoft Research India Travel Grants
 - Google Conference and Travel Scholarships
@@ -467,7 +467,7 @@ Support for attending conferences and research visits
 
 ## By Domain
 
-### Computer Science & AI (51 grants)
+### Computer Science & AI
 CS, software systems, security, ML/AI
 - Major programs: NSF, ERC, DARPA YFA, Sloan
 - OSS-specific: Sovereign Tech Fund, NLnet, Mozilla
@@ -475,7 +475,7 @@ CS, software systems, security, ML/AI
 
 [📚 View all CS & AI grants →](./docs/domains/README.md#computer-science--ai)
 
-### Life Sciences & Biomedicine (35 grants)
+### Life Sciences & Biomedicine
 Biology, medicine, neuroscience, health
 - Major programs: NIH (R01, F31, K99/R00), ERC, Wellcome
 - Prestigious: HHMI, Pew Scholars
@@ -483,21 +483,21 @@ Biology, medicine, neuroscience, health
 
 [📚 View all life sciences grants →](./docs/domains/README.md#life-sciences--biomedicine)
 
-### Engineering & Physical Sciences (29 grants)
+### Engineering & Physical Sciences
 EE, mechanical, materials, physics, chemistry
 - Major programs: NSF, DOE, ERC
 - Foundations: Sloan, Packard, Simons
 
 [📚 View all engineering grants →](./docs/domains/README.md#engineering--physical-sciences)
 
-### Data & Math (20 grants)
+### Data & Math
 Statistics, data science, applied math
 - Major programs: NSF, ERC, Simons Foundation
 - Postdocs: Schmidt Sciences, Marie Curie
 
 [📚 View all data & math grants →](./docs/domains/data-math/README.md)
 
-### Open Tech / OSS / Internet (19 grants)
+### Open Tech / OSS / Internet
 Open source, web, digital rights, infrastructure
 - Infrastructure: Sovereign Tech Fund, OpenSSF
 - Development: NLnet, Prototype Fund, Mozilla
@@ -505,7 +505,7 @@ Open source, web, digital rights, infrastructure
 
 [📚 View all open tech grants →](./docs/domains/open-tech-oss/README.md)
 
-### Social Sciences & Policy (19 grants)
+### Social Sciences & Policy
 Economics, sociology, political science, law, policy
 - US: NSF, NEH
 - EU: ERC, Marie Curie, Horizon Europe
@@ -513,14 +513,14 @@ Economics, sociology, political science, law, policy
 
 [📚 View all social sciences grants →](./docs/domains/social-sciences/README.md)
 
-### Environment & Earth (18 grants)
+### Environment & Earth
 Climate, ecology, earth/planetary science
 - Major programs: NSF, DOE, ERC
 - International: Marie Curie, Schmidt Sciences
 
 [📚 View all environment grants →](./docs/domains/environment-earth/README.md)
 
-### Humanities & Arts (14 grants)
+### Humanities & Arts
 History, philosophy, languages, arts, digital humanities
 - US: NEH
 - UK: British Academy, Leverhulme
@@ -532,7 +532,7 @@ History, philosophy, languages, arts, digital humanities
 
 ## 📋 Complete Grants Directory
 
-A hand-picked directory from our 182-grant curated dataset, organized by funding organization. Each grant links directly to the official application page.
+A hand-picked directory from our curated dataset, organized by funding organization. Each grant links directly to the official application page.
 
 ### 🇺🇸 US Federal Agencies
 

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Grants by Region
-nav_order: 4
+nav_order: 5
 has_children: true
 permalink: /docs/regions
 ---
@@ -12,15 +12,15 @@ Find grants available in your geographic location.
 
 ## 🌍 Browse by Region
 
-| Region | Grants | Quick Links |
-|--------|--------|-------------|
-| **[🌐 Global](./global/README.md)** | 33 grants | Open to all nationalities |
-| **[🇺🇸 United States](./us/README.md)** | 15 grants | Federal agencies & US foundations |
-| **[🇨🇦 Canada](./canada/README.md)** | - | Federal funding programs |
-| **[🇪🇺 Europe / EU](./eu/README.md)** | 9 grants | ERC, Marie Curie, Horizon Europe |
-| **[🇬🇧 United Kingdom](./uk/README.md)** | 7 grants | UKRI, Wellcome, Royal Society |
-| **[🇦🇺 Australia](./australia/README.md)** | - | ARC, NHMRC programs |
-| **[🌏 Asia-Pacific](./asia-pacific/README.md)** | 6 grants | Singapore, Japan, regional programs |
+| Region | What you'll find |
+|--------|------------------|
+| **[🌐 Global](./global/README.md)** | Open to all nationalities |
+| **[🇺🇸 United States](./us/README.md)** | Federal agencies & US foundations |
+| **[🇨🇦 Canada](./canada/README.md)** | Federal funding programs |
+| **[🇪🇺 Europe / EU](./eu/README.md)** | ERC, Marie Curie, Horizon Europe |
+| **[🇬🇧 United Kingdom](./uk/README.md)** | UKRI, Wellcome, Royal Society |
+| **[🇦🇺 Australia](./australia/README.md)** | ARC, NHMRC programs |
+| **[🌏 Asia-Pacific](./asia-pacific/README.md)** | Singapore, Japan, regional programs |
 
 ## Quick Navigation
 

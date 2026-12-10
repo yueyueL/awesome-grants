@@ -8,8 +8,6 @@ permalink: /docs/domains/data-math
 
 # Data & Math
 
-**20 funding opportunities**
-
 *Statistics, data science, applied mathematics, theoretical computer science*
 
 ---

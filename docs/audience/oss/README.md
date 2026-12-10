@@ -2,12 +2,13 @@
 layout: default
 title: Grants for OSS Maintainers
 parent: Grants by Audience
+nav_order: 4
 permalink: /docs/audience/oss
 ---
 
 # Grants for OSS Maintainers
 
-**14 funding opportunities** for open source software maintainers and infrastructure projects.
+Funding opportunities for open source software maintainers and infrastructure projects.
 
 ---
 

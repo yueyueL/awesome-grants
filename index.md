@@ -10,7 +10,7 @@ permalink: /
 # 🎓 Awesome Grants
 {: .no_toc }
 
-Find fellowships, research grants, and free compute — 252+ verified funding opportunities for researchers, open-source maintainers, and builders.
+Find fellowships, research grants, and free compute: 180+ hand-picked funding opportunities for researchers, open-source maintainers, and builders, each linked to its official page.
 {: .ag-hero-lede }
 
 <div class="ag-hero-actions">
@@ -24,20 +24,20 @@ Find fellowships, research grants, and free compute — 252+ verified funding op
 
 <div class="stats-grid">
   <div class="stat-card">
-    <div class="stat-value">252+</div>
-    <div class="stat-label">Opportunities</div>
-  </div>
-  <div class="stat-card">
-    <div class="stat-value">182</div>
+    <div class="stat-value">180+</div>
     <div class="stat-label">Curated grants</div>
   </div>
   <div class="stat-card">
-    <div class="stat-value">50+</div>
-    <div class="stat-label">Organizations</div>
+    <div class="stat-value">130+</div>
+    <div class="stat-label">Funders</div>
   </div>
   <div class="stat-card">
     <div class="stat-value">100+</div>
-    <div class="stat-label">AI programs</div>
+    <div class="stat-label">AI &amp; compute programs</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-value">Free</div>
+    <div class="stat-label">Open data (CC0)</div>
   </div>
 </div>
 
@@ -109,7 +109,7 @@ Pick the door that sounds like you — each path shows only the grants you can a
   <a class="ag-card ag-card--amber" href="{{ '/docs/by-organization' | relative_url }}">
     <span class="ag-card-icon">🏢</span>
     <span class="ag-card-title">By organization</span>
-    <span class="ag-card-desc">NSF, NIH, ERC, Wellcome, foundations, and 50+ more funders.</span>
+    <span class="ag-card-desc">Every curated grant grouped by funder, A–Z, from NSF and ERC to NLnet.</span>
     <span class="ag-card-go">Browse →</span>
   </a>
   <a class="ag-card ag-card--rose" href="{{ '/docs/diversity-inclusion' | relative_url }}">
@@ -135,7 +135,7 @@ Prefer a classic wiki index? Try the [Wiki Home](./docs/Home.md) — and the [Se
 - [**NLnet Foundation Open Call**](https://nlnet.nl/propose/) — open-source and open-internet projects <span class="ag-pill">Every ~2 months</span>
 - [**Google PhD Fellowship**](https://research.google/programs-and-events/phd-fellowship/) — funding plus a Google research mentor <span class="ag-pill">Annual</span>
 
-[Search all 252+ grants →](./docs/search/README.md) or [browse by organization](./docs/organizations/README.md).
+[Search all grants →](./docs/search/README.md) or [browse by organization](./docs/organizations/README.md).
 
 ## 📚 New to grants?
 
@@ -168,7 +168,7 @@ Prefer a classic wiki index? Try the [Wiki Home](./docs/Home.md) — and the [Se
 
 ## 🔄 How this list stays fresh
 
-Every entry is hand-curated, and a weekly automated refresh pulls in live opportunities so you're never chasing an expired deadline. See what just landed on the [Live Dashboard](./docs/reference/live-dashboard.md).
+Entries are hand-picked and link to the funder's official page. A weekly job also collects newly posted US research funding notices for the [Live Dashboard](./docs/reference/live-dashboard.md). Deadlines and amounts change, so always check the official page before you apply.
 
 ## 🤝 Contributing
 
@@ -176,8 +176,8 @@ Spotted a missing grant? It takes two minutes to add — just [suggest a grant](
 
 <div class="ag-cta">
   <h2>Ready to find your funding? 🚀</h2>
-  <p>Search 252+ grants from 50+ organizations worldwide and find the one that fits you.</p>
-  <a class="ag-btn ag-btn-primary" href="{{ '/docs/search' | relative_url }}">Search 252+ grants →</a>
+  <p>Search 180+ grants from 130+ funders worldwide and find the one that fits you.</p>
+  <a class="ag-btn ag-btn-primary" href="{{ '/docs/search' | relative_url }}">Search all grants →</a>
 </div>
 
 Licensed under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Grant details change — always verify details on official grant pages before applying.

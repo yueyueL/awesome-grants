@@ -7,7 +7,7 @@ nav_order: 4
 
 # European Union / Horizon Grants
 
-**9 funding opportunities for European researchers**
+**Funding opportunities for European researchers**
 
 ERC grants, Marie Curie Fellowships, Horizon Europe, and national programs.
 

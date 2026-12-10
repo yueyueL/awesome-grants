@@ -32,8 +32,7 @@ nav_sort: case_insensitive
 #   "🐙 GitHub":
 #     - "https://github.com/yueyuel/awesome-grants"
 
-# Footer content
-footer_content: "Copyright &copy; 2024 Awesome Grants. Distributed under the <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0 Universal</a> license. • <a href=\"https://github.com/yueyueL/awesome-grants/blob/main/CONTRIBUTING.md\">Contribute</a>"
+# Footer content lives in _includes/footer_custom.html
 
 # Back to top link
 back_to_top: true
@@ -42,8 +41,8 @@ back_to_top_text: "Back to top"
 # Heading anchor links
 heading_anchors: true
 
-# Edit page on GitHub
-gh_edit_link: true
+# Edit page on GitHub (off: the footer's contribution box already links to the editor)
+gh_edit_link: false
 gh_edit_link_text: "✏️ Edit this page"
 gh_edit_repository: "https://github.com/yueyueL/awesome-grants"
 gh_edit_branch: "main"

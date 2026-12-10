@@ -8,8 +8,6 @@ permalink: /docs/domains/open-tech-oss
 
 # Open Tech / OSS / Internet
 
-**19 funding opportunities**
-
 *Open source software, web technologies, digital rights, internet infrastructure*
 
 ---

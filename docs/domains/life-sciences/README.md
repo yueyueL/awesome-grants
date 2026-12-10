@@ -8,8 +8,6 @@ permalink: /docs/domains/life-sciences
 
 # Life Sciences & Biomedicine
 
-**35 funding opportunities**
-
 *Biology, medicine, neuroscience, health sciences*
 
 ---

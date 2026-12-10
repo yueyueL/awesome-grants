@@ -2,12 +2,13 @@
 layout: default
 title: Grants for Indie Builders / Microgrants
 parent: Grants by Audience
+nav_order: 5
 permalink: /docs/audience/indie
 ---
 
 # Grants for Indie Builders / Microgrants
 
-**13 funding opportunities** for individual builders, founders, and small-scale projects.
+Funding opportunities for individual builders, founders, and small-scale projects.
 
 ---
 

@@ -8,8 +8,6 @@ permalink: /docs/types/research-project-grants
 
 # Research Project Grants
 
-**14 funding opportunities**
-
 *Funding for specific research projects, often supporting teams, equipment, and multi-year investigations.*
 
 ---

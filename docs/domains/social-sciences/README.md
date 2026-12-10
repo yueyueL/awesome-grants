@@ -8,8 +8,6 @@ permalink: /docs/domains/social-sciences
 
 # Social Sciences & Policy
 
-**19 funding opportunities**
-
 *Economics, sociology, political science, law, public policy*
 
 ---

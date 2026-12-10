@@ -7,7 +7,7 @@ nav_order: 5
 
 # United Kingdom Grants
 
-**7 funding opportunities for UK-based researchers**
+**Funding opportunities for UK-based researchers**
 
 UKRI, Wellcome Trust, Royal Society, and other major UK funding bodies.
 

@@ -8,8 +8,6 @@ permalink: /docs/domains/engineering-physical-sciences
 
 # Engineering & Physical Sciences
 
-**29 funding opportunities**
-
 *Electrical engineering, mechanical, materials science, physics, chemistry*
 
 ---

@@ -7,7 +7,7 @@ nav_order: 7
 
 # Asia-Pacific Grants
 
-**6 funding opportunities for Asia-Pacific researchers**
+**Funding opportunities for Asia-Pacific researchers**
 
 Grants from Singapore, Australia, Japan, and other regional programs.
 

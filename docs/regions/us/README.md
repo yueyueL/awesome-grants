@@ -7,7 +7,7 @@ nav_order: 2
 
 # United States Grants
 
-**15 funding opportunities for US-based researchers**
+**Funding opportunities for US-based researchers**
 
 Federal funding agencies and major US foundations supporting research and innovation.
 

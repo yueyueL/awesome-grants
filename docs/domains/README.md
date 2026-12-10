@@ -51,7 +51,7 @@ Browse grants by research area and academic discipline.
 - **Ecosystem**: Python, Rust, NumFOCUS foundations
 
 ### Data & Math
-20+ opportunities spanning statistics, data science, applied mathematics, and theoretical computer science. Top programs include NSF (GRFP, CAREER), the Simons Foundation (Investigator awards), and ERC grants, alongside the Sloan Fellowship and NumFOCUS Small Development Grants.
+Opportunities spanning statistics, data science, applied mathematics, and theoretical computer science. Top programs include NSF (GRFP, CAREER), the Simons Foundation (Investigator awards), and ERC grants, alongside the Sloan Fellowship and NumFOCUS Small Development Grants.
 
 [View all Data & Math grants →](./data-math/README.md)
 

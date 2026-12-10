@@ -2,12 +2,13 @@
 layout: default
 title: Grants for Postdocs / ECRs
 parent: Grants by Audience
+nav_order: 2
 permalink: /docs/audience/postdocs
 ---
 
 # Grants for Postdocs / Early Career Researchers (ECRs)
 
-**27 funding opportunities** for postdoctoral researchers and early career researchers building independent careers.
+Funding opportunities for postdoctoral researchers and early career researchers building independent careers.
 
 ---
 
