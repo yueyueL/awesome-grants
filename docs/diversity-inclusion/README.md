@@ -14,14 +14,14 @@ Comprehensive funding opportunities for underrepresented researchers in STEM and
 
 ## 🌈 Browse by Identity & Background
 
-| Category | Programs | Description | Link |
-|----------|----------|-------------|------|
-| **[👩‍🔬 Women in STEM](./women-in-stem/README.md)** | 15+ grants | Fellowships, research grants, and career development for women at all stages | [View](./women-in-stem/README.md) |
-| **[🏳️‍🌈 LGBTQ+ Researchers](./lgbtq/README.md)** | 10+ grants | STEM-specific and field-agnostic support for LGBTQ+ students and researchers | [View](./lgbtq/README.md) |
-| **[♿ Researchers with Disabilities](./disability/README.md)** | 10+ programs | Direct scholarships, federal supplements, and accommodation funding | [View](./disability/README.md) |
-| **[📚 First-Gen & Low-Income](./first-gen/README.md)** | 8+ grants | Support for first-generation scholars and intersectional funding | [View](./first-gen/README.md) |
-| **[🏛️ Institutional Programs](./institutional/README.md)** | Major initiatives | Strategic guide to university programs (CBL, MUREP, NSF BPE) | [View](./institutional/README.md) |
-| **[🌍 International D&I Programs](./international/README.md)** | Select programs | Non-US opportunities (UK, EU, Global South) | [View](./international/README.md) |
+| Category | Description | Link |
+|----------|-------------|------|
+| **[👩‍🔬 Women in STEM](./women-in-stem/README.md)** | Fellowships, research grants, and career development for women at all stages | [View](./women-in-stem/README.md) |
+| **[🏳️‍🌈 LGBTQ+ Researchers](./lgbtq/README.md)** | STEM-specific and field-agnostic support for LGBTQ+ students and researchers | [View](./lgbtq/README.md) |
+| **[♿ Researchers with Disabilities](./disability/README.md)** | Direct scholarships, federal supplements, and accommodation funding | [View](./disability/README.md) |
+| **[📚 First-Gen & Low-Income](./first-gen/README.md)** | Support for first-generation scholars and intersectional funding | [View](./first-gen/README.md) |
+| **[🏛️ Institutional Programs](./institutional/README.md)** | Strategic guide to university programs (CBL, MUREP, NSF BPE) | [View](./institutional/README.md) |
+| **[🌍 International D&I Programs](./international/README.md)** | Non-US opportunities (UK, EU, Global South) | [View](./international/README.md) |
 
 ---
 

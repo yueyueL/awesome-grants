@@ -53,7 +53,7 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 - [Marie Skłodowska-Curie Individual Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) - €5,000/month + mobility (EU/Global)
 - [Vanier Canada Graduate Scholarships](https://vanier.gc.ca/en/home-accueil.html) - CAD $50,000/year for 3 years (Canada)
 
-**Industry PhD Fellowships (60+ programs)** [📚 See full list →](./docs/types/industry-phd-fellowships/README.md)
+**Industry PhD Fellowships** [📚 See full list →](./docs/types/industry-phd-fellowships/README.md)
 
 *Technology & AI Companies (7 programs)*
 - [Google PhD Fellowship](https://research.google/programs-and-events/phd-fellowship/) - $85,000/year for 2 years (Global, nomination-based)

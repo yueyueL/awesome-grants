@@ -128,7 +128,7 @@ These grants accept applications year-round or have multiple submission windows:
 ### Government Grants
 
 **[Grants.gov Search](https://www.grants.gov/search-grants)**
-- 70+ opportunities with various deadlines
+- Every open US federal funding opportunity, with rolling and fixed deadlines
 - Check [Live Dashboard](./live-dashboard.md) for current listings
 
 ### Foundation Grants
