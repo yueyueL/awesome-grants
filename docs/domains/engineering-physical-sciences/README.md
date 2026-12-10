@@ -28,7 +28,6 @@ permalink: /docs/domains/engineering-physical-sciences
 
 ### Asia-Pacific
 - NRF Fellowship (Singapore)
-- A*STAR Investigatorship
 - ARC (Australia)
 - JSPS (Japan)
 

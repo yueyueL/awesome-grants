@@ -66,23 +66,23 @@ Research project grants support specific research questions and programs. Unlike
 
 ### Europe
 
-**[ERC Starting Grant](https://erc.europa.eu/funding/starting-grants)**
+**[ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant)**
 - Amount: €1.5 million over 5 years
 - Deadline: Typically October
-- Audience: Researchers 2-7 years post-PhD
+- Audience: Researchers up to 10 years post-PhD
 - Domains: All fields
 - Description: For researchers with promising scientific track record
 
-**[ERC Consolidator Grant](https://erc.europa.eu/funding/consolidator-grants)**
+**[ERC Consolidator Grant](https://erc.europa.eu/apply-grant/consolidator-grant)**
 - Amount: €2 million over 5 years
-- Deadline: Typically January
-- Audience: Researchers 7-12 years post-PhD
+- Deadline: Typically January (the 2027 call closes January 12, 2027)
+- Audience: Researchers 5-15 years post-PhD
 - Domains: All fields
 - Description: For researchers to consolidate their teams
 
-**[ERC Advanced Grant](https://erc.europa.eu/funding/advanced-grants)**
+**[ERC Advanced Grant](https://erc.europa.eu/apply-grant/advanced-grant)**
 - Amount: €2.5 million over 5 years
-- Deadline: Typically May
+- Deadline: Late August (the 2027 call opens May 27 and closes August 26, 2027)
 - Audience: Established research leaders
 - Domains: All fields
 - Description: For established research leaders with significant track record
@@ -96,21 +96,14 @@ Research project grants support specific research questions and programs. Unlike
 
 ### United Kingdom
 
-**[EPSRC New Investigator Awards](https://www.ukri.org/councils/epsrc/guidance-for-applicants/types-of-funding-we-offer/)**
-- Amount: Up to £250,000
-- Deadline: Rolling
+**[EPSRC New Investigator Awards](https://www.ukri.org/opportunity/epsrc-new-investigator-award-applicant-led-mode/)**
+- Amount: No upper limit (EPSRC funds 80% FEC)
+- Deadline: Rolling (open, no closing date)
 - Audience: Early-career PIs
 - Domains: Engineering and physical sciences
 - Description: For early career principal investigators
 
 ### Asia-Pacific
-
-**[A*STAR Investigatorship (Singapore)](https://www.a-star.edu.sg/aei)**
-- Amount: Up to S$3 million over 5 years
-- Deadline: Typically twice a year
-- Audience: Outstanding scientists
-- Domains: Science and engineering
-- Description: For outstanding scientists to establish independent research programs
 
 ### Global/Private Foundations
 
@@ -138,7 +131,6 @@ Research project grants support specific research questions and programs. Unlike
 - DOE Early Career
 - DARPA YFA
 - EPSRC New Investigator
-- A*STAR Investigatorship
 
 ### Mid-Career (7-15 years post-PhD)
 - ERC Consolidator Grant

@@ -51,35 +51,29 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 **Graduate Fellowships**
 - [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/initiatives/grfp) - $37,000/year stipend + $16,000 cost of education allowance (US)
 - [NIH F31 Predoctoral Fellowship](https://grants.nih.gov/funding/activity-codes/F31) - NRSA predoctoral stipend + tuition and fees allowance; due April 8, August 8 and December 8 (US)
-- [Marie Skłodowska-Curie Individual Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) - €5,000/month + mobility (EU/Global)
-- [Vanier Canada Graduate Scholarships](https://vanier.gc.ca/en/home-accueil.html) - CAD $50,000/year for 3 years (Canada)
+- [Canada Graduate Research Scholarship – Doctoral (CGRS D)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program) - CAD $40,000/year for 3 years (Canada; replaced Vanier)
 
 **Industry PhD Fellowships** [📚 See full list →](./docs/types/industry-phd-fellowships/README.md)
 
-*Technology & AI Companies (7 programs)*
+*Technology & AI Companies*
 - [Google PhD Fellowship](https://research.google/programs-and-events/phd-fellowship/) - $85,000/year for up to 2 years in the US and Canada; amounts differ by region (university nomination only)
-- [Intel PhD Fellowship](https://www.intel.com/content/www/us/en/research/intel-research.html) - Full tuition + fees + stipend + equipment/travel (U.S. only, 26 annually)
 - [ByteDance Scholarship](https://scholarship.bytedance.com/) - RMB 100,000 (~$13,800) + mentorship (Greater China & Singapore)
 - [Cohere Research Scholars](https://cohere.com/research/scholars) - 8 months full-time, industry salary (Remote-first, global)
 - [NVIDIA Graduate Fellowship](https://research.nvidia.com/graduate-fellowships) - Up to $60,000 per award plus a required summer internship (Global)
 
-*Quantitative Finance & Trading (8 programs)*
+*Quantitative Finance & Trading*
 - [Two Sigma PhD Fellowship](https://www.twosigma.com/graduate-students/phd-fellowships/) - Up to $75,000/year for 2 years plus a $10,000 award (U.S., direct application)
 - [Jane Street Graduate Research Fellowship](https://www.janestreet.com/join-jane-street/programs-and-events/graduate-research-fellowship/) - Full tuition + $45,000 stipend (US/Canada/UK/EU/AU/NZ)
 - [Citadel GQS PhD Fellowship](https://www.citadel.com/careers/students/gqs-phd-fellowship/) - Up to $100,000 (U.S. only, 3 tracks)
 - [Jump Trading PhD Fellowship](https://www.jumptrading.com/fellowship-program) - Full tuition + ~$50,000 stipend (U.S., 6 tracks)
-- [J.P. Morgan AI Research Fellowship](https://www.jpmorgan.com/technology/artificial-intelligence) - Varies + internship (Global, invitation-only)
 - [BlackRock Applied Research Award](https://www.blackrock.com/corporate/applied-research-award) - $7,500 winner (PhD candidates on job market)
-- [Goldman Sachs PhD Fellowship](https://www.goldmansachs.com/) - 6-12 month salary (Career transition program)
 - [DRW Graduate Fellowship](https://epic.uchicago.edu/drw-fellows/) - 10-week summer stipend (UChicago, energy/economics)
 
-*Semiconductors (4 programs)*
+*Semiconductors*
 - [Semiconductor Research Corporation (SRC)](https://www.src.org/student-center/fellowship/) - Full tuition + stipend + $2,000 advisor gift (U.S., ~35/year)
-- [Broadcom Foundation Fellowship](https://engineering.uci.edu/broadcom-foundation) - $25,000/year (UCI & UCLA, 20 total annually)
 - [Texas Instruments Fellowship](https://txace.utdallas.edu/) - ~$70,000/year for 4 years (UT Dallas only)
-- [AMD Graduate Research Fellowship](https://www.ece.ucf.edu/industry-sponsored-scholarships/amd-graduate-research-fellowship/) - Full tuition + stipend (UCF only)
 
-*Pharmaceuticals & Biotech (6 programs)*
+*Pharmaceuticals & Biotech*
 - [Biogen Worldwide Medical Fellowship](https://www.biogen.com/careers/students-and-graduates/phd-fellowship.html) - 2-year salary (U.S., postdoc-level)
 - [GSK Graduate Fellowship](https://science.psu.edu/future-students/graduate-students/gsk-graduate-fellowship) - $31,000 + tuition (Penn State)
 - [Oxford-GSK Doctoral Training](https://www.ox.ac.uk/admissions/graduate/courses/dphil-biomedical-and-clinical-sciences) - Full PhD funding (Oxford, MD required)
@@ -87,36 +81,32 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 - [J&J Innovative Medicine PhD](https://innovativemedicine.jnj.com/belgium/careers/phd-and-postdoc-students) - Varies (Belgium, Flemish universities)
 - [GSK-Northeastern Collaborative PhD](https://phd.northeastern.edu/gsk-northeastern-phd/) - 3-5 years (GSK employees only)
 
-*Defense & Aerospace (5 programs)*
+*Defense & Aerospace*
 - [NDSEG Fellowship](https://ndseg.sysplus.com/) - Full tuition + $43,200/year + $5,000 travel (U.S. citizens, 100-150/year, 10% acceptance)
 - [SMART Scholarship](https://www.smartscholarship.org/) - Full tuition + $30-46K/year + internships (U.S., **requires DoD service commitment**)
 - [Northrop Grumman Fellowship](https://eng.umd.edu/) - Tuition + stipend + internships (U Maryland, U.S. citizenship)
 - [BMW ProMotion PhD](https://www.bmwgroup.jobs/phd) - 36-month stipend (Germany & U.S., rolling)
 - [Mercedes-Benz Doctorate Partnership](https://group.mercedes-benz.com/careers/graduates/promotion/) - 2-3 year salary (Germany, rolling)
 
-*Energy Companies (5 programs)*
+*Energy Companies*
 - [Schlumberger Faculty for the Future](https://www.facultyforthefuture.net/) - Full PhD funding (Women from 95 developing countries, **must return home**)
 - [Chevron Energy Graduate Fellows](https://www.uh.edu/energy/opportunities/graduate-energy-fellow.php) - $12,000/year (U Houston, 8 awards)
 - [Ken Kennedy Institute Fellowships](https://kenkennedy.rice.edu/fellowship-program) - $5-12K/year (Rice, Shell/BP/Exxon/SLB sponsors)
-- [ExxonMobil LOFT Fellowship](https://hispanicheritage.org/programs/workforce-development/exxonmobil-loft-fellowship-program/) - $1,000 + mentorship (Hispanic students, U.S.)
 - [Chevron Fellows (Texas A&M)](https://energy.tamu.edu/research/fellowships/chevron-energy-graduate-fellows/) - Varies (Texas A&M, 10 fellows)
 
-*Telecommunications (3 programs)*
+*Telecommunications*
 - [AT&T Labs Fellowship (ALFP)](https://www.uml.edu/research/cact/activities-news/atandt-labs-fellowship-update.aspx) - ~$72,900 over 3 years (Women & URM only, 5/year, 12% acceptance)
-- [Nokia Bell Labs Scholarship](https://research.rutgers.edu/nokia-bell-labs-scholarship) - $10,000 (Rutgers & select universities)
 - [Ericsson Research Foundation](https://www.ericsson.com/en/about-us/ericsson-research-foundation) - Up to SEK 200K (~$19K) (Swedish universities)
 
-*Materials Science & Chemicals (5 programs)*
-- [BASF PhD Leadership Development](https://careerhub.students.duke.edu/basf-phd-leadership) - 2-year salary, 3 rotations (U.S., permanent work auth required)
+*Materials Science & Chemicals*
 - [3M Fellowship Programs](https://grad.umn.edu/3m-science-technology-graduate-fellowship) - $8-25K/year (UMN, UIUC, Georgia Tech)
 - [Dow Sustainability Fellows](https://seas.umich.edu/dow-sustainability-fellows) - Project funding (U Michigan, 10 students)
 - [DuPont Science & Engineering Fellowship](https://www.chem.pitt.edu/graduate/graduate-fellowships) - $5,000 total (UIUC, Pitt, others)
-- [Corning Graduate Research Fellowship](https://science.psu.edu/corning-fellowship) - Funding + internship (Penn State, Corning partners)
 
-*Consulting (1 program)*
+*Consulting*
 - [Deloitte Foundation Doctoral Fellowship](https://www2.deloitte.com/us/en/pages/about-deloitte/articles/deloitte-foundation-doctoral-fellowship.html) - $25,000 (Accounting PhDs, 10/year nationally)
 
-*Cross-Industry Consortiums (2 programs)*
+*Cross-Industry Consortiums*
 - [GEM Fellowship](https://www.gemfellowship.org/gem-fellowship-program/) - $16K/year + full tuition for up to 5 years (Underrepresented minorities, engineering/science)
 - [Hertz Foundation Fellowship](https://hertzfoundation.org/) - Up to $250,000 over 5 years (U.S. citizens/PRs, 1.5% acceptance rate)
 
@@ -148,25 +138,25 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 ### Postdocs / ECRs
 
 **Postdoctoral Fellowships**
-- [Marie Skłodowska-Curie Individual Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) - €5,000/month + mobility allowance (EU/Global)
+- [Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) - €6,350/month living allowance (adjusted by country) + €710/month mobility allowance (EU/Global)
 - [NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/postdocs) - Varies by program, e.g. $110,000/year total for Postdoctoral Research Fellowships in Biology (US)
-- [EMBO Long-Term Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/) - ~€5,000/month + allowances (EU/Global, life sciences)
+- [EMBO Postdoctoral Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/) - Salary or stipend + allowances for up to 2 years (EU/Global, life sciences)
 - [Schmidt Science Fellows](https://schmidtsciencefellows.org/) - Funded 12-24 month research placement; candidates are nominated by their PhD institution (Global, interdisciplinary STEM)
-- [Canada Postdoctoral Research Award (CPRA)](https://www.nserc-crsng.gc.ca/Students-Etudiants/PD-NP/cpra-bprc_eng.asp) - CAD $70,000/year for 2 years (Canada, replaces Banting)
+- [Canada Postdoctoral Research Award (CPRA)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program) - CAD $70,000/year for 2 years (Canada, replaces Banting)
 
 **Transition to Independence**
 - [NIH K99/R00 Pathway to Independence](https://www.niddk.nih.gov/research-funding/process/apply/funding-mechanisms/k-awards/k99-r00) - K99 phase capped by each NIH institute (e.g., $90,000/year at NIDDK); R00 phase up to $249,000/year (US)
-- [UKRI Future Leaders Fellowships](https://www.ukri.org/what-we-do/developing-people-and-skills/future-leaders-fellowships/) - £1-1.5 million over 4-7 years (UK)
-- [Royal Society University Research Fellowships](https://royalsociety.org/grants/university-research/) - Up to £1.87M over 8 years (UK, 3-8 years post-PhD)
-- [ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant) - €1.5 million over 5 years (EU, 2-7 years post-PhD)
+- [UKRI Future Leaders Fellowships](https://www.ukri.org/apply-for-funding/our-fellowship-opportunities/future-leaders-fellowships/) - Four years of funding (80% FEC, no fixed maximum), with an option to apply for up to three more years (UK)
+- [Royal Society University Research Fellowships](https://royalsociety.org/grants/university-research/) - Up to £1,907,400 over 8 years (UK, 3-8 years post-PhD)
+- [ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant) - €1.5 million over 5 years (EU, up to 10 years post-PhD)
 
 **Regional Programs**
 - [NASA Postdoctoral Program](https://npp.orau.org/) - Stipends from $70,000/year at NASA centers; not accepting applications at the moment (US)
-- [Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship) - €2,670-€3,170/month (Germany)
+- [Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship) - €3,000/month (postdocs) or €3,600/month (experienced researchers) (Germany)
 - [JSPS Postdoctoral Fellowship](https://www.jsps.go.jp/english/e-fellow/) - ¥362,000/month + research allowance (Japan)
-- [ARC DECRA](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra) - A$465,000 over 3 years (Australia)
-- [Leverhulme Early Career Fellowships](https://www.leverhulme.ac.uk/early-career-fellowships) - ~£56K first year for 3 years (UK)
-- [Wellcome Career Development Awards](https://wellcome.org/grant-funding/schemes/wellcome-career-development-awards) - £250,000-£1,500,000 over 5-8 years (UK, biomedical)
+- [ARC DECRA](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra) - Salary + up to A$50,000/year project costs for 3 years (Australia; being replaced by Initiate Fellowships in 2027)
+- [Leverhulme Early Career Fellowships](https://www.leverhulme.ac.uk/early-career-fellowships) - Up to £56,000 salary in year 1, then 50% match funding in years 2-3 (UK)
+- [Wellcome Career Development Awards](https://wellcome.org/research-funding/schemes/wellcome-career-development-awards) - Salary + research costs, usually for 8 years (UK, biomedical)
 
 [📚 See all grants for Postdocs/ECRs →](./docs/audience/postdocs/README.md)
 
@@ -176,16 +166,16 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 
 **Early Career Awards**
 - [NSF CAREER Award](https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program) - At least $400,000 over 5 years ($500,000 for BIO, ENG and OPP) (US)
-- [ERC Starting Grant](https://erc.europa.eu/funding/starting-grants) - €1.5 million over 5 years (EU, 2-7 years post-PhD)
+- [ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant) - €1.5 million over 5 years (EU, up to 10 years post-PhD)
 - [DOE Early Career Research Program](https://science.osti.gov/early-career) - About $875,000 over 5 years for university researchers (US, energy research)
 - [DARPA Young Faculty Award](https://www.darpa.mil/work-with-us/communities/academia/young-faculty-award) - $500,000 over 2 years (US)
 
 **Mid-Career Programs**
-- [ERC Consolidator Grant](https://erc.europa.eu/funding/consolidator-grants) - €2 million over 5 years (EU, 7-12 years post-PhD)
-- [ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes) - A$1.1 million over 4 years (Australia)
+- [ERC Consolidator Grant](https://erc.europa.eu/apply-grant/consolidator-grant) - €2 million over 5 years (EU, 5-15 years post-PhD)
+- [ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes) - Salary + up to A$60,000/year project funding for 4 years (Australia)
 
 **Senior & Prestigious Awards**
-- [ERC Advanced Grant](https://erc.europa.eu/funding/advanced-grants) - €2.5 million over 5 years (EU)
+- [ERC Advanced Grant](https://erc.europa.eu/apply-grant/advanced-grant) - €2.5 million over 5 years (EU)
 - [HHMI Investigators](https://www.hhmi.org/programs/investigators) - Up to $10 million over the first 7-year term (US, open competition for lab heads)
 - [Sloan Research Fellowships](https://sloan.org/fellowships) - $75,000 over 2 years (faculty in the US and Canada, early career)
 - [Packard Fellowships](https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/) - $875,000 over 5 years ($1.017M from the 2027 class) (US, nomination-based)
@@ -353,49 +343,48 @@ Support for underrepresented researchers across all career stages - from high sc
 ### Canada
 
 **Federal Funding**
-- [Vanier Canada Graduate Scholarships](https://vanier.gc.ca/en/home-accueil.html) (CAD $50,000/year for 3 years)
-- [Canada Postdoctoral Research Award (CPRA)](https://www.nserc-crsng.gc.ca/Students-Etudiants/PD-NP/cpra-bprc_eng.asp) (CAD $70,000/year for 2 years, replaces Banting)
+- [Canada Graduate Research Scholarship – Doctoral (CGRS D)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program) (CAD $40,000/year for 3 years, replaces Vanier)
+- [Canada Postdoctoral Research Award (CPRA)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program) (CAD $70,000/year for 2 years, replaces Banting)
 - NSERC Discovery Grants (variable, fundamental research)
 - CIHR Project Grants (health research)
 
 ### Europe / Horizon
 
 **European Research Council**
-- [ERC Starting Grant](https://erc.europa.eu/funding/starting-grants) - €1.5M over 5 years
-- [ERC Consolidator Grant](https://erc.europa.eu/funding/consolidator-grants) - €2M over 5 years
-- [ERC Advanced Grant](https://erc.europa.eu/funding/advanced-grants) - €2.5M over 5 years
+- [ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant) - €1.5M over 5 years
+- [ERC Consolidator Grant](https://erc.europa.eu/apply-grant/consolidator-grant) - €2M over 5 years
+- [ERC Advanced Grant](https://erc.europa.eu/apply-grant/advanced-grant) - €2.5M over 5 years
 
 **EU Programs**
-- [Marie Skłodowska-Curie Individual Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) - €5,000/month + mobility
+- [Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) - €6,350/month living allowance + €710/month mobility allowance
 - [Horizon Europe Research & Innovation](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en) - €3-10M typical
-- [EMBO Long-Term Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/) - ~€5,000/month
+- [EMBO Postdoctoral Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/) - Salary or stipend + allowances for up to 2 years
 
 **Germany**
-- [Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship) - €2,670-€3,170/month
+- [Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship) - €3,000/month (postdocs) or €3,600/month (experienced researchers)
 - [Prototype Fund](https://prototypefund.de/en/) - Up to €47,500 per person (€95,000 per team) over 6 months
 
 [📚 See all European grants →](./docs/regions/eu/README.md)
 
 ### United Kingdom
 
-- [UKRI Future Leaders Fellowships](https://www.ukri.org/what-we-do/developing-people-and-skills/future-leaders-fellowships/) - £1-1.5M over 4-7 years
-- [Wellcome Trust Career Development Awards](https://wellcome.org/grant-funding/schemes/career-development-awards) - £1-2M over 5 years
-- [Royal Society University Research Fellowships](https://royalsociety.org/grants-schemes-awards/grants/university-research/) - Up to 8 years
-- [British Academy Postdoctoral Fellowships](https://www.thebritishacademy.ac.uk/funding/postdoctoral-fellowships/) - 3 years + research costs
-- [Leverhulme Trust Research Fellowships](https://www.leverhulme.ac.uk/research-fellowships) - Salary + £6,000 research
-- [EPSRC New Investigator Awards](https://www.ukri.org/councils/epsrc/guidance-for-applicants/types-of-funding-we-offer/) - Up to £250,000
+- [UKRI Future Leaders Fellowships](https://www.ukri.org/apply-for-funding/our-fellowship-opportunities/future-leaders-fellowships/) - Four years of funding, with an option to apply for up to three more
+- [Wellcome Trust Career Development Awards](https://wellcome.org/research-funding/schemes/wellcome-career-development-awards) - Salary + research costs, usually for 8 years
+- [Royal Society University Research Fellowships](https://royalsociety.org/grants/university-research/) - Up to £1,907,400 over 8 years
+- [British Academy Postdoctoral Fellowships](https://www.thebritishacademy.ac.uk/funding/postdoctoral-fellowships/) - 3 years: salary (80% FEC) + up to £10,000 research expenses
+- [Leverhulme Trust Research Fellowships](https://www.leverhulme.ac.uk/research-fellowships) - Up to £70,000 for 3-24 months
+- [EPSRC New Investigator Awards](https://www.ukri.org/opportunity/epsrc-new-investigator-award-applicant-led-mode/) - No upper limit (EPSRC funds 80% FEC)
 
 [📚 See all UK grants →](./docs/regions/uk/README.md)
 
 ### Asia-Pacific
 
 **Singapore**
-- [NRF Fellowship](https://www.nrf.gov.sg/grants/nrff/) - S$3.5M over 5 years
-- [A*STAR Investigatorship](https://www.a-star.edu.sg/aei) - S$3M over 5 years
+- [NRF Fellowship](https://www.nrf.gov.sg/grants/nrff/) - Five-year research grant
 
 **Australia**
-- [ARC DECRA](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra) - A$465,000 over 3 years
-- [ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes) - A$1.1M over 4 years
+- [ARC DECRA](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra) - Salary + up to A$50,000/year project costs for 3 years
+- [ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes) - Salary + up to A$60,000/year project funding for 4 years
 - [ARC Discovery Projects](https://www.arc.gov.au/funding-research/discovery-linkage/discovery-program/discovery-projects) - $30,000-$500,000/year for up to 5 years
 - [NHMRC Investigator Grants](https://www.nhmrc.gov.au/funding/find-funding/investigator-grants) - Variable, 5 years
 
@@ -551,56 +540,52 @@ A hand-picked directory from our curated dataset, organized by funding organizat
 
 | Grant Name | Amount | Audience |
 |------------|--------|----------|
-| [Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship) | €2,670-€3,170/month | Postdocs / ECRs, Faculty / PI |
+| [Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship) | €3,000/month (postdocs) or €3,600/month (experienced researchers) | Postdocs / ECRs, Faculty / PI |
 | [ANR Young Researchers Programme (JCJC)](https://anr.fr/en/call-for-proposals-details/call/programme-jeunes-chercheuses-et-jeunes-chercheurs-jcjc/) | €200K–400K over ~48 months (+€75K ERC prep option) | Postdocs / ECRs, Faculty / PI |
-| [DFG Emmy Noether Programme](https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/emmy-noether) | Salary + research costs, ~€1-1.5M over 6 years | Postdocs / ECRs |
+| [DFG Emmy Noether Programme](https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/emmy-noether) | Own position + funding for an independent junior research group for 6 years (up to 4 years after PhD) | Postdocs / ECRs |
 | [DFG Heisenberg Programme](https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/heisenberg) | Full salary + project costs (or fellowship), up to 5 years | Postdocs / ECRs, Faculty / PI |
 | [EIC Accelerator](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) | Grant up to €2.5M + equity €1–10M (blended finance) | Indie builders / microgrants, Faculty / PI |
 | [EIC Pathfinder](https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en) | Up to €4M per project | Faculty / PI, Postdocs / ECRs |
-| [EMBO Long-Term Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/) | ~€5,000/month + travel/family allowances | Postdocs / ECRs |
-| [ERC Advanced Grant](https://erc.europa.eu/funding/advanced-grants) | €2.5 million over 5 years | Faculty / PI |
-| [ERC Consolidator Grant](https://erc.europa.eu/funding/consolidator-grants) | €2 million over 5 years | Faculty / PI |
-| [ERC Starting Grant](https://erc.europa.eu/funding/starting-grants) | €1.5 million over 5 years | Faculty / PI, Postdocs / ECRs |
+| [EMBO Postdoctoral Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/) | Salary or stipend (rate set by host country) + relocation and child allowances, up to 2 years | Postdocs / ECRs |
+| [ERC Advanced Grant](https://erc.europa.eu/apply-grant/advanced-grant) | €2.5 million over 5 years | Faculty / PI |
+| [ERC Consolidator Grant](https://erc.europa.eu/apply-grant/consolidator-grant) | €2 million over 5 years | Faculty / PI |
+| [ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant) | €1.5 million over 5 years | Faculty / PI, Postdocs / ECRs |
 | [European Molecular Biology Laboratory (EMBL) Interdisciplinary Postdocs](https://www.embl.org/about/info/postdoctoral-programme/) | Competitive salary + benefits | Postdocs / ECRs |
 | [Horizon Europe Research and Innovation Actions](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en) | Variable (€3-10 million typical) | Faculty / PI |
-| [Marie Skłodowska-Curie Individual Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) | €5,000/month + mobility allowance | Postdocs / ECRs |
-| [MSCA Doctoral Networks](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks) | ~€3-4M per network; €593M total for 2026 call | Students / PhD, Faculty / PI |
+| [Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) | €6,350/month living allowance (adjusted by country) + €710/month mobility allowance | Postdocs / ECRs |
+| [MSCA Doctoral Networks](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks) | Funded PhD positions: €4,250/month living allowance (adjusted by country) + mobility allowance | Students / PhD, Faculty / PI |
 | [NWO Talent Programme (Veni, Vidi, Vici)](https://www.nwo.nl/en/researchprogrammes/nwo-talent-programme) | Veni up to €320K (3 yrs); Vidi up to €850K (5 yrs); Vici up to €1.5M (5 yrs) | Postdocs / ECRs, Faculty / PI |
 | [Prototype Fund (Germany)](https://prototypefund.de/en/) | Up to €47,500 per person (€95,000 per team) | OSS maintainers, Indie builders / microgrants |
-| [SNSF Ambizione](https://www.snf.ch/en/N18L3oGWomTSSGkF/funding/careers/ambizione) | Salary + up to CHF 250,000 project funds over 4 years | Postdocs / ECRs |
 | [SNSF Starting Grants](https://www.snf.ch/en/w728UqT1Yw256Mz2/funding/careers/snsf-starting-grants) | Up to CHF 1M project funds + salary over 5 years | Postdocs / ECRs, Faculty / PI |
 | [Sovereign Tech Fund](https://www.sovereign.tech/programs/fund) | Projects costing more than €50,000 | OSS maintainers |
-| [Wallenberg Academy Fellows](https://kaw.wallenberg.org/en/wallenberg-academy-fellows) | SEK 5-15.6M over 5 years | Postdocs / ECRs, Faculty / PI |
+| [Wallenberg Academy Fellows](https://kaw.wallenberg.org/en/wallenberg-academy-fellows) | SEK 9M (theoretical) or SEK 10M (experimental) over 5 years; more for researchers recruited from abroad | Postdocs / ECRs, Faculty / PI |
 
 ### 🇬🇧 UK Programs
 
 | Grant Name | Amount | Audience |
 |------------|--------|----------|
 | [AHRC Research Grants & Fellowships (UKRI)](https://www.ukri.org/councils/ahrc/guidance-for-applicants/) | £300K–£1.5M FEC (80% funded) | Faculty / PI, Postdocs / ECRs |
-| [British Academy Postdoctoral Fellowships](https://www.thebritishacademy.ac.uk/funding/postdoctoral-fellowships/) | 3 years salary + research costs (£350k total) | Postdocs / ECRs |
-| [EPSRC New Investigator Awards](https://www.ukri.org/councils/epsrc/guidance-for-applicants/types-of-funding-we-offer/) | Up to £250,000 | Faculty / PI |
-| [ESRC New Investigator Grant](https://www.ukri.org/opportunity/esrc-new-investigator-grant/) | £100,000-£350,000 (80% FEC), up to 5 years | Postdocs / ECRs, Faculty / PI |
+| [British Academy Postdoctoral Fellowships](https://www.thebritishacademy.ac.uk/funding/postdoctoral-fellowships/) | 3 years: 80% of salary costs (FEC) + up to £10,000 research expenses | Postdocs / ECRs |
+| [EPSRC New Investigator Awards](https://www.ukri.org/opportunity/epsrc-new-investigator-award-applicant-led-mode/) | No upper limit (EPSRC funds 80% FEC) | Faculty / PI |
 | [ESRC Postdoctoral Fellowships](https://www.ukri.org/opportunity/esrc-postdoctoral-fellowships/) | Salary + research/training costs; up to 9 months full-time (or 18 months part-time) | Postdocs / ECRs |
-| [Leverhulme Trust Research Fellowships](https://www.leverhulme.ac.uk/research-fellowships) | Salary + £6,000 research expenses | Faculty / PI, Postdocs / ECRs |
-| [Royal Society University Research Fellowships](https://royalsociety.org/grants-schemes-awards/grants/university-research/) | Up to 8 years of salary + research costs | Postdocs / ECRs |
-| [UKRI Future Leaders Fellowships](https://www.ukri.org/what-we-do/developing-people-and-skills/future-leaders-fellowships/) | £1-1.5 million over 4-7 years | Postdocs / ECRs, Faculty / PI |
-| [Wellcome Trust Career Development Awards](https://wellcome.org/grant-funding/schemes/career-development-awards) | £1-2 million over 5 years | Postdocs / ECRs |
-| [Wellcome Trust Senior Research Fellowships](https://wellcome.org/grant-funding/schemes/senior-research-fellowships) | Up to £3 million over 5-8 years | Faculty / PI |
+| [Leverhulme Trust Research Fellowships](https://www.leverhulme.ac.uk/research-fellowships) | Up to £70,000 for replacement salary and/or research costs (3-24 months) | Faculty / PI, Postdocs / ECRs |
+| [Royal Society University Research Fellowships](https://royalsociety.org/grants/university-research/) | Up to £1,907,400 over 8 years (salary + research costs) | Postdocs / ECRs |
+| [UKRI Future Leaders Fellowships](https://www.ukri.org/apply-for-funding/our-fellowship-opportunities/future-leaders-fellowships/) | Four years of funding (80% FEC, no fixed maximum), with an option to apply for up to three more years | Postdocs / ECRs, Faculty / PI |
+| [Wellcome Trust Career Development Awards](https://wellcome.org/research-funding/schemes/wellcome-career-development-awards) | Salary + research costs, usually for 8 years (annual costs usually under £250,000, excluding salary) | Postdocs / ECRs |
 
 ### 🌏 Asia-Pacific
 
 | Grant Name | Amount | Audience |
 |------------|--------|----------|
-| [A*STAR Investigatorship (Singapore)](https://www.a-star.edu.sg/aei) | Up to S$3 million over 5 years | Faculty / PI |
-| [ARC DECRA (Australia)](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra) | A$465,000 over 3 years | Postdocs / ECRs |
-| [ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes) | A$1.1 million over 4 years | Faculty / PI |
-| [Hong Kong PhD Fellowship Scheme (HKPFS)](https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/) | HK$340,800/year stipend + HK$14,200 travel allowance, for 3 years | Students / PhD |
+| [ARC DECRA (Australia)](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra) | Salary + up to A$50,000/year project costs for 3 years | Postdocs / ECRs |
+| [ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes) | Salary + up to A$60,000/year project funding for 4 years | Faculty / PI |
+| [Hong Kong PhD Fellowship Scheme (HKPFS)](https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/) | HK$344,400/year stipend + HK$14,400/year travel allowance, for up to 3 years | Students / PhD |
 | [JSPS Postdoctoral Fellowship (Japan)](https://www.jsps.go.jp/english/e-fellow/) | ¥362,000/month + research allowance | Postdocs / ECRs |
 | [JST CREST (Strategic Basic Research Programs)](https://www.jst.go.jp/kisoken/crest/en/) | ¥200M–500M over ~5.5 years (~$1.5M–3.5M) | Faculty / PI |
 | [JST PRESTO (Sakigake)](https://www.jst.go.jp/kisoken/presto/en/) | ~¥30-40M (~$250K) over 3.5 years | Postdocs / ECRs, Faculty / PI |
-| [Marsden Fund](https://www.royalsociety.org.nz/what-we-do/funds-and-opportunities/marsden) | Fast-Start: NZ$120,000/year for 3 years; Standard: flexible, 3 years | Students / PhD, Postdocs / ECRs, Faculty / PI |
+| [Marsden Fund](https://www.royalsociety.org.nz/what-we-do/funds-and-opportunities/marsden) | 2026 round: Fast-Start NZ$120,000/year for 3 years; Standard flexible, 3 years. No 2027 round: MBIE's one-off Transition Research Fund 2027 replaces it | Students / PhD, Postdocs / ECRs, Faculty / PI |
 | [NHMRC Investigator Grants (Australia)](https://www.nhmrc.gov.au/funding/find-funding/investigator-grants) | Variable (5 years) | Faculty / PI, Postdocs / ECRs |
-| [NRF Fellowship (Singapore)](https://www.nrf.gov.sg/grants/nrff/) | Up to S$3.5 million over 5 years | Faculty / PI, Postdocs / ECRs |
+| [NRF Fellowship (Singapore)](https://www.nrf.gov.sg/grants/nrff/) | Five-year research grant (personnel, equipment and consumables) | Faculty / PI, Postdocs / ECRs |
 | [NSFC Research Fund for International Scientists (RFIS-I, Young Scientists)](https://www.nsfc.gov.cn/english/site_1/international/D5/index.html) | Up to ¥200,000/year for 1–2 years | Postdocs / ECRs |
 
 ### 🏛️ Major Foundations
@@ -665,7 +650,6 @@ A hand-picked directory from our curated dataset, organized by funding organizat
 | [AEA Summer Training Program](https://www.aeaweb.org/about-aea/committees/aeasp) | $3,250 stipend + 12 college credits; tuition, housing & travel covered | Students / PhD |
 | [FAPESP Young Investigator Grant](https://fapesp.br/en/yia) | Up to 48 months of project funding + fellowships | Postdocs / ECRs, Faculty / PI |
 | [IGEN Travel Grants](https://igenetwork.org/travel-grants) | Up to $1,000 (registration + travel) | Students / PhD, Postdocs / ECRs |
-| [Internet Archive Scholar Program](https://blog.archive.org/category/books-archive/internet-archive-scholar/) | Free access to resources | Students / PhD, Faculty / PI |
 | [Israel Science Foundation (ISF) Research Grants](https://www.isf.org.il/) | ~ILS 180,000–198,000/year per grant (field-dependent) | Faculty / PI, Postdocs / ECRs |
 | [MLA Humanities Innovation Grants](https://www.mla.org/Resources/Career/MLA-Grants-and-Awards/Humanities-Innovation-Grants) | $3,000 grant (up to $1,500 team stipend) | Faculty / PI, Students / PhD |
 | [SACNAS NDiSTEM Conference Travel Scholarships](https://www.sacnas.org/conference/travel-scholarships) | Travel + shared lodging + registration | Students / PhD |
@@ -682,7 +666,7 @@ Comprehensive resources for researchers, open-source maintainers, and builders t
 
 | Institution | Resource | Link |
 |------------|----------|------|
-| Stanford University | Grant Writing Academy - Video tutorials, templates, bootcamps | [Visit](https://vpge.stanford.edu/resources/grant-writing-academy) |
+| Stanford University | Grant Writing Academy - Video tutorials, templates, bootcamps | [Visit](https://grantwriting.stanford.edu/) |
 | Stanford Medicine | The Science and Art of Grant Writing | [Visit](https://med.stanford.edu/researchofficebulletin/topics/The-science-and-art-of-grant-writing.html) |
 | MIT | Communication Lab - Proposal structure guides | [Visit](https://mitcommlab.mit.edu/) |
 | University of Oregon | NSF Proposal Writing - 90-minute video trainings | [Visit](https://research.uoregon.edu/plan/plan-project/proposal-development/national-science-foundation-proposal-writing-resources) |
@@ -858,7 +842,6 @@ Beyond traditional grants, researchers can access substantial computational reso
 - [Google TPU Research Cloud](https://sites.research.google/trc) - Free access to Cloud TPU v2/v3/v4 clusters (30-day renewable periods)
 - [Cerebras Inference Research Grant](https://www.cerebras.ai/blog/grantfrp) - Up to $50,000 in Wafer-Scale Engine credits (quarterly reviews)
 - [AMD University Program](https://www.amd.com/en/corporate/university-program.html) - Cluster access for up to 1 year (donated $31M+ in compute power)
-- [Graphcore Academic Programme](https://www.graphcore.ai/academic) - Free IPU compute access for AI/ML researchers
 
 **AI Model Access**
 - [OpenAI Researcher Access Program](https://openai.smapply.org/prog/openai_researcher_access_program/) - Up to $1,000 API credits (quarterly reviews)

@@ -17,7 +17,7 @@ Grants from Singapore, Australia, Japan, and other regional programs.
 
 ### [NRF Fellowship (Singapore)](https://www.nrf.gov.sg/grants/nrff/)
 
-**Organization**: National Research Foundation Singapore | **Amount**: Up to S$3.5 million over 5 years | **Deadline**: Typically June
+**Organization**: National Research Foundation Singapore | **Amount**: Five-year research grant (personnel, equipment and consumables) | **Deadline**: Typically June
 
 For outstanding early-career researchers to start independent careers in Singapore
 
@@ -25,19 +25,11 @@ For outstanding early-career researchers to start independent careers in Singapo
 
 ### [ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes)
 
-**Organization**: Australian Research Council | **Amount**: A$1.1 million over 4 years | **Deadline**: Varies
+**Organization**: Australian Research Council | **Amount**: Salary + up to A$60,000/year project funding for 4 years | **Deadline**: Varies
 
 For mid-career researchers to undertake research in Australia
 
 *Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
-
-### [A*STAR Investigatorship (Singapore)](https://www.a-star.edu.sg/aei)
-
-**Organization**: Agency for Science, Technology and Research | **Amount**: Up to S$3 million over 5 years | **Deadline**: Typically twice a year
-
-For outstanding scientists to establish independent research programs
-
-*Domains*: Computer Science & AI, Engineering & Physical Sciences, Life Sciences & Biomedicine
 
 ### [NHMRC Investigator Grants (Australia)](https://www.nhmrc.gov.au/funding/find-funding/investigator-grants)
 
@@ -53,7 +45,7 @@ Support for health and medical researchers at different career stages
 
 ### [NRF Fellowship (Singapore)](https://www.nrf.gov.sg/grants/nrff/)
 
-**Organization**: National Research Foundation Singapore | **Amount**: Up to S$3.5 million over 5 years | **Deadline**: Typically June
+**Organization**: National Research Foundation Singapore | **Amount**: Five-year research grant (personnel, equipment and consumables) | **Deadline**: Typically June
 
 For outstanding early-career researchers to start independent careers in Singapore
 
@@ -61,7 +53,7 @@ For outstanding early-career researchers to start independent careers in Singapo
 
 ### [ARC DECRA (Australia)](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra)
 
-**Organization**: Australian Research Council | **Amount**: A$465,000 over 3 years | **Deadline**: March (annually)
+**Organization**: Australian Research Council | **Amount**: Salary + up to A$50,000/year project costs for 3 years | **Deadline**: Being replaced by ARC Initiate Fellowships (expected to open in Q2 2027)
 
 Discovery Early Career Researcher Award
 

@@ -33,7 +33,6 @@ permalink: /docs/domains/computer-science-ai
 
 ### Asia-Pacific
 - NRF Fellowship (Singapore)
-- A*STAR Investigatorship
 - Microsoft Research India Travel Grants
 
 ---

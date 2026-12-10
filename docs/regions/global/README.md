@@ -39,14 +39,6 @@ Support for outstanding theoretical scientists
 
 *Domains*: Data & Math, Engineering & Physical Sciences, Computer Science & AI, Life Sciences & Biomedicine
 
-### [Internet Archive Scholar Program](https://blog.archive.org/category/books-archive/internet-archive-scholar/)
-
-**Organization**: Internet Archive | **Amount**: Free access to resources | **Deadline**: Rolling applications
-
-Free access to books and resources for scholars
-
-*Domains*: Computer Science & AI, Humanities & Arts, Social Sciences & Policy
-
 ---
 
 ## Indie Builders / Microgrants
@@ -219,17 +211,17 @@ Supporting people-controlled technology
 
 ## Postdocs / ECRs
 
-### [Marie Skłodowska-Curie Individual Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)
+### [Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)
 
-**Organization**: European Commission | **Amount**: €5,000/month + mobility allowance | **Deadline**: September (annually)
+**Organization**: European Commission | **Amount**: €6,350/month living allowance (adjusted by country) + €710/month mobility allowance | **Deadline**: September (2027 call opens April 7, closes September 8, 2027)
 
 Postdoctoral fellowships for researchers of any nationality
 
 *Domains*: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine, Environment & Earth, Social Sciences & Policy, Humanities & Arts
 
-### [EMBO Long-Term Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/)
+### [EMBO Postdoctoral Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/)
 
-**Organization**: EMBO | **Amount**: ~€5,000/month + travel/family allowances | **Deadline**: February, August
+**Organization**: EMBO | **Amount**: Salary or stipend (rate set by host country) + relocation and child allowances, up to 2 years | **Deadline**: Year-round; next cut-off January 22, 2027
 
 Postdoctoral fellowships in life sciences
 
@@ -400,14 +392,6 @@ Travel grants for mathematicians in India
 Travel grants for IEEE WIE members (women) attending any IEEE-sponsored conference
 
 *Domains*: Computer Science & AI, Engineering & Physical Sciences
-
-### [Internet Archive Scholar Program](https://blog.archive.org/category/books-archive/internet-archive-scholar/)
-
-**Organization**: Internet Archive | **Amount**: Free access to resources | **Deadline**: Rolling applications
-
-Free access to books and resources for scholars
-
-*Domains*: Computer Science & AI, Humanities & Arts, Social Sciences & Policy
 
 ---
 

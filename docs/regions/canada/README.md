@@ -13,21 +13,21 @@ Funding opportunities for Canadian researchers from federal agencies and provinc
 
 ## Federal Funding
 
-### [Vanier Canada Graduate Scholarships](https://vanier.gc.ca/en/home-accueil.html)
+### [Canada Graduate Research Scholarship – Doctoral (CGRS D)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program)
 
-**Organization**: NSERC, CIHR, SSHRC | **Amount**: CAD $50,000/year for 3 years | **Audience**: Students / PhD
+**Organization**: CIHR, NSERC, SSHRC | **Amount**: CAD $40,000/year for 3 years | **Audience**: Students / PhD
 
-Doctoral scholarships for exceptional students
+Harmonized doctoral scholarship that replaced the Vanier CGS
 
-**Website**: https://vanier.gc.ca/en/home-accueil.html
+**Website**: https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program
 
-### [Canada Postdoctoral Research Award (CPRA)](https://www.nserc-crsng.gc.ca/Students-Etudiants/PD-NP/cpra-bprc_eng.asp)
+### [Canada Postdoctoral Research Award (CPRA)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program)
 
 **Organization**: NSERC | **Amount**: CAD $70,000/year for 2 years | **Audience**: Postdocs / ECRs
 
 Replaces the former Banting Postdoctoral Fellowships. Support for top-tier postdoctoral researchers.
 
-**Website**: https://www.nserc-crsng.gc.ca/Students-Etudiants/PD-NP/cpra-bprc_eng.asp
+**Website**: https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program
 
 ### NSERC Discovery Grants
 

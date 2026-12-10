@@ -24,21 +24,21 @@ Funding opportunities for research leaders and principal investigators establish
 
 Major support for outstanding biomedical researchers
 
-### [ERC Advanced Grant](https://erc.europa.eu/funding/advanced-grants)
+### [ERC Advanced Grant](https://erc.europa.eu/apply-grant/advanced-grant)
 
-**Organization**: European Research Council | **Amount**: €2.5 million over 5 years | **Deadline**: Typically May
+**Organization**: European Research Council | **Amount**: €2.5 million over 5 years | **Deadline**: Late August (the 2027 call opens May 27 and closes August 26, 2027)
 
 **Region**: EU / Horizon | **Domains**: All fields
 
 For established research leaders with significant track record
 
-### [ERC Consolidator Grant](https://erc.europa.eu/funding/consolidator-grants)
+### [ERC Consolidator Grant](https://erc.europa.eu/apply-grant/consolidator-grant)
 
-**Organization**: European Research Council | **Amount**: €2 million over 5 years | **Deadline**: Typically January
+**Organization**: European Research Council | **Amount**: €2 million over 5 years | **Deadline**: Typically January (the 2027 call closes January 12, 2027)
 
 **Region**: EU / Horizon | **Domains**: All fields
 
-For researchers 7-12 years post-PhD to consolidate their teams
+For researchers 5-15 years post-PhD to consolidate their teams
 
 ### [Horizon Europe Research and Innovation Actions](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en)
 
@@ -48,21 +48,13 @@ For researchers 7-12 years post-PhD to consolidate their teams
 
 Large collaborative research projects
 
-### [ERC Starting Grant](https://erc.europa.eu/funding/starting-grants)
+### [ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant)
 
 **Organization**: European Research Council | **Amount**: €1.5 million over 5 years | **Deadline**: Typically October
 
 **Region**: EU / Horizon | **Domains**: All fields
 
-For researchers 2-7 years post-PhD with promising scientific track record
-
-### [A*STAR Investigatorship (Singapore)](https://www.a-star.edu.sg/aei)
-
-**Organization**: Agency for Science, Technology and Research | **Amount**: Up to S$3 million over 5 years | **Deadline**: Typically twice a year
-
-**Region**: Asia-Pacific | **Domains**: Computer Science & AI, Engineering & Physical Sciences, Life Sciences & Biomedicine
-
-For outstanding scientists to establish independent research programs
+For researchers up to 10 years post-PhD with promising scientific track record
 
 ### [DOE Early Career Research Program](https://science.osti.gov/early-career)
 
@@ -96,9 +88,9 @@ Early-career faculty development award
 
 Major NIH grant for independent research projects
 
-### [EPSRC New Investigator Awards](https://www.ukri.org/councils/epsrc/guidance-for-applicants/types-of-funding-we-offer/)
+### [EPSRC New Investigator Awards](https://www.ukri.org/opportunity/epsrc-new-investigator-award-applicant-led-mode/)
 
-**Organization**: EPSRC | **Amount**: Up to £250,000 | **Deadline**: Rolling
+**Organization**: EPSRC | **Amount**: No upper limit (EPSRC funds 80% FEC) | **Deadline**: Rolling (open, no closing date)
 
 **Region**: UK | **Domains**: Computer Science & AI, Data & Math, Engineering & Physical Sciences
 
@@ -134,17 +126,9 @@ Various programs supporting biomedical research and AI
 
 *Individual awards supporting career development with salary and research expenses*
 
-### [Wellcome Trust Senior Research Fellowships](https://wellcome.org/grant-funding/schemes/senior-research-fellowships)
+### [UKRI Future Leaders Fellowships](https://www.ukri.org/apply-for-funding/our-fellowship-opportunities/future-leaders-fellowships/)
 
-**Organization**: Wellcome Trust | **Amount**: Up to £3 million over 5-8 years | **Deadline**: Rolling
-
-**Region**: UK | **Domains**: Life Sciences & Biomedicine
-
-For exceptional researchers with independent track record
-
-### [UKRI Future Leaders Fellowships](https://www.ukri.org/what-we-do/developing-people-and-skills/future-leaders-fellowships/)
-
-**Organization**: UK Research and Innovation | **Amount**: £1-1.5 million over 4-7 years | **Deadline**: Varies (typically biannual)
+**Organization**: UK Research and Innovation | **Amount**: Four years of funding (80% FEC, no fixed maximum), with an option to apply for up to three more years | **Deadline**: Varies by round
 
 **Region**: UK | **Domains**: All fields
 
@@ -152,7 +136,7 @@ Support for early career researchers and innovators
 
 ### [ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes)
 
-**Organization**: Australian Research Council | **Amount**: A$1.1 million over 4 years | **Deadline**: Varies
+**Organization**: Australian Research Council | **Amount**: Salary + up to A$60,000/year project funding for 4 years | **Deadline**: Varies
 
 **Region**: Asia-Pacific | **Domains**: All fields
 
@@ -160,7 +144,7 @@ For mid-career researchers to undertake research in Australia
 
 ### [NRF Fellowship (Singapore)](https://www.nrf.gov.sg/grants/nrff/)
 
-**Organization**: National Research Foundation Singapore | **Amount**: Up to S$3.5 million over 5 years | **Deadline**: Typically June
+**Organization**: National Research Foundation Singapore | **Amount**: Five-year research grant (personnel, equipment and consumables) | **Deadline**: Typically June
 
 **Region**: Asia-Pacific | **Domains**: Computer Science & AI, Data & Math, Engineering & Physical Sciences, Life Sciences & Biomedicine
 
@@ -200,7 +184,7 @@ For early-career scholars of exceptional promise
 
 ### [Leverhulme Trust Research Fellowships](https://www.leverhulme.ac.uk/research-fellowships)
 
-**Organization**: Leverhulme Trust | **Amount**: Salary + £6,000 research expenses | **Deadline**: January (annually)
+**Organization**: Leverhulme Trust | **Amount**: Up to £70,000 for replacement salary and/or research costs (3-24 months) | **Deadline**: Annual (the 2026 round closed November 5, 2026)
 
 **Region**: UK | **Domains**: All fields
 
@@ -216,7 +200,7 @@ Support for advanced research in the humanities
 
 ### [Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship)
 
-**Organization**: Alexander von Humboldt Foundation | **Amount**: €2,670-€3,170/month | **Deadline**: Rolling applications
+**Organization**: Alexander von Humboldt Foundation | **Amount**: €3,000/month (postdocs) or €3,600/month (experienced researchers) | **Deadline**: Three calls a year; the next opens March 15, 2027
 
 **Region**: EU / Horizon | **Domains**: All fields
 
@@ -241,14 +225,6 @@ Support for health and medical researchers at different career stages
 ---
 
 ## Other Support
-
-### [Internet Archive Scholar Program](https://blog.archive.org/category/books-archive/internet-archive-scholar/)
-
-**Organization**: Internet Archive | **Amount**: Free access to resources | **Deadline**: Rolling applications
-
-**Region**: Global | **Domains**: Computer Science & AI, Humanities & Arts, Social Sciences & Policy
-
-Free access to books and resources for scholars
 
 ---
 

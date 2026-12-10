@@ -37,7 +37,7 @@ Individual researcher support with salary + research budget. Best for:
 Company-sponsored PhD support with funding, mentorship, and career opportunities. Best for:
 - Tech/AI (Intel, Two Sigma, Google, Meta, NVIDIA, ByteDance)
 - Finance (Jane Street, Citadel, Jump Trading, BlackRock)
-- Semiconductors (SRC, Broadcom, AMD, TI)
+- Semiconductors (SRC, TI)
 - Pharma/Biotech (Biogen, GSK, AstraZeneca, J&J)
 - Defense/Aerospace (NDSEG, SMART, Northrop Grumman, BMW)
 - Energy (Schlumberger, Chevron, ExxonMobil)

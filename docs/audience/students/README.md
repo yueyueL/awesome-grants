@@ -48,14 +48,6 @@ Supports exceptional PhD students in computer science and related fields. Must b
 
 For PhD students in CS, CE, System Architecture, EE. Includes mandatory summer internship at NVIDIA
 
-### [Adobe Research Fellowship](https://research.adobe.com/gem-fellowship/)
-
-**Organization**: Adobe | **Amount**: $10,000 + Creative Cloud subscription | **Deadline**: September (5pm PT)
-
-**Domains**: Computer Science & AI
-
-For full-time PhD students in computer graphics, computer vision, HCI, ML, NLP, AI
-
 ### [Apple Scholars in AIML](https://machinelearning.apple.com/updates/apple-scholars-aiml-2024)
 
 **Organization**: Apple | **Amount**: 2-year funding, varies by country | **Deadline**: Nomination-based
@@ -124,13 +116,13 @@ For teams of two PhD students at 26 invited universities. Supports autonomous dr
 
 ## Canada
 
-### [Vanier Canada Graduate Scholarships](https://vanier.gc.ca/en/home-accueil.html)
+### [Canada Graduate Research Scholarship – Doctoral (CGRS D)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program)
 
-**Organization**: Tri-agency (NSERC, CIHR, SSHRC), Canada | **Amount**: CAD $50,000/year for 3 years | **Deadline**: Institutional nomination required
+**Organization**: Tri-agency (CIHR, NSERC, SSHRC), Canada | **Amount**: CAD $40,000/year for 3 years | **Deadline**: Apply through your Canadian university (internal deadlines vary)
 
 **Domains**: Computer Science & AI, Engineering & Physical Sciences, Life Sciences & Biomedicine, Social Sciences & Policy
 
-Supports world-class doctoral students demonstrating academic excellence, research potential, and leadership. 166 scholarships awarded annually
+Harmonized tri-agency doctoral scholarship that replaced the Vanier CGS and the agencies' doctoral awards. Up to 15% of awards go to international students.
 
 ---
 
@@ -261,14 +253,6 @@ Supporting innovative ideas and moonshot projects
 **Domains**: Computer Science & AI, Engineering & Physical Sciences, Open Tech / OSS / Internet
 
 Grants of at least $1,000 for young makers in high school or college (North America)
-
-### [Internet Archive Scholar Program](https://blog.archive.org/category/books-archive/internet-archive-scholar/)
-
-**Organization**: Internet Archive | **Amount**: Free access to resources | **Deadline**: Rolling applications
-
-**Domains**: Computer Science & AI, Humanities & Arts, Social Sciences & Policy
-
-Free access to books and resources for scholars
 
 ---
 

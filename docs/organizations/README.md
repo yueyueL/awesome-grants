@@ -7,7 +7,7 @@ permalink: /docs/by-organization
 
 # 🏛️ Browse by Organization
 
-All 181 curated grants, grouped by the 132 organizations that fund them (A–Z). Looking for something specific? [Search all grants](../search/README.md) instead.
+All 178 curated grants, grouped by the 131 organizations that fund them (A–Z). Looking for something specific? [Search all grants](../search/README.md) instead.
 {: .ag-section-intro }
 
 [0–9](#num) · [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w) · [Z](#letter-z)
@@ -45,10 +45,6 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 - **[ANR Young Researchers Programme (JCJC)](https://anr.fr/en/call-for-proposals-details/call/programme-jeunes-chercheuses-et-jeunes-chercheurs-jcjc/)** — €200K–400K over ~48 months (+€75K ERC prep option) · Deadline: October (pre-proposals, annually) · For: Postdocs / ECRs, Faculty / PI
 
-### Agency for Science, Technology and Research
-
-- **[A*STAR Investigatorship (Singapore)](https://www.a-star.edu.sg/Scholarships/for-graduate-studies/a-star-investigatorship)** — Up to S$3 million over 5 years · Deadline: Typically twice a year · For: Faculty / PI
-
 ### AI Grant
 
 - **[AI Grant](https://aigrant.org/)** — $5,000-$50,000 (open source projects) · Deadline: Varies · For: Indie builders / microgrants, Students / PhD
@@ -59,7 +55,7 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### Alexander von Humboldt Foundation
 
-- **[Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship)** — €2,670-€3,170/month · Deadline: Rolling applications · For: Postdocs / ECRs, Faculty / PI
+- **[Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship)** — €3,000/month (postdocs) or €3,600/month (experienced researchers) · Deadline: Three calls a year; the next opens March 15, 2027 · For: Postdocs / ECRs, Faculty / PI
 
 ### Alfred P. Sloan Foundation
 
@@ -121,8 +117,8 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### Australian Research Council
 
-- **[ARC DECRA (Australia)](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra)** — A$465,000 over 3 years · Deadline: March (annually) · For: Postdocs / ECRs
-- **[ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/arc-future-fellowships)** — A$1.1 million over 4 years · Deadline: Varies · For: Faculty / PI
+- **[ARC DECRA (Australia)](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra)** — Salary + up to A$50,000/year project costs for 3 years · Deadline: Being replaced by ARC Initiate Fellowships (expected to open in Q2 2027) · For: Postdocs / ECRs
+- **[ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/arc-future-fellowships)** — Salary + up to A$60,000/year project funding for 4 years · Deadline: Varies · For: Faculty / PI
 
 ### Awesome Foundation
 
@@ -137,7 +133,7 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### Baseten
 
-- **[Baseten for Startups](https://www.baseten.co/startup-program/)** — Up to $25K dedicated/training credits + $2.5K Model API credits · Deadline: Rolling · For: Indie builders / microgrants
+- **[Baseten for Startups](https://www.baseten.co/talk-to-us/startup-program)** — Up to $25K dedicated/training credits + $2.5K Model API credits · Deadline: Rolling · For: Indie builders / microgrants
 
 ### Bloomberg
 
@@ -145,7 +141,7 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### British Academy
 
-- **[British Academy Postdoctoral Fellowships](https://www.thebritishacademy.ac.uk/funding/postdoctoral-fellowships/)** — 3 years salary + research costs (£350k total) · Deadline: October (annually) · For: Postdocs / ECRs
+- **[British Academy Postdoctoral Fellowships](https://www.thebritishacademy.ac.uk/funding/postdoctoral-fellowships/)** — 3 years: 80% of salary costs (FEC) + up to £10,000 research expenses · Deadline: Annual (the 2026-27 outline stage closed September 30, 2026) · For: Postdocs / ECRs
 
 ### ByteDance
 
@@ -157,6 +153,11 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 ### Chan Zuckerberg Initiative
 
 - **[Chan Zuckerberg Initiative - Science](https://chanzuckerberg.com/science/)** — Variable (typically millions) · Deadline: Varies by program · For: Faculty / PI, Postdocs / ECRs
+
+### CIHR, NSERC and SSHRC (Canada)
+
+- **[Canada Graduate Research Scholarship – Doctoral (CGRS D)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program)** — CAD $40,000/year for 3 years · Deadline: Apply through your Canadian university (internal deadlines vary) · For: Students / PhD
+- **[Canada Postdoctoral Research Award (CPRA)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program)** — CAD $70,000/year for 2 years · Deadline: Annual (September-October; varies by agency) · For: Postdocs / ECRs
 
 ### Coefficient Giving (formerly Open Philanthropy)
 
@@ -211,7 +212,7 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### Deutsche Forschungsgemeinschaft (DFG)
 
-- **[DFG Emmy Noether Programme](https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/emmy-noether)** — Salary + research costs, ~€1-1.5M over 6 years · Deadline: Rolling · For: Postdocs / ECRs
+- **[DFG Emmy Noether Programme](https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/emmy-noether)** — Own position + funding for an independent junior research group for 6 years (up to 4 years after PhD) · Deadline: Rolling · For: Postdocs / ECRs
 - **[DFG Heisenberg Programme](https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/heisenberg)** — Full salary + project costs (or fellowship), up to 5 years · Deadline: Rolling · For: Postdocs / ECRs, Faculty / PI
 
 ### DigitalOcean
@@ -227,8 +228,7 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### Economic and Social Research Council (UKRI)
 
-- **[ESRC New Investigator Grant](https://www.ukri.org/opportunity/esrc-new-investigator-grant/)** — £100,000-£350,000 (80% FEC), up to 5 years · Deadline: Rolling (responsive mode) · For: Postdocs / ECRs, Faculty / PI
-- **[ESRC Postdoctoral Fellowships](https://www.ukri.org/opportunity/esrc-postdoctoral-fellowships/)** — Salary + research/training costs; up to 9 months full-time (or 18 months part-time) · Deadline: June (annually) · For: Postdocs / ECRs
+- **[ESRC Postdoctoral Fellowships](https://www.ukri.org/opportunity/esrc-postdoctoral-fellowships/)** — Salary + research/training costs; up to 9 months full-time (or 18 months part-time) · Deadline: March (the current call closes March 23, 2027) · For: Postdocs / ECRs
 
 ### Effective Altruism Funds
 
@@ -240,17 +240,17 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### EMBO
 
-- **[EMBO Long-Term Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/)** — ~€5,000/month + travel/family allowances · Deadline: February, August · For: Postdocs / ECRs
+- **[EMBO Postdoctoral Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/)** — Salary or stipend (rate set by host country) + relocation and child allowances, up to 2 years · Deadline: Year-round; next cut-off January 22, 2027 · For: Postdocs / ECRs
 
 ### EPSRC
 
-- **[EPSRC New Investigator Awards](https://www.ukri.org/councils/epsrc/guidance-for-applicants/types-of-funding-we-offer/)** — Up to £250,000 · Deadline: Rolling · For: Faculty / PI
+- **[EPSRC New Investigator Awards](https://www.ukri.org/opportunity/epsrc-new-investigator-award-applicant-led-mode/)** — No upper limit (EPSRC funds 80% FEC) · Deadline: Rolling (open, no closing date) · For: Faculty / PI
 
 ### European Commission
 
 - **[Horizon Europe Research and Innovation Actions](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en)** — Variable (€3-10 million typical) · Deadline: Multiple calls throughout year · For: Faculty / PI
-- **[Marie Skłodowska-Curie Individual Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)** — €5,000/month + mobility allowance · Deadline: September (annually) · For: Postdocs / ECRs
-- **[MSCA Doctoral Networks](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks)** — ~€3-4M per network; €593M total for 2026 call · Deadline: November (annually) · For: Students / PhD, Faculty / PI
+- **[Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)** — €6,350/month living allowance (adjusted by country) + €710/month mobility allowance · Deadline: September (2027 call opens April 7, closes September 8, 2027) · For: Postdocs / ECRs
+- **[MSCA Doctoral Networks](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks)** — Funded PhD positions: €4,250/month living allowance (adjusted by country) + mobility allowance · Deadline: Network proposals: November (the 2027 call closes November 23, 2027); PhD positions are advertised on EURAXESS · For: Students / PhD, Faculty / PI
 
 ### European Innovation Council (EIC)
 
@@ -259,9 +259,9 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### European Research Council
 
-- **[ERC Advanced Grant](https://erc.europa.eu/funding/advanced-grants)** — €2.5 million over 5 years · Deadline: Typically May · For: Faculty / PI
-- **[ERC Consolidator Grant](https://erc.europa.eu/funding/consolidator-grants)** — €2 million over 5 years · Deadline: Typically January · For: Faculty / PI
-- **[ERC Starting Grant](https://erc.europa.eu/funding/starting-grants)** — €1.5 million over 5 years · Deadline: Typically October · For: Faculty / PI, Postdocs / ECRs
+- **[ERC Advanced Grant](https://erc.europa.eu/apply-grant/advanced-grant)** — €2.5 million over 5 years · Deadline: Late August (the 2027 call opens May 27 and closes August 26, 2027) · For: Faculty / PI
+- **[ERC Consolidator Grant](https://erc.europa.eu/apply-grant/consolidator-grant)** — €2 million over 5 years · Deadline: Typically January (the 2027 call closes January 12, 2027) · For: Faculty / PI
+- **[ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant)** — €1.5 million over 5 years · Deadline: Typically October · For: Faculty / PI, Postdocs / ECRs
 
 ## F
 {: #letter-f }
@@ -352,10 +352,6 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 - **[Intel Rising Star Faculty Award](https://www.intel.com/content/www/us/en/research/academic-collaborations.html)** — $50,000 · Deadline: Annual (varies) · For: Faculty / PI, Postdocs / ECRs
 
-### Internet Archive
-
-- **[Internet Archive Scholar Program](https://blog.archive.org/category/books-archive/internet-archive-scholar/)** — Free access to resources · Deadline: Rolling applications · For: Students / PhD, Faculty / PI
-
 ### Israel Science Foundation (ISF)
 
 - **[Israel Science Foundation (ISF) Research Grants](https://www.isf.org.il/)** — ~ILS 180,000–198,000/year per grant (field-dependent) · Deadline: November (annual competition, pre-registration ~Nov) · For: Faculty / PI, Postdocs / ECRs
@@ -381,7 +377,7 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### Knut and Alice Wallenberg Foundation
 
-- **[Wallenberg Academy Fellows](https://kaw.wallenberg.org/en/wallenberg-academy-fellows)** — SEK 5-15.6M over 5 years · Deadline: Biennial (nomination by Swedish universities) · For: Postdocs / ECRs, Faculty / PI
+- **[Wallenberg Academy Fellows](https://kaw.wallenberg.org/en/wallenberg-academy-fellows)** — SEK 9M (theoretical) or SEK 10M (experimental) over 5 years; more for researchers recruited from abroad · Deadline: Every two years; universities nominate candidates (next nominations due September 15, 2028) · For: Postdocs / ECRs, Faculty / PI
 
 ## L
 {: #letter-l }
@@ -392,7 +388,7 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### Leverhulme Trust
 
-- **[Leverhulme Trust Research Fellowships](https://www.leverhulme.ac.uk/research-fellowships)** — Salary + £6,000 research expenses · Deadline: January (annually) · For: Faculty / PI, Postdocs / ECRs
+- **[Leverhulme Trust Research Fellowships](https://www.leverhulme.ac.uk/research-fellowships)** — Up to £70,000 for replacement salary and/or research costs (3-24 months) · Deadline: Annual (the 2026 round closed November 5, 2026) · For: Faculty / PI, Postdocs / ECRs
 
 ### Linux Foundation
 
@@ -471,7 +467,7 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 ### National Institutes of Health
 
 - **[NIH F31 Predoctoral Fellowship](https://researchtraining.nih.gov/programs/fellowships/f31)** — NRSA predoctoral stipend + tuition and fees allowance · Deadline: April 8, August 8, December 8 · For: Students / PhD
-- **[NIH K99/R00 Pathway to Independence Award](https://grants.nih.gov/grants/guide/pa-files/PA-23-146.html)** — Up to $249,000 (K99) + $249,000/year (R00) · Deadline: February, June, October · For: Postdocs / ECRs
+- **[NIH K99/R00 Pathway to Independence Award](https://grants.nih.gov/grants/guide/pa-files/PA-23-146.html)** — K99 phase capped by each NIH institute (e.g., $90,000/year at NIDDK); R00 phase up to $249,000/year · Deadline: February, June, October · For: Postdocs / ECRs
 - **[NIH R01 Research Project Grant](https://grants.nih.gov/grants/funding/r01.htm)** — Variable (typically $250,000-$500,000/year) · Deadline: Rolling (multiple cycles) · For: Faculty / PI, Postdocs / ECRs
 
 ### National Natural Science Foundation of China (NSFC)
@@ -480,7 +476,7 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### National Research Foundation Singapore
 
-- **[NRF Fellowship (Singapore)](https://www.nrf.gov.sg/programmes/nrf-fellowship)** — Up to S$3.5 million over 5 years · Deadline: Typically June · For: Faculty / PI, Postdocs / ECRs
+- **[NRF Fellowship (Singapore)](https://www.nrf.gov.sg/grants/nrff/)** — Five-year research grant (personnel, equipment and consumables) · Deadline: Typically June · For: Faculty / PI, Postdocs / ECRs
 
 ### National Science Foundation
 
@@ -548,15 +544,15 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### Research Grants Council of Hong Kong (RGC)
 
-- **[Hong Kong PhD Fellowship Scheme (HKPFS)](https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/)** — HK$340,800/year stipend + HK$14,200 travel allowance, for 3 years · Deadline: December 1 (annually) · For: Students / PhD
+- **[Hong Kong PhD Fellowship Scheme (HKPFS)](https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/)** — HK$344,400/year stipend + HK$14,400/year travel allowance, for up to 3 years · Deadline: December 1 (annually) · For: Students / PhD
 
 ### Royal Society
 
-- **[Royal Society University Research Fellowships](https://royalsociety.org/grants-schemes-awards/grants/university-research/)** — Up to 8 years of salary + research costs · Deadline: September (annually) · For: Postdocs / ECRs
+- **[Royal Society University Research Fellowships](https://royalsociety.org/grants/university-research/)** — Up to £1,907,400 over 8 years (salary + research costs) · Deadline: September (annually) · For: Postdocs / ECRs
 
 ### Royal Society Te Apārangi
 
-- **[Marsden Fund](https://www.royalsociety.org.nz/what-we-do/funds-and-opportunities/marsden)** — Fast-Start: NZ$120,000/year for 3 years; Standard: flexible, 3 years · Deadline: Annual round (EOIs typically early year); 2026 is the final round · For: Students / PhD, Postdocs / ECRs, Faculty / PI
+- **[Marsden Fund](https://www.royalsociety.org.nz/what-we-do/funds-and-opportunities/marsden)** — Fast-Start: NZ$120,000/year for 3 years; Standard: flexible, 3 years (2026 round) · Deadline: No 2027 round: MBIE's one-off Transition Research Fund 2027 takes its place (Talent Development closes February 3, 2027; Projects closes April 28, 2027) · For: Students / PhD, Postdocs / ECRs, Faculty / PI
 
 ## S
 {: #letter-s }
@@ -604,7 +600,6 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### Swiss National Science Foundation (SNSF)
 
-- **[SNSF Ambizione](https://www.snf.ch/en/N18L3oGWomTSSGkF/funding/careers/ambizione)** — Salary + up to CHF 250,000 project funds over 4 years · Deadline: November (annually) · For: Postdocs / ECRs
 - **[SNSF Starting Grants](https://www.snf.ch/en/w728UqT1Yw256Mz2/funding/careers/snsf-starting-grants)** — Up to CHF 1M project funds + salary over 5 years · Deadline: May (annually) · For: Postdocs / ECRs, Faculty / PI
 
 ### São Paulo Research Foundation (FAPESP)
@@ -636,7 +631,7 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### UK Research and Innovation
 
-- **[UKRI Future Leaders Fellowships](https://www.ukri.org/opportunity/future-leaders-fellowships/)** — £1-1.5 million over 4-7 years · Deadline: Varies (typically biannual) · For: Postdocs / ECRs, Faculty / PI
+- **[UKRI Future Leaders Fellowships](https://www.ukri.org/apply-for-funding/our-fellowship-opportunities/future-leaders-fellowships/)** — Four years of funding (80% FEC, no fixed maximum), with an option to apply for up to three more years · Deadline: Varies by round · For: Postdocs / ECRs, Faculty / PI
 
 ### Unitary Foundation
 
@@ -654,8 +649,7 @@ All 181 curated grants, grouped by the 132 organizations that fund them (A–Z).
 
 ### Wellcome Trust
 
-- **[Wellcome Trust Career Development Awards](https://wellcome.org/grant-funding/schemes/career-development-awards)** — £1-2 million over 5 years · Deadline: Rolling · For: Postdocs / ECRs
-- **[Wellcome Trust Senior Research Fellowships](https://wellcome.org/grant-funding/schemes/senior-research-fellowships)** — Up to £3 million over 5-8 years · Deadline: Rolling · For: Faculty / PI
+- **[Wellcome Trust Career Development Awards](https://wellcome.org/research-funding/schemes/wellcome-career-development-awards)** — Salary + research costs, usually for 8 years (annual costs usually under £250,000, excluding salary) · Deadline: Rolling · For: Postdocs / ECRs
 
 ## Z
 {: #letter-z }

@@ -176,7 +176,7 @@ Spotted a missing grant? It takes two minutes to add — just [suggest a grant](
 
 <div class="ag-cta">
   <h2>Ready to find your funding? 🚀</h2>
-  <p>Search 180+ grants from 130+ funders worldwide and find the one that fits you.</p>
+  <p>Search 170+ grants from 130+ funders worldwide and find the one that fits you.</p>
   <a class="ag-btn ag-btn-primary" href="{{ '/docs/search' | relative_url }}">Search all grants →</a>
 </div>
 

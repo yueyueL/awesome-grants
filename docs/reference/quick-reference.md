@@ -39,8 +39,7 @@ permalink: /docs/quick-reference
 
 | Grant | Organization | Amount | Duration | Deadline | Citizenship |
 |-------|--------------|--------|----------|----------|-------------|
-| [Marie Curie ITN](https://marie-sklodowska-curie-actions.ec.europa.eu/) | EU | €60K+/yr | 3-4 years | Rolling | Any (work in EU) |
-| [EMBO Fellowships](https://www.embo.org/funding/fellowships-awards-and-career-support/) | EMBO | Variable | 2 years | Multiple | European/Intl |
+| [MSCA Doctoral Networks](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks) | EU | €4,250/month living allowance + mobility allowance | Varies by position | PhD positions advertised on EURAXESS | Any (mobility rules apply) |
 
 ---
 
@@ -52,8 +51,8 @@ permalink: /docs/quick-reference
 |-------|--------------|--------|--------------|----------|--------------|-------------|
 | [NIH K99/R00](https://researchtraining.nih.gov/programs/career-development/k99-r00) | NIH | R00 up to $249K/yr; K99 cap varies | Postdoc → Faculty | 5 years total | ~20-25% | US/PR |
 | [NSF Postdoc](https://www.nsf.gov/funding/postdocs) | NSF | Varies (PRFB: $110K/yr total) | Postdoc | 2-3 years | ~15-20% | US only |
-| [ERC Starting](https://erc.europa.eu/funding/starting-grants) | EU | Up to €1.5M | 2-7 yrs post-PhD | 5 years | ~13% | Any (work in EU) |
-| [EMBO Postdoc](https://www.embo.org/funding/fellowships-awards-and-career-support/postdoctoral-fellowships/) | EMBO | €86K/yr | Postdoc | 2 years | ~15% | European/Intl |
+| [ERC Starting](https://erc.europa.eu/apply-grant/starting-grant) | EU | Up to €1.5M | 0-10 yrs post-PhD | 5 years | ~13% | Any (work in EU) |
+| [EMBO Postdoc](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/) | EMBO | Salary or stipend (rates vary by country) | Postdoc | 2 years | ~15% | European/Intl |
 | [HFSP Postdoc](https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships) | HFSP | $60K+ | Postdoc | 3 years | ~10% | International |
 
 **Quick Tips:**
@@ -81,8 +80,8 @@ permalink: /docs/quick-reference
 |-------|--------------|--------|-------------|----------|--------------|----------|
 | [NSF CAREER](https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program) | NSF | From $400K | Pre-tenure | 5 years | ~20-25% | July (varies) |
 | [NIH R01](https://grants.nih.gov/grants/funding/r01.htm) | NIH | $250K-$500K/yr | Any faculty | 3-5 years | ~20% new, ~30% renewal | Rolling |
-| [ERC Consolidator](https://erc.europa.eu/funding/consolidator-grants) | EU | Up to €2M | 7-12 yrs post-PhD | 5 years | ~13% | February |
-| [UKRI Future Leaders](https://www.ukri.org/what-we-do/developing-people-and-skills/future-leaders-fellowships/) | UKRI | £900K-£1.5M | Early-career | 4-7 years | ~10% | Multiple rounds |
+| [ERC Consolidator](https://erc.europa.eu/apply-grant/consolidator-grant) | EU | Up to €2M | 5-15 yrs post-PhD | 5 years | ~13% | January |
+| [UKRI Future Leaders](https://www.ukri.org/apply-for-funding/our-fellowship-opportunities/future-leaders-fellowships/) | UKRI | No fixed maximum (80% FEC) | Early-career | 4 years (+ up to 3) | ~10% | Multiple rounds |
 | [Sloan Fellowship](https://sloan.org/fellowships) | Sloan Foundation | $75K | Within 6 yrs of PhD | 2 years | ~5% | September |
 
 **Quick Tips:**
@@ -110,7 +109,7 @@ permalink: /docs/quick-reference
 |-------|--------------|--------|-------|-------------|--------------|
 | [Sovereign Tech Fund](https://www.sovereign.tech/programs/fund) | Germany | Over €50K | Critical infrastructure | Rolling | Selective |
 | [NLnet](https://nlnet.nl/propose/) | Netherlands | €5K-€50K | Internet tech | Continuous | ~20-30% |
-| [Mozilla MOSS](https://www.mozilla.org/en-US/moss/) | Mozilla | $10K-$250K | Open source | RFP-based | Varies by call |
+| [Mozilla Foundation Grants](https://www.mozillafoundation.org/en/what-we-do/grantmaking/) | Mozilla Foundation | Varies by program | Varies by program | Program-based calls | Varies by call |
 | [Prototype Fund](https://prototypefund.de/en/) | Germany | Up to €47.5K | Civic tech | Multiple rounds | ~10-15% |
 | [GitHub Sponsors](https://github.com/sponsors) | GitHub | Variable | Community-funded | Continuous | N/A |
 

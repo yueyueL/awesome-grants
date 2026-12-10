@@ -23,7 +23,7 @@ Support for fundamental research across all disciplines
 
 ### [ARC DECRA](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra)
 
-**Organization**: Australian Research Council | **Amount**: A$465,000 over 3 years | **Audience**: Postdocs / ECRs
+**Organization**: Australian Research Council | **Amount**: Salary + up to A$50,000/year project costs for 3 years | **Audience**: Postdocs / ECRs
 
 Discovery Early Career Researcher Award
 
@@ -31,7 +31,7 @@ Discovery Early Career Researcher Award
 
 ### [ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes)
 
-**Organization**: Australian Research Council | **Amount**: A$1.1 million over 4 years | **Audience**: Faculty / PI
+**Organization**: Australian Research Council | **Amount**: Salary + up to A$60,000/year project funding for 4 years | **Audience**: Faculty / PI
 
 For mid-career researchers to undertake research in Australia
 

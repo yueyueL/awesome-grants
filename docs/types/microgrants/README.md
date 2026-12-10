@@ -100,13 +100,6 @@ Microgrants are small, flexible funding opportunities designed for quick experim
 
 ### Academic Resources
 
-**[Internet Archive Scholar Program](https://blog.archive.org/category/books-archive/internet-archive-scholar/)**
-- Amount: Free access to resources
-- Deadline: Rolling applications
-- Region: Global
-- Domains: All fields
-- Description: Free access to books and resources for scholars
-
 ---
 
 ## Why Apply for Microgrants?

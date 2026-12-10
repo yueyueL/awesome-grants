@@ -58,9 +58,9 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 
 ### Postdocs / Early Career Researchers
 
-**[Marie Skłodowska-Curie Individual Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)**
-- Amount: €5,000/month + mobility allowance
-- Deadline: September (annually)
+**[Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)**
+- Amount: €6,350/month living allowance (adjusted by country) + €710/month mobility allowance
+- Deadline: September (2027 call opens April 7, closes September 8, 2027)
 - Region: EU / Horizon, Global
 - Domains: All fields
 - Description: Postdoctoral fellowships for researchers of any nationality
@@ -79,9 +79,9 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 - Domains: All NSF disciplines
 - Description: Postdoctoral fellowships across NSF disciplines
 
-**[EMBO Long-Term Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/)**
-- Amount: ~€5,000/month + travel/family allowances
-- Deadline: February, August
+**[EMBO Postdoctoral Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/)**
+- Amount: Salary or stipend (rate set by host country) + relocation and child allowances, up to 2 years
+- Deadline: Year-round; next cut-off January 22, 2027
 - Region: EU / Horizon, Global
 - Domains: Life Sciences
 - Description: Postdoctoral fellowships in life sciences
@@ -108,36 +108,36 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 - Description: Postdoctoral fellowships for research in Japan
 
 **[ARC DECRA (Australia)](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra)**
-- Amount: A$465,000 over 3 years
-- Deadline: March (annually)
+- Amount: Salary + up to A$50,000/year project costs for 3 years
+- Deadline: Being replaced by ARC Initiate Fellowships (expected to open in Q2 2027)
 - Region: Australia
 - Domains: All fields
 - Description: Discovery Early Career Researcher Award
 
 **[NRF Fellowship (Singapore)](https://www.nrf.gov.sg/grants/nrff/)**
-- Amount: Up to S$3.5 million over 5 years
+- Amount: Five-year research grant (personnel, equipment and consumables)
 - Deadline: Typically June
 - Region: Singapore
 - Domains: All fields
 - Description: For outstanding early-career researchers to start independent careers in Singapore
 
-**[Royal Society University Research Fellowships](https://royalsociety.org/grants-schemes-awards/grants/university-research/)**
-- Amount: Up to 8 years of salary + research costs
+**[Royal Society University Research Fellowships](https://royalsociety.org/grants/university-research/)**
+- Amount: Up to £1,907,400 over 8 years (salary + research costs)
 - Deadline: September (annually)
 - Region: UK
 - Domains: Natural sciences
 - Description: For outstanding early career scientists
 
-**[Wellcome Trust Career Development Awards](https://wellcome.org/grant-funding/schemes/career-development-awards)**
-- Amount: £1-2 million over 5 years
+**[Wellcome Trust Career Development Awards](https://wellcome.org/research-funding/schemes/wellcome-career-development-awards)**
+- Amount: Salary + research costs, usually for 8 years (annual costs usually under £250,000, excluding salary)
 - Deadline: Rolling
 - Region: UK
 - Domains: Biomedical science
 - Description: For postdocs and early career researchers in biomedical science
 
 **[British Academy Postdoctoral Fellowships](https://www.thebritishacademy.ac.uk/funding/postdoctoral-fellowships/)**
-- Amount: 3 years salary + research costs (£350k total)
-- Deadline: October (annually)
+- Amount: 3 years: 80% of salary costs (FEC) + up to £10,000 research expenses
+- Deadline: Annual (the 2026-27 outline stage closed September 30, 2026)
 - Region: UK
 - Domains: Humanities and social sciences
 - Description: For early career researchers in humanities and social sciences
@@ -158,9 +158,9 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 
 ### Faculty / Principal Investigators
 
-**[UKRI Future Leaders Fellowships](https://www.ukri.org/what-we-do/developing-people-and-skills/future-leaders-fellowships/)**
-- Amount: £1-1.5 million over 4-7 years
-- Deadline: Varies (typically biannual)
+**[UKRI Future Leaders Fellowships](https://www.ukri.org/apply-for-funding/our-fellowship-opportunities/future-leaders-fellowships/)**
+- Amount: Four years of funding (80% FEC, no fixed maximum), with an option to apply for up to three more years
+- Deadline: Varies by round
 - Region: UK
 - Domains: All fields
 - Description: Support for early career researchers and innovators
@@ -187,21 +187,21 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 - Description: For early-career biomedical researchers
 
 **[Leverhulme Trust Research Fellowships](https://www.leverhulme.ac.uk/research-fellowships)**
-- Amount: Salary + £6,000 research expenses
-- Deadline: January (annually)
+- Amount: Up to £70,000 for replacement salary and/or research costs (3-24 months)
+- Deadline: Annual (the 2026 round closed November 5, 2026)
 - Region: UK
 - Domains: All fields
 - Description: For experienced researchers to undertake significant research
 
 **[Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship)**
-- Amount: €2,670-€3,170/month
-- Deadline: Rolling applications
+- Amount: €3,000/month (postdocs) or €3,600/month (experienced researchers)
+- Deadline: Three calls a year; the next opens March 15, 2027
 - Region: Germany (for research)
 - Domains: All fields
 - Description: Research stays in Germany for experienced researchers
 
 **[ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes)**
-- Amount: A$1.1 million over 4 years
+- Amount: Salary + up to A$60,000/year project funding for 4 years
 - Deadline: Varies
 - Region: Australia
 - Domains: All fields
@@ -213,13 +213,6 @@ Fellowships are prestigious awards that provide comprehensive support for indivi
 - Region: Global
 - Domains: Life sciences, physical sciences, mathematics
 - Description: Recognition and support for women scientists
-
-**[Wellcome Trust Senior Research Fellowships](https://wellcome.org/grant-funding/schemes/senior-research-fellowships)**
-- Amount: Up to £3 million over 5-8 years
-- Deadline: Rolling
-- Region: UK
-- Domains: Biomedical science
-- Description: For exceptional researchers with independent track record
 
 **[O'Shaughnessy Fellowships](https://www.osvfellowship.com/)**
 - Amount: Up to $100,000 (equity-free)

@@ -26,7 +26,7 @@ A comprehensive collection of resources for grant seekers including researchers,
 
 | Institution | Resource | Description | Link |
 |------------|----------|-------------|------|
-| **Stanford University** | Grant Writing Academy | Comprehensive video tutorials, templates, and bootcamps for NSF and NIH applications | [Visit](https://vpge.stanford.edu/resources/grant-writing-academy) |
+| **Stanford University** | Grant Writing Academy | Comprehensive video tutorials, templates, and bootcamps for NSF and NIH applications | [Visit](https://grantwriting.stanford.edu/) |
 | **Stanford Medicine** | Grant Writing Resources | The science and art of grant writing | [Visit](https://med.stanford.edu/researchofficebulletin/topics/The-science-and-art-of-grant-writing.html) |
 | **MIT** | Communication Lab | Detailed guides on proposal structure with clear success criteria | [Visit](https://mitcommlab.mit.edu/) |
 | **University of Oregon** | NSF Proposal Writing | 90-minute video trainings and templates | [Visit](https://research.uoregon.edu/plan/plan-project/proposal-development/national-science-foundation-proposal-writing-resources) |
