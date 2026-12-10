@@ -1,918 +1,688 @@
 ---
 layout: default
 title: Grants by Organization
-nav_order: 10
+nav_order: 9
 permalink: /docs/by-organization
 ---
 
 # 🏛️ Browse by Organization
 
-Find grants from specific funding agencies and foundations.
+All 182 curated grants, grouped by the 139 organizations that fund them (A–Z). Looking for something specific? [Search all grants](../search/README.md) instead.
+{: .ag-section-intro }
 
-<div class="info-box">
-  <strong>📚 Quick Navigation:</strong><br>
-  • <a href="#federal-agencies">Federal Agencies</a> (29 grants)<br>
-  • <a href="#foundations">Foundations</a><br>
-  • <a href="#all-organizations">All Organizations</a>
-</div>
+[0–9](#num) · [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w)
 
----
+{: .note }
+> Amounts and deadlines change. Always confirm the details on the funder's official page before applying.
 
-## Federal Agencies
+## 0–9
+{: #num }
 
-<span class="badge badge-blue">29 grants</span> <span class="badge badge-purple">5 agencies</span>
+### 1517 Fund
 
-### DARPA - Biological Technologies Office
+- **[1517 Fund](https://www.1517fund.com/)** — Variable (equity investment) · Deadline: Rolling applications · For: Students / PhD, Indie builders / microgrants
 
-**1 opportunities**
+## A
+{: #letter-a }
 
-#### [Biological Technologies](https://www.grants.gov/search-results-detail/HR001126S0003)
+### ACM SIGCHI
 
-- **Organization**: DARPA - Biological Technologies Office
-- **Amount**: Variable
-- **Deadline**: 09/30/2026
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **[ACM SIGCHI Development Fund](https://sigchi.org/grants/development-fund/)** — Up to $5,000 · Deadline: Rolling applications · For: Students / PhD, Postdocs / ECRs
 
+### ACM SIGGRAPH
 
----
+- **[SIGGRAPH Conference Grants](https://www.siggraph.org/grants/)** — Variable · Deadline: Before conference · For: Students / PhD
 
-### DOT - Federal Railroad Administration
+### ACM SIGPLAN
 
-**3 opportunities**
+- **[ACM SIGPLAN Professional Activities Committee (PAC) Grants](https://www.sigplan.org/PAC/)** — Typically $1,000-$2,500 · Deadline: Rolling applications · For: Students / PhD
 
-#### [FY24 Port of Rosedale Multimodal Expansion: Great River Railroad Restoration Project](https://www.grants.gov/search-results-detail/FR-CCD-24-010)
+### Advanced Research and Invention Agency (ARIA)
 
-- **Organization**: DOT - Federal Railroad Administration
-- **Amount**: Variable
-- **Deadline**: 11/21/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **[ARIA Safeguarded AI (Mathematics for Safe AI)](https://aria.org.uk/opportunity-spaces/mathematics-for-safe-ai/safeguarded-ai/funding)** — Grants up to £3.5M per team (programme backed by £59M; £20M cybersecurity call) · Deadline: Cybersecurity call deadline Jul 1, 2026 · For: Faculty / PI, Indie builders / microgrants
 
-#### [FY26-National Network IIJA Supplemental Cooperative Agreement to the National Railroad Passenger Corporation](https://www.grants.gov/search-results-detail/FR-AMT-26-002)
+### Agence Nationale de la Recherche (ANR)
 
-- **Organization**: DOT - Federal Railroad Administration
-- **Amount**: Variable
-- **Deadline**: 11/18/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **[ANR Young Researchers Programme (JCJC)](https://anr.fr/en/call-for-proposals-details/call/programme-jeunes-chercheuses-et-jeunes-chercheurs-jcjc/)** — €200K–400K over ~48 months (+€75K ERC prep option) · Deadline: October (pre-proposals, annually) · For: Postdocs / ECRs, Faculty / PI
 
-#### [FY26-Northeast Corridor IIJA Supplemental Cooperative Agreement to the National Railroad Passenger Corporation](https://www.grants.gov/search-results-detail/FR-AMT-26-001)
+### Agency for Science, Technology and Research
 
-- **Organization**: DOT - Federal Railroad Administration
-- **Amount**: Variable
-- **Deadline**: 11/18/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **[A*STAR Investigatorship (Singapore)](https://www.a-star.edu.sg/Scholarships/for-graduate-studies/a-star-investigatorship)** — Up to S$3 million over 5 years · Deadline: Typically twice a year · For: Faculty / PI
 
+### AI Grant
 
----
+- **[AI Grant](https://aigrant.org/)** — $2,500-$5,000 · Deadline: Varies · For: Indie builders / microgrants, Students / PhD
 
-### DOT Federal Highway Administration 
+### AI Safety Camp
 
-**1 opportunities**
+- **[AI Safety Camp](https://www.aisafety.camp/)** — Typical stipends ~$1K/team member, ~$1.5K/research lead (funding-dependent) · Deadline: Cohort-based (virtual edition Aug 15-30, 2026) · For: Students / PhD, Indie builders / microgrants
 
-#### [2026 Tribal Transportation Program Safety Fund](https://www.grants.gov/search-results-detail/2026TTPSF)
+### Alexander von Humboldt Foundation
 
-- **Organization**: DOT Federal Highway Administration 
-- **Amount**: Variable
-- **Deadline**: 01/15/2026
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-
----
-
-### National Energy Technology Laboratory
-
-**4 opportunities**
-
-#### [Improving Efficiency, Reliability, and Flexibility of Coal-Based Power Plants](https://www.grants.gov/search-results-detail/DE-FOA-0003606)
-
-- **Organization**: National Energy Technology Laboratory
-- **Amount**: Variable
-- **Deadline**: 01/07/2026
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Infrastructure Investment and Jobs Act (IIJA) &ndash; Mines &amp; Metals Capacity Expansion &ndash; Piloting Byproduct Critical Minerals and Materials Recovery at Domestic Industrial Facilities](https://www.grants.gov/search-results-detail/DE-FOA-0003583)
-
-- **Organization**: National Energy Technology Laboratory
-- **Amount**: Variable
-- **Deadline**: 12/15/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Infrastructure Investment and Jobs Act (IIJA): Mine of the Future - Proving Ground Initiative](https://www.grants.gov/search-results-detail/DE-FOA-0003390)
-
-- **Organization**: National Energy Technology Laboratory
-- **Amount**: Variable
-- **Deadline**: 12/15/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Request for Information (RFI): Accelerating Speed to Power/Winning the Artificial Intelligence Race: Federal Action to Rapidly Expand Grid Capacity and Enable Electricity Demand Growth](https://www.grants.gov/search-results-detail/DE-FOA-0003574)
-
-- **Organization**: National Energy Technology Laboratory
-- **Amount**: Variable
-- **Deadline**: 11/21/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-
----
-
-### National Science Foundation
-
-**20 opportunities**
-
-#### [Accelerating Research Translation (ART)](https://www.nsf.gov/funding/opportunities/art-accelerating-research-translation)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports institutions of higher education in building capacity, infrastructure and training to accelerate research translation, strengthen technology transfer and create sustained economic and societa...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Computer and Information Science and Engineering : Future Computing Research (Future CoRe)](https://www.nsf.gov/funding/opportunities/future-core-computer-information-science-engineering-future-computing)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports foundational and interdisciplinary research across all aspects of computing, communication and information science and engineering to advance the future of technology, systems and human-cente...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Computing Education Research](https://www.nsf.gov/funding/opportunities/computing-education-research)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports innovative research and community efforts to improve computing and AI education at all levels, strengthen pathways to the future workforce and build sustainable research communities.Supports ...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Cyber-Physical System Foundations and Connected Communities (CPS)](https://www.nsf.gov/funding/opportunities/cps-cyber-physical-system-foundations-connected-communities)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports foundational and community-driven research that integrates computation, physical systems and human interaction to create reliable, resilient cyber-physical systems that enhance quality of lif...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [ExLENT and ATE Supplement Opportunity “Expanding AI Career and Skilled Technical Workforce Opportunities in Support of High School Students”](https://www.nsf.gov/funding/opportunities/dcl-exlent-ate-supplement-opportunity-expanding-ai-career)
-
-- **Organization**: National Science Foundation
-- **Description**: Invites supplemental funding requests from current ExLENT and ATE awardees for education-industry collaboration supporting AI-focused career and skill building learning opportunities for high school s...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Expanding K-12 Resources For AI Education](https://www.nsf.gov/funding/opportunities/dcl-expanding-k-12-resources-ai-education)
-
-- **Organization**: National Science Foundation
-- **Description**: Invites supplemental funding requests to current NSF awardees in certain NSF directorates to support the expansion of K-12 resources for AI education.Invites supplemental funding requests to current N...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Foundations for Operating the National Artificial Intelligence Research Resource: the NAIRR Operations Center (NAIRR-OC)](https://www.nsf.gov/funding/opportunities/nairr-oc-foundations-operating-national-artificial-intelligence)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports the creation of an operations center to manage and expand the National AI Research Resource, providing U.S. researchers and educators sustained access to advanced AI tools, data and expertise...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Incorporating Human Behavior in Epidemiological Models (IHBEM)](https://www.nsf.gov/funding/opportunities/ihbem-incorporating-human-behavior-epidemiological-models)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports interdisciplinary research that integrates human behavior and social processes into mathematical epidemiological models to improve the accuracy and usefulness of public health interventions a...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Integrated Data Systems & Services (IDSS)](https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports national-scale data infrastructure that powers open, data-intensive and AI-driven research and education by funding the development, expansion and planning of integrated systems and services ...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports fellowships for outstanding graduate students who are pursuing full-time, research-based masters and doctoral degrees in science, technology, engineering or math (STEM), including education.S...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [NSF National Innovation Corps Teams (NSF National I-Corps (TM) Teams) program](https://www.nsf.gov/funding/opportunities/nsf-national-innovation-corps-teams-nsf-national-i-corps-tm)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports NSF-funded researchers with entrepreneurial training, mentoring and funding to accelerate the translation of technologies from foundational research into emerging products, processes and serv...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [NSF STEM K-12 (STEM K-12)](https://www.nsf.gov/funding/opportunities/stem-k-12-nsf-stem-k-12)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports research and development to advance STEM teaching and learning in K-12 formal and informal settings, leveraging AI and emerging technologies to build knowledge, create tools and strengthen th...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [NSF-UKRI/EPSRC Lead Agency Opportunity on Understanding and Exploiting Quantum Information in Chemical Systems](https://www.nsf.gov/funding/opportunities/dcl-nsf-ukriepsrc-lead-agency-opportunity-understanding-0)
-
-- **Organization**: National Science Foundation
-- **Description**: Invites collaborative U.S.-U.K. research proposals focused on advancing quantum information science in chemical systems, promoting transatlantic partnerships by allowing a single submission and merit ...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [National Science Foundation Translation to Practice (NSF TTP)](https://www.nsf.gov/funding/opportunities/nsf-ttp-national-science-foundation-translation-practice)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports use-inspired research, translational activities and partnerships that turn scientific discoveries into real-world solutions. Researchers can gain market insights, launch commercial applicatio...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Smart Health and Biomedical Research in the Era of Artificial Intelligence and Advanced Data Science (SCH)](https://www.nsf.gov/funding/opportunities/sch-smart-health-biomedical-research-era-artificial-intelligence)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports high-risk, high-reward interdisciplinary research that combines computing, engineering, data science and behavioral and cognitive sciences to tackle biomedical and public health challenges an...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Supplemental Funding Requests to Support K-12 Artificial Intelligence Teams for the Presidential AI Challenge through Community-based Partnerships](https://www.nsf.gov/funding/opportunities/dcl-supplemental-funding-requests-support-k-12-artificial)
-
-- **Organization**: National Science Foundation
-- **Description**: Invites supplemental funding requests from current awardees in the Directorate for STEM Education to support the Presidential Initiative on Advancing Artificial Intelligence Education for American You...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Test Bed: Toward a Network of Programmable Cloud Laboratories (PCL Test Bed)](https://www.nsf.gov/funding/opportunities/pcl-test-bed-test-bed-toward-network-programmable-cloud-laboratories)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports the development and operation of a national network of AI-powered, remotely accessible laboratories to accelerate scientific discovery, enhance reproducibility and improve access to advanced ...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [The Research on Research Security Program (RoRS)](https://www.nsf.gov/funding/opportunities/rors-research-research-security-program)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports interdisciplinary, evidence-based research to enhance understanding of security risks, practices and policies to safeguard the U.S. research enterprise and foster a strong academic field in r...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [U.S.-UK Center-to-Centre Collaboration Opportunities for Artificial Intelligence and Quantum Information Science and Technology](https://www.nsf.gov/funding/opportunities/dcl-us-uk-center-centre-collaboration-opportunities-artificial)
-
-- **Organization**: National Science Foundation
-- **Description**: Encourages supplemental funding requests from current awardees of large-scale NSF investments in the areas of AI and quantum information science and technology (QIST) to facilitate collaboration with ...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Verticals-enabling Intelligent Network Systems (VINES)](https://www.nsf.gov/funding/opportunities/vines-verticals-enabling-intelligent-network-systems)
-
-- **Organization**: National Science Foundation
-- **Description**: Supports research and innovation to enhance wireless communications and intelligent network systems for faster, more reliable user-to-cloud connections, while promoting U.S. leadership in telecommunic...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-
----
-
-## Foundations
-
-<span class="badge badge-purple">Major Foundations</span> <span class="badge badge-green">Curated Collection</span>
-
-Below are key private foundations and philanthropic organizations offering grants from our curated collection.
+- **[Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship)** — €2,670-€3,170/month · Deadline: Rolling applications · For: Postdocs / ECRs, Faculty / PI
 
 ### Alfred P. Sloan Foundation
 
-**Sloan Research Fellowships**
-- **Amount**: $75,000 over 2 years
-- **Eligibility**: Early-career scholars, within 6 years of PhD
-- **Fields**: Physics, Chemistry, Computer Science, Economics, Mathematics, Neuroscience
-- **Website**: [https://sloan.org/fellowships](https://sloan.org/fellowships)
-- **Deadline**: September annually
+- **[Sloan Research Fellowships](https://sloan.org/fellowships)** — $75,000 over 2 years · Deadline: September (annually) · For: Faculty / PI
+
+### Alibaba DAMO Academy
+
+- **[Alibaba Innovative Research (AIR) Program](https://damo.alibaba.com/air/)** — Research funding + data/platform access (amount varies) · Deadline: Annual (varies) · For: Faculty / PI
+
+### Amazon Science
+
+- **[Amazon AI PhD Fellowship](https://www.amazon.science/news/amazon-launches-68-million-ai-phd-fellowship-program)** — 2 years of student funding + AWS credits (part of $68M program) · Deadline: Annual (varies by partner university) · For: Students / PhD
+- **[Amazon Nova AI Challenge](https://www.amazon.science/nova-ai-challenge)** — $250K sponsorship + AWS credits per team; up to $700K in prizes · Deadline: Annual (applications ~Nov-Dec) · For: Students / PhD, Faculty / PI
+
+### Amazon Web Services
+
+- **[AWS Activate](https://aws.amazon.com/startups/credits/)** — $1,000 to $300,000 AWS credits · Deadline: Rolling · For: Indie builders / microgrants
+- **[AWS Imagine Grant for Nonprofits](https://aws.amazon.com/government-education/nonprofits/aws-imagine-grant-program/)** — Cash grants + AWS credits + technical support (varies by award tier) · Deadline: Annual (Round One closes ~June) · For: Indie builders / microgrants
+- **[AWS Public Sector Generative AI Impact Initiative](https://aws.amazon.com/blogs/publicsector/aws-announces-50-million-generative-ai-impact-initiative-for-public-sector-organizations/)** — Part of $50M in AWS credits and expert support · Deadline: Applications open through June 30, 2026 · For: Faculty / PI, Indie builders / microgrants
+
+### American Association for Cancer Research (AACR)
+
+- **[AACR Research Grants](https://www.aacr.org/professionals/research-funding/)** — $50,000–$450,000 (varies by program; fellowships ~$130K over 2 years) · Deadline: Varies by program (rolling throughout the year) · For: Postdocs / ECRs, Faculty / PI, Students / PhD
+
+### American Economic Association
+
+- **[AEA Summer Training Program](https://www.aeaweb.org/about-aea/committees/aeasp)** — $3,250 stipend + 12 college credits; tuition, housing & travel covered · Deadline: January 31 (annually) · For: Students / PhD
+
+### American Geophysical Union (AGU)
+
+- **[AGU Student Travel Grant](https://www.agu.org/honors/fmstg)** — $1,000 (in-person) / $500 (virtual) · Deadline: July-August (for December meeting) · For: Students / PhD
+
+### American Physical Society
+
+- **[APS Innovation Fund Grants](https://www.aps.org/funding-recognition/grant/innovation-fund)** — Up to $50,000 each (up to 5 grants); 18 months · Deadline: Annual theme-based call · For: Students / PhD, Postdocs / ECRs, Faculty / PI
+
+### American Political Science Association (NSF-funded)
+
+- **[APSA Doctoral Dissertation Research Improvement Grants (DDRIG)](https://apsanet.org/programs/doctoral-dissertation-research-improvement-grants/)** — $10,000–$20,000 (20–25 grants/year, +$1,000 travel) · Deadline: June 1 (annually) · For: Students / PhD
+
+### American Sociological Association (NSF-funded)
+
+- **[ASA Doctoral Dissertation Research Improvement Grants (DDRIG)](https://www.asanet.org/academic-professional-resources/asa-grants-and-fellowships/asa-doctoral-dissertation-research-improvement-grants-asa-ddrig/)** — Up to $16,000 (up to 25 awards/year) · Deadline: November (annually) · For: Students / PhD
+
+### AnitaB.org
+
+- **[Grace Hopper Celebration Scholarships](https://ghc.anitab.org/awards-programs/scholarships)** — Full GHC registration + travel/lodging + membership · Deadline: Spring (annually) · For: Students / PhD, Postdocs / ECRs
+
+### Anthropic
+
+- **[Anthropic AI for Science Program](https://www.anthropic.com/news/ai-for-science-program)** — Up to $20,000 in Claude API credits (6 months) · Deadline: Rolling · For: Students / PhD, Postdocs / ECRs, Faculty / PI
+- **[Anthropic Economic Futures Research Awards](https://www.anthropic.com/economic-futures/program)** — $10,000-$50,000 grant + $5,000 Claude API credits · Deadline: Rolling (periodic RFP rounds) · For: Students / PhD, Postdocs / ECRs, Faculty / PI
+- **[Anthropic External Researcher Access Program](https://support.claude.com/en/articles/9125743-what-is-the-external-researcher-access-program)** — Free Claude API credits (volume varies) · Deadline: Rolling (monthly evaluation) · For: Students / PhD, Postdocs / ECRs, Faculty / PI
+- **[Claude for Startups (Anthropic Startup Program)](https://claude.com/programs/startups)** — Up to $100,000+ in Claude API credits (12-month validity) · Deadline: Rolling · For: Indie builders / microgrants
+
+### Arts and Humanities Research Council (UKRI)
+
+- **[AHRC Research Grants & Fellowships (UKRI)](https://www.ukri.org/councils/ahrc/guidance-for-applicants/)** — £300K–£1.5M FEC (80% funded) · Deadline: Rolling (responsive mode) · For: Faculty / PI, Postdocs / ECRs
+
+### Australian Research Council
+
+- **[ARC DECRA (Australia)](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra)** — A$465,000 over 3 years · Deadline: March (annually) · For: Postdocs / ECRs
+- **[ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/arc-future-fellowships)** — A$1.1 million over 4 years · Deadline: Varies · For: Faculty / PI
+
+### Awesome Foundation
+
+- **[Awesome Foundation Microgrants](https://www.awesomefoundation.org/)** — $1,000 · Deadline: Monthly (by chapter) · For: Indie builders / microgrants
+
+## B
+{: #letter-b }
+
+### Baidu
+
+- **[Baidu Scholarship](https://scholarship.baidu.com/)** — RMB 200,000 research funding (~$28K) · Deadline: Annual (varies) · For: Students / PhD
+
+### Baseten
+
+- **[Baseten for Startups](https://www.baseten.co/startup-program/)** — Up to $25K dedicated/training credits + $2.5K Model API credits · Deadline: Rolling · For: Indie builders / microgrants
+
+### Bloomberg
+
+- **[Bloomberg Data Science Ph.D. Fellowship](https://www.bloomberg.com/company/values/tech-at-bloomberg/data-science/academic-engagement-programs/data-science-ph-d-fellowship/)** — Full tuition + $45,000 stipend · Deadline: Annual (mid-December) · For: Students / PhD
+
+### British Academy
+
+- **[British Academy Postdoctoral Fellowships](https://www.thebritishacademy.ac.uk/funding/postdoctoral-fellowships/)** — 3 years salary + research costs (£350k total) · Deadline: October (annually) · For: Postdocs / ECRs
+
+### ByteDance
+
+- **[ByteDance Scholarship Program](https://bytedance-scholarship.myimis.com/scholarship)** — Research grant + mentorship (amount varies) · Deadline: Annual (~June) · For: Students / PhD
+
+## C
+{: #letter-c }
 
 ### Chan Zuckerberg Initiative
 
-**CZI Science Grants**
-- **Amount**: Variable ($50,000-$5M+)
-- **Focus**: Biomedical science, open science, scientific software
-- **Website**: [https://chanzuckerberg.com/science/](https://chanzuckerberg.com/science/)
-- **Deadline**: Rolling/RFP-based
+- **[Chan Zuckerberg Initiative - Science](https://chanzuckerberg.com/science/)** — Variable (typically millions) · Deadline: Varies by program · For: Faculty / PI, Postdocs / ECRs
+
+### Coefficient Giving (formerly Open Philanthropy)
+
+- **[Coefficient Giving — Science and Global Health R&D Fund (formerly Open Philanthropy Scientific Research)](https://coefficientgiving.org/funds/science-and-global-health-rd/)** — Varies widely (project-based; high-impact biomedical R&D) · Deadline: Rolling · For: Faculty / PI, Postdocs / ECRs
+
+### Coefficient Giving / Open Philanthropy
+
+- **[Coefficient Giving (formerly Open Philanthropy) — Technical AI Safety RFP](https://coefficientgiving.org/funds/navigating-transformative-ai/request-for-proposals-technical-ai-safety-research/)** — ~$40M-$140M pool; grants vary (often $50K-$1M+) · Deadline: Rolling (RFP-based) · For: Students / PhD, Postdocs / ECRs, Faculty / PI
+
+### Cohere
+
+- **[Cohere for Startups Program](https://cohere.com/startup-program)** — Up to ~25% discount on enterprise LLM/embedding usage (not fixed credits) · Deadline: Rolling · For: Indie builders / microgrants
+
+### Cohere Labs (formerly Cohere For AI)
+
+- **[Cohere Labs Catalyst Grants (Research Grant Program)](https://cohere.com/research/grants)** — Free Cohere API access / compute credits · Deadline: Rolling · For: Students / PhD, Postdocs / ECRs, Faculty / PI, OSS maintainers
+- **[Cohere Labs Open Science Community](https://cohere.com/research/open-science)** — Free membership (no cash); access to talks, collaborations, and program resources · Deadline: Rolling · For: Students / PhD, Postdocs / ECRs, Faculty / PI, OSS maintainers, Indie builders / microgrants
+
+### Constellation Institute
+
+- **[Constellation Astra Fellowship](https://constellation.org/programs/astra)** — $8,400/month stipend; empirical fellows get ~$15K/month compute · Deadline: Cohort-based (Jan 2026 closed; expression of interest open) · For: Students / PhD, Postdocs / ECRs, Indie builders / microgrants
+- **[Constellation Visiting Fellowship](https://constellation.org/programs/visiting-fellowship)** — No stipend; housing, travel and meals covered · Deadline: Cohort-based (Fall 2026 closed) · For: Postdocs / ECRs, Faculty / PI, Indie builders / microgrants
+
+### Cooperative AI Foundation (CAIF)
+
+- **[Cooperative AI Foundation — Research Grants](https://www.cooperativeai.com/foundation)** — Minimum £10K, no upper limit (median ~£150K) · Deadline: 2026 research grants ~Aug 8, 2026 · For: Faculty / PI, Postdocs / ECRs, Students / PhD
+- **[Cooperative AI PhD Fellowship](https://www.cooperativeai.com/phd-fellowship/2026)** — Fellowship funding for PhD students (multi-year) · Deadline: 2026 round closed Jun 29, 2026 (annual) · For: Students / PhD
+
+### CoreWeave
+
+- **[CoreWeave Startup Accelerator Program](https://www.coreweave.com/blog/coreweave-launches-startup-accelerator-program-democratizing-access-to-gpu-compute-in-the-cloud)** — GPU cloud credits + compute discounts (undisclosed) · Deadline: Rolling (open-ended) · For: Indie builders / microgrants
+
+## D
+{: #letter-d }
+
+### DARPA
+
+- **[DARPA Young Faculty Award (YFA)](https://www.darpa.mil/work-with-us/young-faculty-award)** — $500,000 over 2 years (Phase I) · Deadline: Typically August-September · For: Faculty / PI
+
+### David and Lucile Packard Foundation
+
+- **[Packard Fellowships for Science and Engineering](https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/)** — $875,000 over 5 years · Deadline: Nomination-based · For: Faculty / PI
+
+### Department of Energy
+
+- **[DOE Early Career Research Program](https://science.osti.gov/early-career)** — $750,000 over 5 years · Deadline: Typically May (annually) · For: Faculty / PI
+
+### Deutsche Forschungsgemeinschaft (DFG)
+
+- **[DFG Emmy Noether Programme](https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/emmy-noether)** — Salary + research costs, ~€1-1.5M over 6 years · Deadline: Rolling · For: Postdocs / ECRs
+
+### Deutsche Forschungsgemeinschaft (German Research Foundation)
+
+- **[DFG Heisenberg Programme](https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/heisenberg)** — Full salary + project costs (or fellowship), up to 5 years · Deadline: Rolling · For: Postdocs / ECRs, Faculty / PI
+
+### DigitalOcean
+
+- **[DigitalOcean Hatch (Paperspace/Gradient)](https://www.digitalocean.com/hatch)** — Up to $100,000 in cloud credits (incl. GPU/Gradient) · Deadline: Rolling · For: Indie builders / microgrants
+
+### Dutch Research Council (NWO)
+
+- **[NWO Talent Programme (Veni, Vidi, Vici)](https://www.nwo.nl/en/researchprogrammes/nwo-talent-programme)** — Veni up to €320K (3 yrs); Vidi up to €850K (5 yrs); Vici up to €1.5M (5 yrs) · Deadline: Varies by instrument (annual rounds) · For: Postdocs / ECRs, Faculty / PI
+
+## E
+{: #letter-e }
+
+### Economic and Social Research Council (UKRI)
+
+- **[ESRC New Investigator Grant](https://www.ukri.org/opportunity/esrc-new-investigator-grant/)** — £100,000-£350,000 (80% FEC), up to 5 years · Deadline: Rolling (responsive mode) · For: Postdocs / ECRs, Faculty / PI
+- **[ESRC Postdoctoral Fellowships](https://www.ukri.org/opportunity/esrc-postdoctoral-fellowships/)** — Salary + research/training costs; up to 9 months full-time (or 18 months part-time) · Deadline: June (annually) · For: Postdocs / ECRs
+
+### Effective Altruism Funds
+
+- **[Long-Term Future Fund (EA Funds)](https://funds.effectivealtruism.org/funds/far-future)** — Typically $5K-$200K (range $1K to $500K+) · Deadline: Rolling · For: Students / PhD, Postdocs / ECRs, Indie builders / microgrants
+
+### EMBL
+
+- **[European Molecular Biology Laboratory (EMBL) Interdisciplinary Postdocs](https://www.embl.org/about/info/postdoctoral-programme/)** — Competitive salary + benefits · Deadline: Spring and Fall · For: Postdocs / ECRs
+
+### EMBO
+
+- **[EMBO Long-Term Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/)** — ~€5,000/month + travel/family allowances · Deadline: February, August · For: Postdocs / ECRs
+
+### EPSRC
+
+- **[EPSRC New Investigator Awards](https://www.ukri.org/councils/epsrc/guidance-for-applicants/types-of-funding-we-offer/)** — Up to £250,000 · Deadline: Rolling · For: Faculty / PI
+
+### European Commission
+
+- **[Horizon Europe Research and Innovation Actions](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en)** — Variable (€3-10 million typical) · Deadline: Multiple calls throughout year · For: Faculty / PI
+- **[Marie Skłodowska-Curie Individual Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)** — €5,000/month + mobility allowance · Deadline: September (annually) · For: Postdocs / ECRs
+
+### European Commission (Horizon Europe / European Research Executive Agency)
+
+- **[MSCA Doctoral Networks](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks)** — ~€3-4M per network; €593M total for 2026 call · Deadline: November (annually) · For: Students / PhD, Faculty / PI
+
+### European Innovation Council (EIC), European Commission
+
+- **[EIC Accelerator](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en)** — Grant up to €2.5M + equity €1–10M (blended finance) · Deadline: Bimonthly cut-offs (Jan, Mar, May, Jul, Sep, Nov) · For: Indie builders / microgrants, Faculty / PI
+
+### European Innovation Council (European Commission)
+
+- **[EIC Pathfinder](https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en)** — Up to €4M per project · Deadline: Open: 12 May 2026; Challenges: 28 October 2026 (annual) · For: Faculty / PI, Postdocs / ECRs
+
+### European Research Council
+
+- **[ERC Advanced Grant](https://erc.europa.eu/funding/advanced-grants)** — €2.5 million over 5 years · Deadline: Typically May · For: Faculty / PI
+- **[ERC Consolidator Grant](https://erc.europa.eu/funding/consolidator-grants)** — €2 million over 5 years · Deadline: Typically January · For: Faculty / PI
+- **[ERC Starting Grant](https://erc.europa.eu/funding/starting-grants)** — €1.5 million over 5 years · Deadline: Typically October · For: Faculty / PI, Postdocs / ECRs
+
+## F
+{: #letter-f }
+
+### FAR.AI
+
+- **[FAR.AI Grantmaking](https://www.far.ai/programs/grantmaking)** — Backed by a $12M grant from Coefficient Giving; grant sizes vary · Deadline: Nomination-only now; public RFPs planned · For: Faculty / PI, Postdocs / ECRs
+
+### Fast Grants
+
+- **[Fast Grants](https://fastgrants.org/)** — $10,000-$500,000 · Deadline: Rolling (rapid decisions) · For: Faculty / PI, Postdocs / ECRs, Indie builders / microgrants
+
+### Fireworks AI
+
+- **[Fireworks for Startups](https://fireworks.ai/startup-program)** — Up to $10,000 in credits · Deadline: Rolling · For: Indie builders / microgrants
+
+### Foresight Institute
+
+- **[Foresight Institute — AI for Safety & Science Nodes](https://foresight.org/grants/grants-ai-for-science-safety/)** — ~$3M/year total; grants typically $10K-$100K · Deadline: Quarterly (last day of each quarter; next Sep 30) · For: Indie builders / microgrants, Postdocs / ECRs, Faculty / PI
+
+### Frontier Model Forum (Anthropic-supported)
+
+- **[AI Safety Fund (Frontier Model Forum)](https://www.frontiermodelforum.org/ai-safety-fund/)** — $10M+ fund; recent cohort awarded $5M+ across 11 grantees · Deadline: Periodic RFPs (varies by topic) · For: Postdocs / ECRs, Faculty / PI, Students / PhD
+
+### FUTO
+
+- **[FUTO Grants](https://futo.org/)** — Variable · Deadline: Rolling · For: OSS maintainers, Indie builders / microgrants
+
+## G
+{: #letter-g }
+
+### German Federal Government
+
+- **[Sovereign Tech Fund](https://www.sovereigntechfund.de/)** — Variable (€50,000-€300,000 typical) · Deadline: Rolling applications · For: OSS maintainers
+
+### German Federal Ministry of Education and Research
+
+- **[Prototype Fund (Germany)](https://prototypefund.de/en/)** — €47,500 over 6 months · Deadline: Twice yearly · For: OSS maintainers, Indie builders / microgrants
+
+### GitHub
+
+- **[GitHub Sponsors](https://github.com/sponsors)** — Variable (community-funded) · Deadline: Rolling applications · For: OSS maintainers, Indie builders / microgrants
+
+### Google
+
+- **[Google Season of Docs](https://developers.google.com/season-of-docs)** — Variable (project-based) · Deadline: Varies annually · For: OSS maintainers
+- **[Google Summer of Code](https://summerofcode.withgoogle.com/)** — $1,500-$3,000 (stipends) · Deadline: March-April (annually) · For: Students / PhD
+
+### Google (Google AI for Developers)
+
+- **[Gemini for Research (Gemini API credits)](https://ai.google.dev/gemini-api/docs/gemini-for-research)** — Gemini API credits + higher rate limits (amount unspecified) · Deadline: Rolling (reviewed monthly) · For: Faculty / PI, Postdocs / ECRs, Students / PhD
+
+### Google Cloud / Google for Startups
+
+- **[Google for Startups Accelerator: AI / Cloud AI Program](https://cloud.google.com/startup/ai)** — Up to $350,000 in Google Cloud + Firebase credits (AI-first startups) · Deadline: Rolling / cohort-based · For: Indie builders / microgrants
+
+### Google DeepMind
+
+- **[Google DeepMind Academic Fellowship Programme](https://deepmind.google/education/)** — Salary + research funding via host university (undisclosed) · Deadline: Varies (by host university) · For: Postdocs / ECRs
+
+### Google.org
+
+- **[Google.org AI Opportunity Fund](https://aiopportunityfund.withgoogle.com/)** — $75M fund (grants to workforce/education organizations) · Deadline: Varies (partner-based) · For: Indie builders / microgrants
+- **[Google.org Digital Futures Fund](https://blog.google/company-news/outreach-and-initiatives/google-org/digital-futures-fund-2026/)** — $35M+ globally (grants to think tanks and academic institutions) · Deadline: Rolling / partner-based · For: Faculty / PI
+- **[Google.org Impact Challenge: AI for Science (AI Breakthrough Fund)](https://www.google.org/impact-challenges/ai-science/)** — $500,000 to $3 million per grant (from a $30M fund) + Cloud credits · Deadline: Annual open call (2026 round closed April 17, 2026) · For: Faculty / PI, Postdocs / ECRs
+
+### Gordon and Betty Moore Foundation
+
+- **[Gordon and Betty Moore Foundation — Science Program](https://www.moore.org/programs/science)** — $250K–$5M (e.g. Experimental Physics Investigators ~$1.35M/5 yrs) · Deadline: Varies (many by invitation) · For: Faculty / PI, Postdocs / ECRs
+
+### Groq
+
+- **[Groq for Startups](https://groq.com/groq-for-startups)** — Up to $10,000 in GroqCloud inference credits · Deadline: Rolling · For: Indie builders / microgrants
+- **[GroqCloud Free Tier](https://console.groq.com/)** — Free (rate-limited, ~14,400 requests/day) · Deadline: Always open (no application) · For: Students / PhD, Indie builders / microgrants, OSS maintainers
+
+## H
+{: #letter-h }
+
+### HHMI
+
+- **[Howard Hughes Medical Institute (HHMI) Investigators](https://www.hhmi.org/programs/investigator-program)** — ~$9-11 million over 7 years · Deadline: Nomination-based (every ~3 years) · For: Faculty / PI
+
+### Hugging Face
+
+- **[Hugging Face Academia Hub](https://huggingface.co/docs/hub/en/academia-hub)** — $2/month/seat Inference credits + 2TB storage + higher ZeroGPU priority; from $10/seat/mo (paid) · Deadline: Rolling · For: Students / PhD, Postdocs / ECRs, Faculty / PI
+- **[Hugging Face Community GPU Grants](https://huggingface.co/docs/hub/spaces-gpus)** — Free GPU hardware upgrade (T4/L4/L40S/A10G/A100), value varies · Deadline: Rolling · For: Students / PhD, Postdocs / ECRs, Faculty / PI, OSS maintainers, Indie builders / microgrants
+- **[Hugging Face Fellowship Program](https://huggingface.co/blog/fellowship)** — Compute power, technical resources, merch and recognition (varies per fellow) · Deadline: Rolling (nomination-based) · For: OSS maintainers, Students / PhD, Faculty / PI
+- **[Hugging Face for Classrooms](https://huggingface.co/classrooms)** — Free hosting, training, fine-tuning and deployment for class workspaces · Deadline: Rolling · For: Students / PhD, Faculty / PI
+- **[Hugging Face ZeroGPU](https://huggingface.co/docs/hub/spaces-zerogpu)** — Free dynamic GPU access (part of $10M compute initiative); PRO gets 8x quota · Deadline: Rolling · For: Students / PhD, OSS maintainers, Indie builders / microgrants, Faculty / PI
+
+## I
+{: #letter-i }
+
+### Inclusive Graduate Education Network (NSF INCLUDES Alliance)
+
+- **[IGEN Travel Grants](https://igenetwork.org/travel-grants)** — Up to $1,000 (registration + travel) · Deadline: Rolling (quarterly review: Oct 1, Dec 1, Mar 1, Jun 1) · For: Students / PhD, Postdocs / ECRs
+
+### Intel Labs
+
+- **[Intel Rising Star Faculty Award](https://www.intel.com/content/www/us/en/research/academic-collaborations.html)** — $50,000 · Deadline: Annual (varies) · For: Faculty / PI, Postdocs / ECRs
+
+### Internet Archive
+
+- **[Internet Archive Scholar Program](https://blog.archive.org/category/books-archive/internet-archive-scholar/)** — Free access to resources · Deadline: Rolling applications · For: Students / PhD, Faculty / PI
+
+### Israel Science Foundation (administered by the Israel Academy of Sciences and Humanities)
+
+- **[Israel Science Foundation (ISF) Research Grants](https://www.isf.org.il/)** — ~ILS 180,000–198,000/year per grant (field-dependent) · Deadline: November (annual competition, pre-registration ~Nov) · For: Faculty / PI, Postdocs / ECRs
+
+## J
+{: #letter-j }
+
+### Japan Science and Technology Agency (JST)
+
+- **[JST CREST (Strategic Basic Research Programs)](https://www.jst.go.jp/kisoken/crest/en/)** — ¥200M–500M over ~5.5 years (~$1.5M–3.5M) · Deadline: June (annually) · For: Faculty / PI
+- **[JST PRESTO (Sakigake)](https://www.jst.go.jp/kisoken/presto/en/)** — ~¥30-40M (~$250K) over 3.5 years · Deadline: May (annually) · For: Postdocs / ECRs, Faculty / PI
+
+### Japan Society for the Promotion of Science
+
+- **[JSPS Postdoctoral Fellowship (Japan)](https://www.jsps.go.jp/english/e-fellow/)** — ¥362,000/month + research allowance · Deadline: Varies by country · For: Postdocs / ECRs
+
+### John Templeton Foundation
+
+- **[John Templeton Foundation Grants](https://www.templeton.org/funding-areas)** — $250K–$2M+ over 2–3 years · Deadline: August (Online Funding Inquiry, annually) · For: Faculty / PI, Postdocs / ECRs
+
+## K
+{: #letter-k }
+
+### Knut and Alice Wallenberg Foundation
+
+- **[Wallenberg Academy Fellows](https://kaw.wallenberg.org/en/wallenberg-academy-fellows)** — SEK 5-15.6M over 5 years · Deadline: Biennial (nomination by Swedish universities) · For: Postdocs / ECRs, Faculty / PI
+
+## L
+{: #letter-l }
+
+### L'Oréal Foundation & UNESCO
+
+- **[L'Oréal-UNESCO For Women in Science](https://www.forwomeninscience.com/)** — €15,000 (International Rising Talents) · Deadline: Varies by country · For: Postdocs / ECRs, Faculty / PI
+
+### Leverhulme Trust
+
+- **[Leverhulme Trust Research Fellowships](https://www.leverhulme.ac.uk/research-fellowships)** — Salary + £6,000 research expenses · Deadline: January (annually) · For: Faculty / PI, Postdocs / ECRs
+
+### Linux Foundation
+
+- **[Core Infrastructure Initiative](https://www.coreinfrastructure.org/)** — Variable · Deadline: Rolling · For: OSS maintainers
+- **[Open Source Security Foundation (OpenSSF)](https://openssf.org/)** — Variable · Deadline: Varies by initiative · For: OSS maintainers
+
+## M
+{: #letter-m }
+
+### Manifund
+
+- **[Manifund AI Safety Regranting](https://manifund.org/about/regranting)** — Typically $5K-$50K per regrantor-initiated grant · Deadline: Rolling · For: Indie builders / microgrants, Students / PhD
+
+### MATS Research
+
+- **[MATS (ML Alignment & Theory Scholars)](https://www.matsprogram.org/)** — ~$12,500 stipend (~$1,250/week) plus housing, travel and compute (support ~$35K/scholar) · Deadline: Cohort-based (Summer 2026 closed; Autumn 2026 closed) · For: Students / PhD, Indie builders / microgrants
+
+### Mercatus Center
+
+- **[Emergent Ventures](https://www.mercatus.org/emergent-ventures)** — $1,000-$100,000 · Deadline: Rolling applications · For: Indie builders / microgrants, Students / PhD
+
+### Meta (Llama)
+
+- **[Llama Impact Accelerator](https://about.fb.com/news/2025/06/accelerating-open-source-innovation-across-sub-saharan-africa-introducing-the-llama-impact-accelerator-program/)** — Up to $25,000 equity-free per startup · Deadline: Annual cohort (varies) · For: Indie builders / microgrants
+- **[Llama Impact Grants](https://www.llama.com/llama-impact-grants/)** — Up to $500,000 per recipient · Deadline: Annual (varies) · For: Indie builders / microgrants, Faculty / PI
+- **[Llama Impact Innovation Awards](https://www.llama.com/impact-innovation-awards/)** — Up to $35,000 per award + in-kind ad credits (up to $100K/region) · Deadline: Annual (varies) · For: Indie builders / microgrants
+- **[Llama LLM Evaluation Research Grant](https://www.llama.com/llm-evaluation-research-grant/)** — Up to 4 awards of $200,000 each · Deadline: Annual (varies) · For: Faculty / PI
+- **[Llama Startup Program](https://www.llama.com/programs/startups/)** — Up to $6,000/month API reimbursement for up to 6 months · Deadline: Rolling · For: Indie builders / microgrants
+
+### Meta (Meta Research / FAIR)
+
+- **[Meta Research Awards / Requests for Proposals](https://research.facebook.com/research-awards/)** — Varies by RFP (typically $25K-$200K per award) · Deadline: Rolling (per-RFP deadlines) · For: Faculty / PI
+
+### Microsoft
+
+- **[Microsoft AI for Accessibility Grant](https://www.microsoft.com/en-us/accessibility/innovation)** — $10K / $15K / $20K Azure compute credits + support · Deadline: Rolling (rounds; Jan 13, 2026) · For: Faculty / PI, OSS maintainers, Indie builders / microgrants
+- **[Microsoft for Startups Founders Hub](https://www.microsoft.com/en-us/startups)** — Up to $150K Azure credits + Azure OpenAI access · Deadline: Rolling · For: Indie builders / microgrants
+
+### Microsoft AI for Good Lab
+
+- **[Microsoft AI for Good Lab Open Call](https://www.microsoft.com/en-us/research/academic-program/ai-for-good-lab-open-call/)** — Up to $5M Azure credits (two-year collaboration) · Deadline: Annual (varies) · For: Faculty / PI, Postdocs / ECRs
+
+### Microsoft Research
+
+- **[Agentic AI Research and Innovation (AARI)](https://www.microsoft.com/en-us/research/academic-program/agentic-ai-research-and-innovation/)** — Azure credits + advanced AI tools + MSR collaboration · Deadline: Annual (varies) · For: Faculty / PI, Postdocs / ECRs, Students / PhD
+- **[Microsoft Climate Research Initiative (MCRI)](https://www.microsoft.com/en-us/research/collaboration/microsoft-climate-research-initiative/)** — MSR collaboration + compute capacity · Deadline: Annual (varies) · For: Faculty / PI, Postdocs / ECRs
+
+### Mistral AI
+
+- **[Mistral AI Startup Program (Mistralship)](https://mistral.ai/)** — Up to ~$30K / €30K in La Plateforme credits (no equity) · Deadline: Rolling (cohorts) · For: Indie builders / microgrants
+
+### Modal Labs
+
+- **[Modal for Academics](https://modal.com/academics)** — Up to $25,000 in serverless GPU credits · Deadline: Rolling · For: Faculty / PI, Postdocs / ECRs, Students / PhD
+- **[Modal Startups](https://modal.com/startups)** — Up to $50,000 in serverless GPU credits · Deadline: Rolling · For: Indie builders / microgrants
+
+### Modern Language Association (MLA)
+
+- **[MLA Humanities Innovation Grants](https://www.mla.org/Resources/Career/MLA-Grants-and-Awards/Humanities-Innovation-Grants)** — $3,000 grant (up to $1,500 team stipend) · Deadline: Annual · For: Faculty / PI, Students / PhD
 
 ### Mozilla Foundation
 
-**Mozilla Grants**
-- **Amount**: $10,000-$50,000 (typical awards)
-- **Focus**: Open internet, privacy, digital rights, trustworthy AI
-- **Website**: [https://foundation.mozilla.org/en/what-we-fund/](https://foundation.mozilla.org/en/what-we-fund/)
-- **Deadline**: Rolling
+- **[Mozilla Grants](https://foundation.mozilla.org/en/what-we-fund/)** — $10,000-$50,000 (Common Awards) · Deadline: Varies by program · For: OSS maintainers, Indie builders / microgrants
 
-### NLnet Foundation
+## N
+{: #letter-n }
 
-**NLnet Foundation Grants**
-- **Amount**: €5,000-€50,000
-- **Focus**: Open source internet technologies, privacy, security
-- **Website**: [https://nlnet.nl/propose/](https://nlnet.nl/propose/)
-- **Deadline**: Continuous (multiple rounds annually)
+### NASA
 
-### Wellcome Trust (UK)
+- **[NASA Postdoctoral Program](https://npp.orau.org/)** — $60,000-$80,000/year · Deadline: March, July, November · For: Postdocs / ECRs
 
-**Wellcome Career Development Awards**
-- **Amount**: £250,000-£1,500,000 over 5-8 years
-- **Eligibility**: Postdocs and early-career researchers
-- **Fields**: Biomedical sciences, health research
-- **Website**: [https://wellcome.org/grant-funding](https://wellcome.org/grant-funding)
-- **Deadline**: Multiple rounds annually
+### National Endowment for the Humanities
 
-### Prototype Fund (Germany)
+- **[NEH Fellowships](https://www.neh.gov/grants/research/fellowships)** — $5,000/month for 6-12 months · Deadline: April (annually) · For: Faculty / PI, Postdocs / ECRs
 
-**Prototype Fund**
-- **Amount**: Up to €47,500
-- **Duration**: 6 months
-- **Focus**: Open source software for civic tech and public interest
-- **Website**: [https://prototypefund.de/en/](https://prototypefund.de/en/)
-- **Deadline**: Multiple rounds annually
+### National Health and Medical Research Council
 
-<div class="info-box">
-  <strong>💡 Looking for more foundations?</strong><br>
-  The live-scraped grants above focus on government sources. The foundations section shows our curated collection of major private funders.
-</div>
+- **[NHMRC Investigator Grants (Australia)](https://www.nhmrc.gov.au/funding/find-funding/investigator-grants)** — Variable (5 years) · Deadline: March (annually) · For: Faculty / PI, Postdocs / ECRs
 
----
+### National Institutes of Health
 
-## All Organizations
+- **[NIH F31 Predoctoral Fellowship](https://researchtraining.nih.gov/programs/fellowships/f31)** — $25,000-$27,000 stipend + tuition · Deadline: April, August, December · For: Students / PhD
+- **[NIH K99/R00 Pathway to Independence Award](https://grants.nih.gov/grants/guide/pa-files/PA-23-146.html)** — Up to $249,000 (K99) + $249,000/year (R00) · Deadline: February, June, October · For: Postdocs / ECRs
+- **[NIH R01 Research Project Grant](https://grants.nih.gov/grants/funding/r01.htm)** — Variable (typically $250,000-$500,000/year) · Deadline: Rolling (multiple cycles) · For: Faculty / PI, Postdocs / ECRs
 
-Complete alphabetical listing:
+### National Natural Science Foundation of China (NSFC)
 
-### Centers for Disease Control and Prevention - ERA
+- **[NSFC Research Fund for International Scientists (RFIS-I, Young Scientists)](https://www.nsfc.gov.cn/english/site_1/international/D5/index.html)** — Up to ¥200,000/year for 1–2 years · Deadline: March (annually) · For: Postdocs / ECRs
 
-**2 opportunities**
+### National Research Foundation Singapore
 
-#### [Exploratory/Developmental Grants Related to the World Trade Center Health Program (R21)](https://www.grants.gov/search-results-detail/RFA-OH-26-015)
-
-- **Organization**: Centers for Disease Control and Prevention - ERA
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Promoting World Trade Center Health Program Youth Research Cohort Recruitment and Retention Using Principles of Community Engaged Research (CEnR) to Build Community Participation (U01)](https://www.grants.gov/search-results-detail/RFA-OH-26-010)
-
-- **Organization**: Centers for Disease Control and Prevention - ERA
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-
-### Centers for Disease Control-GHC
-
-**29 opportunities**
-
-#### [Building capacity for sustainable and integrated HIV/AIDS prevention, care, and treatment programs in the Republic of Mozambique under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0161)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Empowering Laboratory systems Towards Sustainability (ELTOS): Best practices and innovations in Lesotho under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0152)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Ending HIV as a public health threat through an accelerated and sustained comprehensive response in India under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0142)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Enhancing sustainable HIV health systems and networks for quality detection, management, and monitoring to end HIV as a public health threat in India under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0143)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Enhancing sustainable and integrated health, strategic information, and laboratory systems for quality comprehensive HIV services through technical assistance to the Republic of Rwanda under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0170)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Health information systems strengthening for improved public health care and program management in Haiti under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0140)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Implement and sustain a comprehensive response to HIV and technical assistance to strengthen the capacity of regional authorities in the United Republic of Tanzania under PEPFAR](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0174)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Improving HIV treatment in the Dominican Republic (DR) under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0185)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Improving quality of care and health outcomes through innovative systems and technologies in Malawi under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0155)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Strategic support for human resources for health for the Ministry of Health and Social Services (MOHSS) to sustain HIV epidemic control in Namibia under the U.S. President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0167)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Strengthen integrated, resilient, and sustainable health, laboratory, and information systems for HIV and tuberculosis (TB) epidemic control in Kenya under the US President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0146)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Strengthening Ghana Health Service laboratory systems activities under the President&rsquo;s Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0178)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Strengthening and modernizing sustainable public health systems and workforce in Uganda for data science, informatics, implementation science and surveys, and surveillance for timely, accurate, and integrated data for action under PEPFAR](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0156)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Strengthening community engagement and quality improvement of HIV/AIDS services in Sierra Leone under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0177)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Strengthening comprehensive HIV and TB services and health systems in high-burden areas of Namibia under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0166)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Strengthening government capacity for implementation and management of public health systems for quality improvement, monitoring and evaluation, survey/surveillance and health information system for program sustainability in Nigeria under PEPFAR](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0169)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Strengthening national laboratory and HIV epidemiologic monitoring capacities and systems to enhance an efficient, resilient and self-reliant response to HIV, TB and related public health threats in the Kingdom of Eswatini under PEPFAR](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0188)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Strengthening the HIV treatment and care program in Sierra Leone to accelerate progress to achieve epidemic control under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0176)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Strengthening the technical and organizational capacity of the Ministry of Health to deliver an efficient, resilient and self-reliant HIV/TB response and mitigate related public health threats in the Kingdom of Eswatini under PEPFAR](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0189)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Strengthening tuberculosis (TB) prevention, diagnosis, and treatment in Southeast Asia to end TB](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0125)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Support Government of Kenya in accelerated transition of oversight and implementation of comprehensive HIV prevention and treatment programs for sustained epidemic control in the Republic of Kenya under PEPFAR](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0144)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Support Government of Kenya to sustain integrated digital health and surveillance systems for disease monitoring in the Republic of Kenya under the US President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0145)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Supporting life-saving HIV services and related health systems in Zambia on a pathway to self-reliance under the President&rsquo;s Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0179)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Supporting sustainable HIV patient and program monitoring systems in Zambia under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0180)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Supporting sustainable health systems and laboratory services in Cote d'Ivoire under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0123)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Supporting technical assistance and capacity building for public health care services in the Republic of Mozambique under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0162)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Sustaining HIV and TB epidemic control in Lesotho through health system strengthening and technical assistance under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0151)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Sustaining HIV services in Ukraine through targeted testing, treatment, prevention, and differentiated services under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0172)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Targeted strengthening of Botswana's national data, performance management and health security systems for a sustainable and government-led HIV/TB and related public health threat response under the President's Emergency Plan for AIDS Relief (PEPFAR)](https://www.grants.gov/search-results-detail/CDC-RFA-JG-26-0126)
-
-- **Organization**: Centers for Disease Control-GHC
-- **Amount**: Variable
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-
-### Centers for Medicare & Medicaid Services
-
-**1 opportunities**
-
-#### [Innovation in Behavioral Health (IBH)](https://www.grants.gov/search-results-detail/CMS-2Q2-26-001)
-
-- **Organization**: Centers for Medicare & Medicaid Services
-- **Amount**: Variable
-- **Deadline**: 06/03/2026
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-
-### DARPA - Biological Technologies Office
-
-**1 opportunities**
-
-#### [Biological Technologies](https://www.grants.gov/search-results-detail/HR001126S0003)
-
-- **Organization**: DARPA - Biological Technologies Office
-- **Amount**: Variable
-- **Deadline**: 09/30/2026
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-
-### DOT - Federal Railroad Administration
-
-**3 opportunities**
-
-#### [FY24 Port of Rosedale Multimodal Expansion: Great River Railroad Restoration Project](https://www.grants.gov/search-results-detail/FR-CCD-24-010)
-
-- **Organization**: DOT - Federal Railroad Administration
-- **Amount**: Variable
-- **Deadline**: 11/21/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [FY26-National Network IIJA Supplemental Cooperative Agreement to the National Railroad Passenger Corporation](https://www.grants.gov/search-results-detail/FR-AMT-26-002)
-
-- **Organization**: DOT - Federal Railroad Administration
-- **Amount**: Variable
-- **Deadline**: 11/18/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [FY26-Northeast Corridor IIJA Supplemental Cooperative Agreement to the National Railroad Passenger Corporation](https://www.grants.gov/search-results-detail/FR-AMT-26-001)
-
-- **Organization**: DOT - Federal Railroad Administration
-- **Amount**: Variable
-- **Deadline**: 11/18/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-
-### DOT Federal Highway Administration 
-
-**1 opportunities**
-
-#### [2026 Tribal Transportation Program Safety Fund](https://www.grants.gov/search-results-detail/2026TTPSF)
-
-- **Organization**: DOT Federal Highway Administration 
-- **Amount**: Variable
-- **Deadline**: 01/15/2026
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-
-### Department of Education
-
-**1 opportunities**
-
-#### [Office of Postsecondary Education (OPE): Fund for the Improvement of Postsecondary Education (FIPSE): Special Projects;  Assistance Listing Number (ALN) 84.116J](https://www.grants.gov/search-results-detail/ED-GRANTS-111225-001)
-
-- **Organization**: Department of Education
-- **Amount**: Variable
-- **Deadline**: 12/03/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-
-### Department of Homeland Security - FEMA
-
-**2 opportunities**
-
-#### [Counter-Unmanned Aircraft Systems (C-UAS) Grant Program](https://www.grants.gov/search-results-detail/DHS-FEMA-C-UAS-161)
-
-- **Organization**: Department of Homeland Security - FEMA
-- **Amount**: Variable
-- **Deadline**: 12/05/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [FIFA World Cup Grant Program (FWCGP)](https://www.grants.gov/search-results-detail/DHS-FEMA-FWCGP-160)
-
-- **Organization**: Department of Homeland Security - FEMA
-- **Amount**: Variable
-- **Deadline**: 12/05/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-
-### Department of Housing and Urban Development
-
-**1 opportunities**
-
-#### [FY 2025 Continuum of Care Competition and Youth Homeless Demonstration Program Grants NOFO](https://www.grants.gov/search-results-detail/FR-6900-N-25)
-
-- **Organization**: Department of Housing and Urban Development
-- **Amount**: Variable
-- **Deadline**: 01/14/2026
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-
-### Golden Field Office
-
-**1 opportunities**
-
-#### [Restoring Reliability: Coal Recommissioning and Modernization](https://www.grants.gov/search-results-detail/DE-FOA-0003605)
-
-- **Organization**: Golden Field Office
-- **Amount**: Variable
-- **Deadline**: 12/08/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-
-### National Energy Technology Laboratory
-
-**4 opportunities**
-
-#### [Improving Efficiency, Reliability, and Flexibility of Coal-Based Power Plants](https://www.grants.gov/search-results-detail/DE-FOA-0003606)
-
-- **Organization**: National Energy Technology Laboratory
-- **Amount**: Variable
-- **Deadline**: 01/07/2026
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Infrastructure Investment and Jobs Act (IIJA) &ndash; Mines &amp; Metals Capacity Expansion &ndash; Piloting Byproduct Critical Minerals and Materials Recovery at Domestic Industrial Facilities](https://www.grants.gov/search-results-detail/DE-FOA-0003583)
-
-- **Organization**: National Energy Technology Laboratory
-- **Amount**: Variable
-- **Deadline**: 12/15/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Infrastructure Investment and Jobs Act (IIJA): Mine of the Future - Proving Ground Initiative](https://www.grants.gov/search-results-detail/DE-FOA-0003390)
-
-- **Organization**: National Energy Technology Laboratory
-- **Amount**: Variable
-- **Deadline**: 12/15/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
-#### [Request for Information (RFI): Accelerating Speed to Power/Winning the Artificial Intelligence Race: Federal Action to Rapidly Expand Grid Capacity and Enable Electricity Demand Growth](https://www.grants.gov/search-results-detail/DE-FOA-0003574)
-
-- **Organization**: National Energy Technology Laboratory
-- **Amount**: Variable
-- **Deadline**: 11/21/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
-
+- **[NRF Fellowship (Singapore)](https://www.nrf.gov.sg/programmes/nrf-fellowship)** — Up to S$3.5 million over 5 years · Deadline: Typically June · For: Faculty / PI, Postdocs / ECRs
 
 ### National Science Foundation
 
-**20 opportunities**
+- **[NSF CAREER Award](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503214)** — $400,000 - $500,000 over 5 years · Deadline: July (annually) · For: Faculty / PI
+- **[NSF Graduate Research Fellowship Program (GRFP)](https://www.nsfgrfp.org/)** — $37,000/year stipend + $12,000 cost of education · Deadline: October (annually) · For: Students / PhD
+- **[NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/education.jsp?fund_type=3)** — $69,000/year salary + $10,000 research · Deadline: Varies by program · For: Postdocs / ECRs
 
-#### [Accelerating Research Translation (ART)](https://www.nsf.gov/funding/opportunities/art-accelerating-research-translation)
+### NLnet Foundation
 
-- **Organization**: National Science Foundation
-- **Description**: Supports institutions of higher education in building capacity, infrastructure and training to accelerate research translation, strengthen technology transfer and create sustained economic and societa...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **[NLnet Foundation Grants](https://nlnet.nl/propose/)** — €5,000-€50,000 · Deadline: Rolling (8 calls per year) · For: OSS maintainers, Indie builders / microgrants
 
-#### [Computer and Information Science and Engineering : Future Computing Research (Future CoRe)](https://www.nsf.gov/funding/opportunities/future-core-computer-information-science-engineering-future-computing)
+### NumFOCUS
 
-- **Organization**: National Science Foundation
-- **Description**: Supports foundational and interdisciplinary research across all aspects of computing, communication and information science and engineering to advance the future of technology, systems and human-cente...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **[NumFOCUS Small Development Grants](https://numfocus.org/programs/small-development-grants)** — $2,000-$10,000 · Deadline: Twice yearly · For: OSS maintainers
 
-#### [Computing Education Research](https://www.nsf.gov/funding/opportunities/computing-education-research)
+### NVIDIA
 
-- **Organization**: National Science Foundation
-- **Description**: Supports innovative research and community efforts to improve computing and AI education at all levels, strengthen pathways to the future workforce and build sustainable research communities.Supports ...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **[NVIDIA Applied Research Accelerator Program](https://www.nvidia.com/en-us/industries/higher-education-research/applied-research-program/)** — Up to $60K in hardware/cloud, or up to $160K in hardware, cloud, and/or cash · Deadline: Rolling · For: Faculty / PI, Postdocs / ECRs
+- **[NVIDIA Developer Program (NVIDIA Build free inference credits)](https://build.nvidia.com/)** — 1,000 free inference credits at signup, up to ~5,000 total on request; free API access to 100+ hosted models · Deadline: Rolling · For: Indie builders / microgrants, Students / PhD
+- **[NVIDIA Inception](https://www.nvidia.com/en-us/startups/)** — Up to $100,000 in DGX Cloud credits, plus AWS/partner credits, hardware discounts, and free NIM API access · Deadline: Rolling · For: Indie builders / microgrants
 
-#### [Cyber-Physical System Foundations and Connected Communities (CPS)](https://www.nsf.gov/funding/opportunities/cps-cyber-physical-system-foundations-connected-communities)
+## O
+{: #letter-o }
 
-- **Organization**: National Science Foundation
-- **Description**: Supports foundational and community-driven research that integrates computation, physical systems and human interaction to create reliable, resilient cyber-physical systems that enhance quality of lif...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+### O'Shaughnessy Ventures
 
-#### [ExLENT and ATE Supplement Opportunity “Expanding AI Career and Skilled Technical Workforce Opportunities in Support of High School Students”](https://www.nsf.gov/funding/opportunities/dcl-exlent-ate-supplement-opportunity-expanding-ai-career)
+- **[O'Shaughnessy Fellowships](https://www.osv.llc/fellowships)** — $100,000 · Deadline: Rolling applications · For: Indie builders / microgrants, Students / PhD
 
-- **Organization**: National Science Foundation
-- **Description**: Invites supplemental funding requests from current ExLENT and ATE awardees for education-industry collaboration supporting AI-focused career and skill building learning opportunities for high school s...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+### OpenAI
 
-#### [Expanding K-12 Resources For AI Education](https://www.nsf.gov/funding/opportunities/dcl-expanding-k-12-resources-ai-education)
+- **[OpenAI Cybersecurity Grant Program (Trusted Access for Cyber)](https://openai.com/index/openai-cybersecurity-grant-program/)** — $10,000 increments (API credits / direct funding); $10M+ committed in API credits · Deadline: Rolling · For: Faculty / PI, OSS maintainers, Indie builders / microgrants
+- **[OpenAI Safety Fellowship](https://openai.com/index/introducing-openai-safety-fellowship/)** — Monthly stipend plus compute support and mentorship · Deadline: Cohort-based (Sep 14, 2026 - Feb 5, 2027 cohort) · For: Students / PhD, Postdocs / ECRs
+- **[OpenAI Startup Fund](https://www.openai.fund/)** — Equity investment (VC), not a grant · Deadline: Rolling · For: Indie builders / microgrants
 
-- **Organization**: National Science Foundation
-- **Description**: Invites supplemental funding requests to current NSF awardees in certain NSF directorates to support the expansion of K-12 resources for AI education.Invites supplemental funding requests to current N...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+### OpenAI Foundation
 
-#### [Foundations for Operating the National Artificial Intelligence Research Resource: the NAIRR Operations Center (NAIRR-OC)](https://www.nsf.gov/funding/opportunities/nairr-oc-foundations-operating-national-artificial-intelligence)
+- **[OpenAI Foundation People-First AI Fund](https://openaifoundation.org/news/2026-people-first-ai-fund)** — $50M total; unrestricted grants up to 10% of org annual budget (up to ~$500K) · Deadline: Annual (2026 round closed Jul 15, 2026) · For: Indie builders / microgrants
 
-- **Organization**: National Science Foundation
-- **Description**: Supports the creation of an operations center to manage and expand the National AI Research Resource, providing U.S. researchers and educators sustained access to advanced AI tools, data and expertise...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+### OTF
 
-#### [Incorporating Human Behavior in Epidemiological Models (IHBEM)](https://www.nsf.gov/funding/opportunities/ihbem-incorporating-human-behavior-epidemiological-models)
+- **[Open Technology Fund](https://www.opentech.fund/)** — Variable (typically $10,000-$900,000) · Deadline: Rolling applications · For: OSS maintainers, Indie builders / microgrants
 
-- **Organization**: National Science Foundation
-- **Description**: Supports interdisciplinary research that integrates human behavior and social processes into mathematical epidemiological models to improve the accuracy and usefulness of public health interventions a...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+## P
+{: #letter-p }
 
-#### [Integrated Data Systems & Services (IDSS)](https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services)
+### Pew Charitable Trusts
 
-- **Organization**: National Science Foundation
-- **Description**: Supports national-scale data infrastructure that powers open, data-intensive and AI-driven research and education by funding the development, expansion and planning of integrated systems and services ...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **[Pew Scholars Program in Biomedical Sciences](https://www.pewtrusts.org/en/projects/pew-biomedical-scholars)** — $300,000 over 4 years · Deadline: Nomination-based (October) · For: Faculty / PI
 
-#### [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program)
+### Python Software Foundation
 
-- **Organization**: National Science Foundation
-- **Description**: Supports fellowships for outstanding graduate students who are pursuing full-time, research-based masters and doctoral degrees in science, technology, engineering or math (STEM), including education.S...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **[Python Software Foundation Grants](https://www.python.org/psf/grants/)** — Typically $500-$5,000 · Deadline: Rolling applications · For: OSS maintainers
 
-#### [NSF National Innovation Corps Teams (NSF National I-Corps (TM) Teams) program](https://www.nsf.gov/funding/opportunities/nsf-national-innovation-corps-teams-nsf-national-i-corps-tm)
+## R
+{: #letter-r }
 
-- **Organization**: National Science Foundation
-- **Description**: Supports NSF-funded researchers with entrepreneurial training, mentoring and funding to accelerate the translation of technologies from foundational research into emerging products, processes and serv...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+### Research Grants Council of Hong Kong (RGC)
 
-#### [NSF STEM K-12 (STEM K-12)](https://www.nsf.gov/funding/opportunities/stem-k-12-nsf-stem-k-12)
+- **[Hong Kong PhD Fellowship Scheme (HKPFS)](https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/)** — HK$340,800/year stipend + HK$14,200 travel allowance, for 3 years · Deadline: December 1 (annually) · For: Students / PhD
 
-- **Organization**: National Science Foundation
-- **Description**: Supports research and development to advance STEM teaching and learning in K-12 formal and informal settings, leveraging AI and emerging technologies to build knowledge, create tools and strengthen th...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+### Royal Society
 
-#### [NSF-UKRI/EPSRC Lead Agency Opportunity on Understanding and Exploiting Quantum Information in Chemical Systems](https://www.nsf.gov/funding/opportunities/dcl-nsf-ukriepsrc-lead-agency-opportunity-understanding-0)
+- **[Royal Society University Research Fellowships](https://royalsociety.org/grants-schemes-awards/grants/university-research/)** — Up to 8 years of salary + research costs · Deadline: September (annually) · For: Postdocs / ECRs
 
-- **Organization**: National Science Foundation
-- **Description**: Invites collaborative U.S.-U.K. research proposals focused on advancing quantum information science in chemical systems, promoting transatlantic partnerships by allowing a single submission and merit ...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+### Royal Society Te Apārangi (funded by MBIE / Research Funding New Zealand)
 
-#### [National Science Foundation Translation to Practice (NSF TTP)](https://www.nsf.gov/funding/opportunities/nsf-ttp-national-science-foundation-translation-practice)
+- **[Marsden Fund](https://www.royalsociety.org.nz/what-we-do/funds-and-opportunities/marsden)** — Fast-Start: NZ$120,000/year for 3 years; Standard: flexible, 3 years · Deadline: Annual round (EOIs typically early year); 2026 is the final round · For: Students / PhD, Postdocs / ECRs, Faculty / PI
 
-- **Organization**: National Science Foundation
-- **Description**: Supports use-inspired research, translational activities and partnerships that turn scientific discoveries into real-world solutions. Researchers can gain market insights, launch commercial applicatio...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+### Rust Foundation
 
-#### [Smart Health and Biomedical Research in the Era of Artificial Intelligence and Advanced Data Science (SCH)](https://www.nsf.gov/funding/opportunities/sch-smart-health-biomedical-research-era-artificial-intelligence)
+- **[Rust Foundation Grants](https://foundation.rust-lang.org/grants/)** — Variable · Deadline: Varies · For: OSS maintainers
 
-- **Organization**: National Science Foundation
-- **Description**: Supports high-risk, high-reward interdisciplinary research that combines computing, engineering, data science and behavioral and cognitive sciences to tackle biomedical and public health challenges an...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+## S
+{: #letter-s }
 
-#### [Supplemental Funding Requests to Support K-12 Artificial Intelligence Teams for the Presidential AI Challenge through Community-based Partnerships](https://www.nsf.gov/funding/opportunities/dcl-supplemental-funding-requests-support-k-12-artificial)
+### SACNAS (Society for Advancement of Chicanos/Hispanics and Native Americans in Science)
 
-- **Organization**: National Science Foundation
-- **Description**: Invites supplemental funding requests from current awardees in the Directorate for STEM Education to support the Presidential Initiative on Advancing Artificial Intelligence Education for American You...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **[SACNAS NDiSTEM Conference Travel Scholarships](https://www.sacnas.org/conference/travel-scholarships)** — Travel + shared lodging + registration · Deadline: March (annually) · For: Students / PhD
 
-#### [Test Bed: Toward a Network of Programmable Cloud Laboratories (PCL Test Bed)](https://www.nsf.gov/funding/opportunities/pcl-test-bed-test-bed-toward-network-programmable-cloud-laboratories)
+### Salesforce
 
-- **Organization**: National Science Foundation
-- **Description**: Supports the development and operation of a national network of AI-powered, remotely accessible laboratories to accelerate scientific discovery, enhance reproducibility and improve access to advanced ...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **[Salesforce AI Research Academic Grant Program](https://www.salesforce.com/blog/ai-research-academic-grants/)** — Research grant funding (amount varies) · Deadline: Annual (varies) · For: Faculty / PI, Students / PhD
 
-#### [The Research on Research Security Program (RoRS)](https://www.nsf.gov/funding/opportunities/rors-research-research-security-program)
+### SambaNova Systems
 
-- **Organization**: National Science Foundation
-- **Description**: Supports interdisciplinary, evidence-based research to enhance understanding of security risks, practices and policies to safeguard the U.S. research enterprise and foster a strong academic field in r...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **[SambaNova Cloud Free Tier & Developer Early Access](https://cloud.sambanova.ai/plans)** — Forever-free rate-limited tier + $5 starter credits · Deadline: Always open · For: Students / PhD, Indie builders / microgrants
 
-#### [U.S.-UK Center-to-Centre Collaboration Opportunities for Artificial Intelligence and Quantum Information Science and Technology](https://www.nsf.gov/funding/opportunities/dcl-us-uk-center-centre-collaboration-opportunities-artificial)
+### Schmidt Sciences
 
-- **Organization**: National Science Foundation
-- **Description**: Encourages supplemental funding requests from current awardees of large-scale NSF investments in the areas of AI and quantum information science and technology (QIST) to facilitate collaboration with ...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **[Schmidt Science Fellows](https://schmidtsciencefellows.org/)** — $100,000/year for 2 years · Deadline: Typically February · For: Postdocs / ECRs
+- **[Schmidt Sciences AI2050 Fellowship](https://ai2050.schmidtsciences.org/)** — Early Career $300K-$500K over 3 years; Senior Fellows 3-year award · Deadline: Annual, closed nomination (no open application) · For: Postdocs / ECRs, Faculty / PI
 
-#### [Verticals-enabling Intelligent Network Systems (VINES)](https://www.nsf.gov/funding/opportunities/vines-verticals-enabling-intelligent-network-systems)
+### Simons Foundation
 
-- **Organization**: National Science Foundation
-- **Description**: Supports research and innovation to enhance wireless communications and intelligent network systems for faster, more reliable user-to-cloud connections, while promoting U.S. leadership in telecommunic...
-- **Source**: NSF (RSS)
-- **Collected**: November 16, 2025 at 07:18 UTC
+- **[Simons Foundation Investigator Awards](https://www.simonsfoundation.org/funding-opportunities/)** — $100,000-$200,000/year for 5 years · Deadline: Varies by program · For: Faculty / PI
 
+### Snap Inc.
 
-### Rural Utilities Service
+- **[Snap Research Fellowship](https://research.snap.com/)** — $10,000 academic award · Deadline: Annual (varies) · For: Students / PhD
 
-**3 opportunities**
+### Software Freedom Conservancy
 
-#### [Rural Decentralized Water System Grant Program](https://www.grants.gov/search-results-detail/RDRUS-26-DWS)
+- **[Outreachy Internships](https://www.outreachy.org/)** — $7,000 stipend · Deadline: February and August · For: Students / PhD
 
-- **Organization**: Rural Utilities Service
-- **Amount**: Variable
-- **Deadline**: 12/01/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
+### Sony
 
-#### [Solid Waste Management Grant Program](https://www.grants.gov/search-results-detail/SWMFY26)
+- **[Sony Research Award Program (Faculty Innovation & Focused Research Awards)](https://www.sony.com/en/SonyInfo/research-award-program/)** — Up to $100K (Faculty Innovation) / up to $150K (Focused Research) · Deadline: Annual (opens mid-July) · For: Faculty / PI
 
-- **Organization**: Rural Utilities Service
-- **Amount**: Variable
-- **Deadline**: 12/31/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
+### Survival and Flourishing Fund
 
-#### [Technical Assistance and Training Grant Program](https://www.grants.gov/search-results-detail/TAT-FY26)
+- **[Survival and Flourishing Fund (SFF) — S-Process Grant Round](https://survivalandflourishing.fund/2026/application)** — $20M-$40M distributed across all 2026 rounds · Deadline: Main round due Apr 22, 2026; Speculation Grants rolling · For: Faculty / PI, Indie builders / microgrants
 
-- **Organization**: Rural Utilities Service
-- **Amount**: Variable
-- **Deadline**: 12/31/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
+### Swiss National Science Foundation (SNSF)
 
+- **[SNSF Ambizione](https://www.snf.ch/en/N18L3oGWomTSSGkF/funding/careers/ambizione)** — Salary + up to CHF 250,000 project funds over 4 years · Deadline: November (annually) · For: Postdocs / ECRs
+- **[SNSF Starting Grants](https://www.snf.ch/en/w728UqT1Yw256Mz2/funding/careers/snsf-starting-grants)** — Up to CHF 1M project funds + salary over 5 years · Deadline: May (annually) · For: Postdocs / ECRs, Faculty / PI
 
-### United States Coast Guard 
+### São Paulo Research Foundation (FAPESP)
 
-**1 opportunities**
+- **[FAPESP Young Investigator Grant](https://fapesp.br/en/yia)** — Up to 48 months of project funding + fellowships · Deadline: Rolling (continuous calls); International call periodic · For: Postdocs / ECRs, Faculty / PI
 
-#### [State Recreational Boating Safety (RBS) Grant Program](https://www.grants.gov/search-results-detail/DHS-USCG-STATE-2026)
+## T
+{: #letter-t }
 
-- **Organization**: United States Coast Guard 
-- **Amount**: Variable
-- **Deadline**: 12/17/2025
-- **Source**: Grants.gov (API)
-- **Collected**: November 16, 2025 at 07:18 UTC
+### Tencent AI Lab
 
+- **[Tencent AI Lab Rhino-Bird Focused Research Program](https://ur.tencent.com/)** — Research gift funding (amount varies) · Deadline: Annual (varies) · For: Faculty / PI
 
+### Thiel Foundation
+
+- **[Thiel Fellowship](https://thielfellowship.org/)** — $100,000 over 2 years · Deadline: Typically summer · For: Students / PhD
+
+### Together AI
+
+- **[Together AI Research Credits Program](https://www.together.ai/research-credits-program-request)** — A few hundred $ in API/compute credits · Deadline: Rolling (invite/application-based) · For: Students / PhD, Postdocs / ECRs
+- **[Together AI Startup Accelerator](https://www.together.ai/startup-accelerator)** — Up to $50,000 in platform credits · Deadline: Rolling · For: Indie builders / microgrants
+
+### Two Sigma
+
+- **[Two Sigma PhD Fellowship](https://www.twosigma.com/graduate-students/phd-fellowships/)** — Up to $75K/yr for 2 yrs + $10K to recipient · Deadline: Annual (Aug–Sep) · For: Students / PhD
+
+## U
+{: #letter-u }
+
+### U.S. Department of Defense, Basic Research Office (managed by Office of Naval Research)
+
+- **[Vannevar Bush Faculty Fellowship (VBFF)](https://basicresearch.defense.gov/Programs/Vannevar-Bush-Faculty-Fellowship/)** — Up to $3M over 5 years · Deadline: Annual (white paper stage typically fall) · For: Faculty / PI
+
+### U.S. Department of Energy (administered by the Krell Institute)
+
+- **[DOE Computational Science Graduate Fellowship (DOE CSGF)](https://www.krellinst.org/csgf/)** — $45,000/year stipend + full tuition & fees, up to 4 years · Deadline: Mid-January (annually) · For: Students / PhD
+
+### U.S. Department of State (Bureau of Educational and Cultural Affairs)
+
+- **[Fulbright U.S. Student Program](https://us.fulbrightonline.org/fulbright-us-student-program)** — Full funding: living + travel stipend, health benefits (varies by country) · Deadline: October (annually) · For: Students / PhD
+
+### U.S. National Science Foundation (CISE Directorate)
+
+- **[NSF CISE Research Initiation Initiative (CRII)](https://www.nsf.gov/funding/opportunities/crii-computer-information-science-engineering-research-initiation/504952/nsf23-576)** — Up to $175,000 over 24 months · Deadline: September (annually) · For: Faculty / PI, Postdocs / ECRs
+
+### UK Research and Innovation
+
+- **[UKRI Future Leaders Fellowships](https://www.ukri.org/opportunity/future-leaders-fellowships/)** — £1-1.5 million over 4-7 years · Deadline: Varies (typically biannual) · For: Postdocs / ECRs, Faculty / PI
+
+### Unitary Fund
+
+- **[Unitary Fund Microgrants](https://unitary.fund/)** — $4,000 · Deadline: Rolling applications · For: OSS maintainers, Indie builders / microgrants
+
+## V
+{: #letter-v }
+
+### Vast.ai
+
+- **[Vast.ai Startup Program](https://vast.ai/startup)** — $2,500 in GPU credits + dollar-for-dollar spend matching · Deadline: Rolling · For: Indie builders / microgrants
+
+## W
+{: #letter-w }
+
+### Wellcome Trust
+
+- **[Wellcome Trust Career Development Awards](https://wellcome.org/grant-funding/schemes/career-development-awards)** — £1-2 million over 5 years · Deadline: Rolling · For: Postdocs / ECRs
+- **[Wellcome Trust Senior Research Fellowships](https://wellcome.org/grant-funding/schemes/senior-research-fellowships)** — Up to £3 million over 5-8 years · Deadline: Rolling · For: Faculty / PI
+
+---
+
+This page is generated from [`data/grants.json`](https://github.com/yueyueL/awesome-grants/blob/main/data/grants.json) by `src/enhanced_wiki_generator.py`. To add or fix a grant, edit the data file or [suggest a grant](https://github.com/yueyueL/awesome-grants/issues/new/choose).
