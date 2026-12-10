@@ -67,7 +67,7 @@ All 176 curated grants, grouped by the 131 organizations that fund them (A–Z).
 
 ### Amazon Science
 
-- **[Amazon AI PhD Fellowship](https://www.amazon.science/news/amazon-launches-68-million-ai-phd-fellowship-program)** — 2 years of student funding + AWS credits (part of $68M program) · Deadline: Annual (varies by partner university) · For: Students / PhD
+- **[Amazon AI PhD Fellowship](https://www.amazon.science/news/amazon-launches-68-million-ai-phd-fellowship-program)** — 2 years of student funding + AWS credits (part of $68M program) · Deadline: Fellows are chosen by the nine partner universities (funding covers 2025-26 and 2026-27) · For: Students / PhD
 - **[Amazon Nova AI Challenge](https://www.amazon.science/nova-ai-challenge)** — $250K sponsorship + AWS credits per team; up to $700K in prizes · Deadline: Annual (applications ~Nov-Dec) · For: Students / PhD, Faculty / PI
 
 ### Amazon Web Services

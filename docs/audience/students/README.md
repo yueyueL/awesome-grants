@@ -48,7 +48,7 @@ Supports exceptional PhD students in computer science and related fields. Must b
 
 For PhD students in CS, CE, System Architecture, EE. Includes mandatory summer internship at NVIDIA
 
-### [Apple Scholars in AIML](https://machinelearning.apple.com/updates/apple-scholars-aiml-2024)
+### [Apple Scholars in AIML](https://machinelearning.apple.com/updates/apple-scholars-aiml-2026)
 
 **Organization**: Apple | **Amount**: 2-year funding, varies by country | **Deadline**: Nomination-based
 
@@ -78,7 +78,7 @@ Fellowship for graduate students in STEM and social sciences
 
 ### [NIH F31 Predoctoral Fellowship](https://researchtraining.nih.gov/programs/fellowships/f31)
 
-**Organization**: National Institutes of Health | **Amount**: $25,000-$27,000 stipend + tuition | **Deadline**: April, August, December
+**Organization**: National Institutes of Health | **Amount**: NRSA predoctoral stipend + tuition and fees allowance | **Deadline**: April 8, August 8, December 8
 
 **Domains**: Life Sciences & Biomedicine
 
@@ -92,21 +92,21 @@ Individual predoctoral fellowship for biomedical research
 
 Merit-based fellowship for U.S. citizens in full-time graduate study (mostly PhDs), with paid summer internships at a sponsoring employer
 
-### [IBM PhD Fellowship](https://researchweb.draco.res.ibm.com/university/awards/fellowships.html)
+### [IBM PhD Fellowship](https://research.ibm.com/university/awards/fellowships.html)
 
-**Organization**: IBM | **Amount**: $60,000 first year, $35,000 second year | **Deadline**: October
-
-**Domains**: Computer Science & AI
-
-For outstanding PhD students in computer science and related technical fields
-
-### [Amazon AI PhD Fellowship](https://www.amazon.science/research-awards)
-
-**Organization**: Amazon | **Amount**: $10M annually distributed across 9 partner universities | **Deadline**: Varies by institution
+**Organization**: IBM | **Amount**: $40,000 (US universities); $6,000-$25,000 elsewhere | **Deadline**: Paused for 2026-27 (IBM expects to announce a new program in early 2027)
 
 **Domains**: Computer Science & AI
 
-Supports PhD students at partner institutions (Caltech, CMU, Georgia Tech, MIT, Stanford, UC Berkeley, UCLA, University of Washington, UT Austin)
+For PhD students within two years of graduating; a faculty member must nominate them
+
+### [Amazon AI PhD Fellowship](https://www.amazon.science/news/amazon-launches-68-million-ai-phd-fellowship-program)
+
+**Organization**: Amazon | **Amount**: $10M a year in student funding + $24M a year in AWS credits across nine universities (2025-26 and 2026-27) | **Deadline**: Fellows are chosen by the partner universities
+
+**Domains**: Computer Science & AI
+
+Two years of funding and an Amazon mentor for 100+ AI PhD students at CMU, Johns Hopkins, MIT, Stanford, UC Berkeley, UCLA, UIUC, UT Austin and the University of Washington
 
 ---
 
@@ -140,7 +140,7 @@ Harmonized tri-agency doctoral scholarship that replaced the Vanier CGS and the 
 
 ### [Microsoft Research India Travel Grants](https://cmtint.research.microsoft.com/User/Login?ReturnUrl=/TravelGrants/)
 
-**Organization**: Microsoft Research India | **Amount**: Up to $2,500 USD | **Deadline**: Apply 45+ days in advance
+**Organization**: Microsoft Research India | **Amount**: Varies | **Deadline**: Apply at least 45 days before the conference
 
 **Domains**: Computer Science & AI
 
@@ -148,7 +148,7 @@ Travel grants for Indian students attending top-tier CS conferences
 
 ### [Google Conference and Travel Scholarships](https://buildyourfuture.withgoogle.com/scholarships/google-travel-scholarships/)
 
-**Organization**: Google | **Amount**: $1,000-$3,000 USD | **Deadline**: Rolling applications
+**Organization**: Google | **Amount**: Varies by call | **Deadline**: Periodic calls (check the scholarships portal)
 
 **Domains**: Computer Science & AI
 
@@ -164,21 +164,21 @@ Travel grants for students and faculty at Indian institutions attending computin
 
 ### [ANRF International Travel Support (ITS)](https://anrfonline.in/ANRF/its)
 
-**Organization**: Anusandhan National Research Foundation | **Amount**: ₹1,50,000 INR + Registration up to ₹50,000 | **Deadline**: Apply 60-90 days before event
+**Organization**: Anusandhan National Research Foundation | **Amount**: Economy airfare, airport tax and visa fees; registration up to ₹50,000 for young scientists | **Deadline**: Apply 60-90 days before the event
 
 **Domains**: Multiple
 
 International travel support for Indian researchers in all science & engineering fields
 
-### [CSIR Travel Grant](https://csirhrdg.res.in/Home/Index/1/Default/775/69)
+### [CSIR Travel Grant](https://csirhrdg.res.in/Home/Index/1/Default/2677/69)
 
-**Organization**: Council of Scientific & Industrial Research | **Amount**: ₹50,000 INR | **Deadline**: Rolling applications
+**Organization**: Council of Scientific & Industrial Research | **Amount**: Up to the full actual airfare | **Deadline**: Rolling applications
 
 **Domains**: Multiple
 
-Travel grants for CSIR-affiliated researchers in India
+For young Indian researchers (PhD students, research associates, resident doctors), emeritus scientists and non-regular researchers presenting at international scientific events
 
-### [UGC Travel Grant Scheme](http://164.100.228.160/funding-opportunities/grants-for-conference-seminars/ugc-travel-grant-scheme)
+### [UGC Travel Grant Scheme](https://www.indiascienceandtechnology.gov.in/funding-opportunities/grants-for-conference-seminars/ugc-travel-grant-scheme)
 
 **Organization**: University Grants Commission | **Amount**: ₹1,00,000 INR | **Deadline**: Rolling applications
 
@@ -204,7 +204,7 @@ International travel grants for Indian researchers in various fields
 
 ### [Inlaks Research and Travel Grant](https://inlaksfoundation.org/opportunities/grants/inlaks-research-and-travel-grant/)
 
-**Organization**: Inlaks Foundation | **Amount**: Up to $1,000 + $2,000/month (max 3 months) | **Deadline**: Rolling applications
+**Organization**: Inlaks Foundation | **Amount**: Travel up to $1,000 + up to $2,000/month for up to 3 months | **Deadline**: Annual (applications for the 2026 round have closed)
 
 **Domains**: Humanities & Arts, Social Sciences & Policy
 
@@ -224,11 +224,11 @@ Travel grants for mathematicians in India
 
 ### [IEEE WIE Travel Grants](https://wie.ieee.org/grants-scholarships/travel-grants/)
 
-**Organization**: IEEE Women in Engineering | **Amount**: Varies | **Deadline**: Rolling deadlines
+**Organization**: IEEE Women in Engineering | **Amount**: Varies | **Deadline**: Monthly, about two months before the event (e.g., December 1, 2026 for February 2027 events)
 
 **Domains**: Computer Science & AI, Engineering & Physical Sciences
 
-Travel grants for IEEE WIE members (women) attending any IEEE-sponsored conference
+Travel grants for IEEE WIE members (at least two years of continuous membership) attending IEEE conferences; one grant per 12 months
 
 ### [AI Grant](https://aigrant.org/)
 
