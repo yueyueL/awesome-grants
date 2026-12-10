@@ -7,7 +7,7 @@ machine-readable datasets behind the awesome-grants list.
 
 | File | Description |
 | --- | --- |
-| `grants.json` | Canonical curated dataset, hand-maintained. Powers the search page and the *Grants by Organization* page. |
+| `grants.json` | Canonical curated dataset, hand-maintained. Powers the search page and the *Grants by Organization* page. Check it with `python3 src/validate_data.py`, then copy it to `assets/data/grants.json` (the copy the website serves). |
 | `grants_live_master.json` | Live scrape output (powers the Live Dashboard). Regenerate with `python3 src/master_scraper.py`. |
 | `last_run_report.json` | Per-source status of the last scrape (success / empty / error). |
 | `grants_foundations.json` | Foundation scraper output — currently empty pending scraper fixes. |

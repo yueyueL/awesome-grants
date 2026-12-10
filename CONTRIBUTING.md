@@ -1,6 +1,6 @@
 # Contributing to Awesome Grants
 
-Thank you for your interest in improving Awesome Grants! This repository helps thousands of researchers, developers, and builders find funding opportunities.
+Thank you for your interest in improving Awesome Grants! This repository helps researchers, developers, and builders find funding opportunities.
 
 By participating in this project, you agree to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
 
@@ -8,7 +8,7 @@ By participating in this project, you agree to follow our [Code of Conduct](CODE
 
 The easiest way to contribute is to:
 
-1. **Click the "✏️ Edit this page" button** on any wiki page
+1. **Click "Edit this page on GitHub"** at the bottom of any page on the [website](https://yueyuel.github.io/awesome-grants/)
 2. Make your changes directly in GitHub's editor
 3. Submit a pull request with a brief description
 
@@ -20,10 +20,14 @@ We'll review and merge your contribution!
 
 If you know of a grant that's missing:
 
-- **Where to add it**: Navigate to the appropriate section:
+- **Where to add it**: Add it to the page that fits best. One good place is enough; maintainers can cross-list it.
+  - Main list: `README.md`
   - By audience: `docs/audience/` (students, postdocs, faculty, etc.)
   - By region: `docs/regions/` (us, eu, uk, canada, etc.)
   - By identity: `docs/diversity-inclusion/` (women-in-stem, lgbtq, disability, etc.)
+  - AI research awards, API credits and cloud credits: `docs/ai/README.md`
+
+- **Optional: add it to Search too.** The [Search](https://yueyuel.github.io/awesome-grants/docs/search) and *By Organization* pages are built from `data/grants.json`. If you're comfortable editing JSON, add an entry there (see [Data format](#-data-format) below). If not, skip this step and a maintainer will do it.
 
 - **Required information**:
   ```markdown
@@ -67,9 +71,12 @@ Help make information clearer:
 
 ```
 awesome-grants/
-├── README.md                          # Main landing page
+├── README.md                          # Main list (shown on GitHub)
+├── index.md                           # Website home page
 ├── docs/
-│   ├── Home.md                        # Wiki home
+│   ├── search/README.md               # Search page (reads data/grants.json)
+│   ├── ai/README.md                   # AI research awards and compute credits
+│   ├── organizations/README.md        # Generated from data/grants.json, don't edit by hand
 │   ├── audience/                      # By career stage
 │   │   ├── students/README.md
 │   │   ├── postdocs/README.md
@@ -91,14 +98,40 @@ awesome-grants/
 │   │   ├── first-gen/README.md
 │   │   ├── institutional/README.md
 │   │   └── international/README.md
-│   ├── types/README.md                # By grant type
-│   ├── domains/README.md              # By research domain
-│   └── reference/                     # Guides and tools
-│       ├── FAQ.md
-│       ├── quick-reference.md
-│       └── ...
-└── data/                              # JSON data files
+│   ├── types/                         # By grant type
+│   ├── domains/                       # By research domain
+│   └── reference/                     # FAQ, deadline calendar, guides, Live Dashboard
+├── data/grants.json                   # Curated dataset (copied to assets/data/ for the website)
+└── src/                               # Scrapers, page generator, data validator
 ```
+
+## 📊 Data Format
+
+Each entry in `data/grants.json` looks like this:
+
+```json
+{
+  "name": "NSF Graduate Research Fellowship Program (GRFP)",
+  "organization": "National Science Foundation",
+  "url": "https://www.nsfgrfp.org/",
+  "amount": "$37,000/year stipend + $12,000 cost of education",
+  "audience": ["Students / PhD"],
+  "region": ["US"],
+  "type": ["Fellowships"],
+  "domains": ["Computer Science & AI", "Life Sciences & Biomedicine"],
+  "deadline": "October (annually)",
+  "description": "One or two plain sentences on who it's for and what it funds."
+}
+```
+
+The Search filters are built from these labels, so please use the existing values:
+
+- **audience**: `Students / PhD`, `Postdocs / ECRs`, `Faculty / PI`, `OSS maintainers`, `Indie builders / microgrants`
+- **region**: `Global`, `US`, `EU`, `UK`, `Asia-Pacific`, `Other`
+- **type**: `Fellowships`, `Research Project Grants`, `OSS Grants`, `Microgrants`, `Travel & Conference Grants`, `Compute Credits`, `Startup Program`
+- **domains**: `Computer Science & AI`, `Data & Math`, `Engineering & Physical Sciences`, `Environment & Earth`, `Humanities & Arts`, `Life Sciences & Biomedicine`, `Open Tech / OSS / Internet`, `Social Sciences & Policy`
+
+After editing, update `total_grants`, copy the file to `assets/data/grants.json`, and run `python3 src/validate_data.py`. The same check runs automatically on your pull request.
 
 ## ✅ Contribution Guidelines
 
@@ -115,6 +148,7 @@ awesome-grants/
 - **Be specific**: Include exact amounts and deadlines
 - **Stay current**: Only add active programs
 - **No promotions**: Focus on factual information
+- **Say if you're involved**: If you run, work for, or are paid by the program you're adding, mention it in the pull request
 
 ### Grant Inclusion Criteria
 
@@ -131,6 +165,8 @@ We typically exclude:
 ❌ One-time competitions
 ❌ Institution-specific internal funding
 ❌ Prizes without application process
+❌ Paid products and services: grant databases, newsletters, writing or consulting services (free, non-commercial search tools can go in [External Resources](docs/reference/resources.md))
+❌ Links with referral or tracking parameters (for example `?ref=` or `utm_`)
 
 ## 🔄 Pull Request Process
 
@@ -144,7 +180,7 @@ We typically exclude:
    - Brief description of what you changed
    - Why the change is helpful
 
-We typically review PRs within 2-3 days.
+We review pull requests as soon as we can. Thanks for your patience!
 
 ## 🐛 Report Issues
 
@@ -160,7 +196,7 @@ Found a problem but don't want to fix it yourself?
 
 - **General questions**: [Open an issue](https://github.com/yueyueL/awesome-grants/issues/new/choose)
 - **Bug reports**: [Open an issue](https://github.com/yueyuel/awesome-grants/issues)
-- **Quick edits**: Just click "✏️ Edit this page" on any wiki page!
+- **Quick edits**: Click "Edit this page on GitHub" at the bottom of any page on the website.
 
 ## 📜 License
 

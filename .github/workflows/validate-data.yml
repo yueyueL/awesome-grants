@@ -1,0 +1,32 @@
+name: Validate Data
+
+# Checks data/grants.json (required fields, filter labels, duplicates, and
+# that the copy in assets/data/ matches) whenever a change touches it.
+# The Search and By Organization pages are built from this file.
+
+on:
+  pull_request:
+    paths:
+      - 'data/grants.json'
+      - 'assets/data/grants.json'
+      - 'src/validate_data.py'
+  push:
+    branches: [main]
+    paths:
+      - 'data/grants.json'
+      - 'assets/data/grants.json'
+      - 'src/validate_data.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Validate curated grants
+        run: python3 src/validate_data.py

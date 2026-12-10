@@ -25,6 +25,7 @@ This directory contains the automation that keeps the docs and datasets fresh.
 - **`master_scraper.py`** – Orchestrates every scraper/source
 - **`live_scrapers.py`** – Government/API scrapers (Grants.gov, NSF, NIH, EU, UKRI). The Grants.gov scraper runs two focused searches: science & technology R&D across agencies, and NIH.
 - **`foundation_scrapers.py`** – Foundation scrapers (Sloan, Mozilla, NLnet, Prototype Fund, Wellcome)
+- **`validate_data.py`** – Checks `data/grants.json` (required fields, allowed filter labels, duplicates, and that `assets/data/grants.json` matches). Runs in CI on every change to the file.
 - **`enhanced_wiki_generator.py`** – Builds the two data-driven pages: *Grants by Organization* (from the curated `data/grants.json`) and the *Live Dashboard* (from `data/grants_live_master.json`). Every other page under `docs/` is hand-written.
 
 Legacy curated JSON files are still present in `../data/` for reference, but the automation now focuses on the live pipeline above.
