@@ -123,6 +123,7 @@ A comprehensive collection of resources for grant seekers including researchers,
 | **Grant Writing Simplified** | Teresa Huff | Nonprofit consulting, 20+ years experience | [Visit](https://teresahuff.com/) |
 | **Seliger + Associates** | Isaac and Jake Seliger | Federal grants, NIH/NSF expertise | [Visit](https://www.seliger.com/) |
 | **GrantWriterTeam Blog** | GrantWriterTeam | Emerging trends, AI in grant writing | [Visit](https://www.grantwriterteam.com/blog/) |
+| **Grants & Funding Briefing** | Briefing Service | Daily digest of newly posted US federal grants (grants.gov, NIH, NSF, Federal Register), picked by an LLM editor, with deadline, amount and eligibility for each item; free to read online or as PDF, EPUB or Atom | [Visit](https://wholemind.tech/x4/grants/) |
 
 ---
 
