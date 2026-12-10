@@ -28,13 +28,14 @@ This comprehensive list helps you discover grants, fellowships, awards, and comp
 
 | Page | Description | Link |
 |------|-------------|------|
-| **🏠 Home** | Main wiki homepage with quick navigation | [View](https://yueyuel.github.io/awesome-grants/docs/Home) |
+| **🔎 Search** | Filter every curated grant by keyword, career stage, region, and type | [View](https://yueyuel.github.io/awesome-grants/docs/search) |
 | **👥 By Audience** | Browse by career stage (students, postdocs, faculty, OSS, indie) | [View](https://yueyuel.github.io/awesome-grants/docs/audience) |
 | **🌍 By Region** | Browse by location (US, EU, UK, Asia-Pacific, Global) | [View](https://yueyuel.github.io/awesome-grants/docs/regions) |
 | **🌈 Diversity & Inclusion** | Grants for women, LGBTQ+, disability, first-gen scholars | [View](https://yueyuel.github.io/awesome-grants/docs/diversity-inclusion) |
 | **📋 By Type** | Browse by grant type (fellowships, research, microgrants, travel) | [View](https://yueyuel.github.io/awesome-grants/docs/types) |
 | **🔬 By Domain** | Browse by research area (CS, life sciences, engineering, etc.) | [View](https://yueyuel.github.io/awesome-grants/docs/domains) |
-| **🏢 By Organization** | Browse by funding agency (NSF, NIH, foundations, etc.) | [View](https://yueyuel.github.io/awesome-grants/docs/organizations/README.html) |
+| **🏢 By Organization** | Browse by funding agency (NSF, NIH, foundations, etc.) | [View](https://yueyuel.github.io/awesome-grants/docs/by-organization) |
+| **🤖 AI & ML Funding** | AI research awards, API credits, and cloud compute programs | [View](https://yueyuel.github.io/awesome-grants/docs/ai) |
 | **📚 Grant Resources** | Tools, guides, communities, and learning resources | [View](https://yueyuel.github.io/awesome-grants/docs/reference) |
 | **⚡ Quick Reference** | Compare popular grants side-by-side | [View](./docs/reference/quick-reference.md) |
 | **🔍 Search Guide** | Tips for finding the perfect grant | [View](./docs/reference/search-guide.md) |
