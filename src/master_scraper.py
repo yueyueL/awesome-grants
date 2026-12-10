@@ -7,7 +7,7 @@ import argparse
 import json
 import sys
 import time
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 # Import individual scrapers
@@ -114,7 +114,7 @@ class MasterGrantScraper:
         """Save all grants to JSON"""
         data = {
             "collection_info": {
-                "scraped_at": datetime.now().isoformat(),
+                "scraped_at": datetime.now(timezone.utc).isoformat(),
                 "total_grants": self.stats['total'],
                 "successful_sources": self.stats['successful_scrapers'],
                 "failed_sources": self.stats['failed_scrapers'],
@@ -148,7 +148,7 @@ class MasterGrantScraper:
             }
 
         report = {
-            'scraped_at': datetime.now().isoformat(),
+            'scraped_at': datetime.now(timezone.utc).isoformat(),
             'total_grants': self.stats['total'],
             'successful_sources': len(self.stats['successful_scrapers']),
             'failed_sources': len(self.stats['failed_scrapers']),
