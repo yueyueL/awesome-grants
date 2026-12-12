@@ -30,7 +30,7 @@ jobs:
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
-          python3 src/link_targets.py ${BASE_SHA:+--base "$BASE_SHA"} > "$RUNNER_TEMP/links.txt"
+          python3 src/link_targets.py --base "$BASE_SHA" > "$RUNNER_TEMP/links.txt"
           echo "LYCHEE_INPUT=$RUNNER_TEMP/links.txt" >> "$GITHUB_ENV"
 
       # Some sponsors reject automated clients. Treat 403 and 429 as inconclusive.
