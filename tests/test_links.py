@@ -17,13 +17,14 @@ class ExternalChecks(unittest.TestCase):
         self.assertIn("--http1.1", run.call_args_list[0].args[0])
         self.assertNotIn("--http1.1", run.call_args_list[1].args[0])
 
-    def test_timeout_warning_is_escalated_by_the_weekly_check(self):
+    def test_transport_warnings_are_escalated_by_the_weekly_check(self):
         with TemporaryDirectory() as folder:
             path = Path(folder) / "report.md"
-            results = {"https://example.org/round": "curl error 28"}
+            results = {"https://example.org/round": "curl error 28", "https://example.org/scheme": "curl error 92"}
             self.assertFalse(report(results, path))
-            self.assertIn("1 timed out", path.read_text())
-            self.assertTrue(report(results, path, strict_timeouts=True))
+            self.assertIn("2 timed out or had interrupted streams", path.read_text())
+            self.assertIn("curl error 92", path.read_text())
+            self.assertTrue(report(results, path, strict_transport=True))
 
     def test_http_errors_are_separate_from_access_restrictions(self):
         with TemporaryDirectory() as folder:

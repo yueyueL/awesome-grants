@@ -34,11 +34,11 @@ jobs:
         run: |
           result=0
           args=()
-          if [ "$GITHUB_EVENT_NAME" != pull_request ]; then args+=(--strict-timeouts); fi
+          if [ "$GITHUB_EVENT_NAME" != pull_request ]; then args+=(--strict-transport); fi
           python3 src/link_targets.py --base "$BASE_SHA" --check link-report.md "${args[@]}" || result=$?
           cat link-report.md >> "$GITHUB_STEP_SUMMARY"
-          if grep -q '^## Timed out' link-report.md; then
-            echo "::warning::Some links timed out after a retry. Review the links in the job summary."
+          if grep -q '^## Transport warnings' link-report.md; then
+            echo "::warning::Some links timed out or had interrupted streams after a retry. Review the links in the job summary."
           fi
           echo "exit_code=$result" >> "$GITHUB_OUTPUT"
           if [ "$GITHUB_EVENT_NAME" = pull_request ]; then exit "$result"; fi
