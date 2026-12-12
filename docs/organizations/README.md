@@ -510,11 +510,11 @@ Pursue an independent research question that crosses disciplinary boundaries.
 
 ### British Academy
 
-**[British Academy Postdoctoral Fellowships](https://www.thebritishacademy.ac.uk/funding/postdoctoral-fellowships/)** · Cash · Three years covering 80% of salary, directly allocated costs and indirect costs under full economic costing
+**[British Academy Postdoctoral Fellowships](https://www.thebritishacademy.ac.uk/funding/schemes/postdoctoral-fellowships/)** · Cash · Three years at 80% of eligible full economic costs, including salary and research expenses
 
 Conduct independent humanities or social sciences research at an eligible UK institution.
 
-- **Eligibility** · Early-career researchers with a qualifying UK academic connection or British or EEA nationality. The 2026 call normally required a doctoral defence between 1 April 2024 and 1 April 2027.
+- **Eligibility** · British or EEA nationals, or researchers with a UK doctorate or strong prior UK academic ties. The 2026 call normally required a doctoral defence between 1 April 2024 and 1 April 2027 and no previous permanent academic appointment anywhere.
 - **Apply** · Arrange a UK host and submit an outline through the British Academy’s Flexi-Grant portal. The second stage is by invitation.
 - **Timing** · Outline applications for the 2026–27 round closed on 30 September 2026.
 - **Last verified** · 2026-12-12

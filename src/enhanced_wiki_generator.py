@@ -51,19 +51,34 @@ def readme(original, curated):
     _, end, after = rest.partition(END)
     if not marker or not end or START in rest or END in after:
         raise ValueError("README.md requires one pair of directory markers")
+    count = len(curated["grants"])
+    nav = ("[**Search grants**](https://yueyuel.github.io/awesome-grants/) · "
+           f"[All {count} programmes](data/directory.md) · "
+           "[Deadlines](https://yueyuel.github.io/awesome-grants/docs/deadline-calendar/)")
+    return before + "\n".join([START, "", nav, "", END]) + after
+
+
+def directory(curated):
     grants = curated["grants"]
-    lines = [START, NOTICE, "",
+    lines = ["# Complete grants directory", "", NOTICE, "",
              f"**{len(grants)} programmes from {len(set(g['organization'] for g in grants))} funders** "
-             f"· Catalogue updated {curated['generated_at'][:10]}. Each programme appears once by primary type. "
-             "Closed rounds are included for planning. The website hides them by default.", ""]
-    for kind, rows in grouped(grants, lambda g: g["type"][0]):
-        lines += ["### " + kind, "", "| Programme | Region | Support | Timing |",
+             f"· Updated {curated['generated_at'][:10]}.", "",
+             "Closed rounds are included for planning. Check the official page for current terms and dates.", "",
+             "[Back to Awesome Grants](../README.md) · [Search and filter](https://yueyuel.github.io/awesome-grants/) "
+             "· [Funders A–Z](../docs/organizations/README.md)", ""]
+    sections = {kind: list(rows) for kind, rows in grouped(grants, lambda g: g["type"][0])}
+    for kind, rows in sections.items():
+        anchor = kind.lower().replace("&", "").replace(" ", "-")
+        lines.append(f"- [{kind}](#{anchor}) ({len(rows)})")
+    lines.append("")
+    for kind, rows in sections.items():
+        lines += ["## " + kind, "", "| Programme | Region | Support | Timing |",
                   "| --- | --- | --- | --- |"]
         for g in rows:
             region = plain(", ".join(g["region"]))
             lines.append(f"| {link(g)} | {region} | {award(g)} | {timing(g)} |")
         lines.append("")
-    return before + "\n".join(lines + [END]) + after
+    return "\n".join(lines)
 
 
 def funders(grants):
@@ -137,6 +152,7 @@ def outputs():
     target = ROOT / "README.md"
     return {
         target: readme(target.read_text(encoding="utf-8"), curated),
+        ROOT / "data/directory.md": directory(curated),
         ROOT / "docs/organizations/README.md": funders(grants),
         ROOT / "docs/reference/live-dashboard.md": dashboard(live),
         ROOT / "docs/reference/deadline-calendar.md": calendar(grants),
