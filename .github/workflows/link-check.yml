@@ -4,6 +4,10 @@ on:
   pull_request:
     paths:
       - '**/*.md'
+      - '**/*.html'
+      - 'data/grants*.json'
+      - 'src/link_targets.py'
+      - '.github/workflows/link-check.yml'
   schedule:
     - cron: '0 6 * * 1'
   workflow_dispatch:
@@ -20,39 +24,27 @@ jobs:
         uses: actions/checkout@v7
         with:
           fetch-depth: 0
+          persist-credentials: false
 
-      # Pull requests: check only the web links on lines the PR adds, so
-      # contributors are never blocked by unrelated, pre-existing broken links.
-      - name: Collect lines added by this pull request
-        if: github.event_name == 'pull_request'
+      - name: Collect external URLs from guides and both datasets
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
-          git diff --unified=0 "origin/${{ github.base_ref }}...HEAD" -- '*.md' \
-            | { grep '^+' || true; } | { grep -v '^+++' || true; } | sed 's/^+//' \
-            > "$RUNNER_TEMP/added-lines.md"
-          echo "LYCHEE_INPUT=$RUNNER_TEMP/added-lines.md" >> "$GITHUB_ENV"
-          echo "LYCHEE_SCOPE=--scheme https --scheme http" >> "$GITHUB_ENV"
+          python3 src/link_targets.py ${BASE_SHA:+--base "$BASE_SHA"} > "$RUNNER_TEMP/links.txt"
+          echo "LYCHEE_INPUT=$RUNNER_TEMP/links.txt" >> "$GITHUB_ENV"
 
-      # Scheduled and manual runs: check every Markdown file.
-      - name: Select all Markdown files
-        if: github.event_name != 'pull_request'
-        run: echo "LYCHEE_INPUT=./**/*.md" >> "$GITHUB_ENV"
-
-      # Notes on the options:
-      # - 403 and 429 usually mean a site blocks automated checkers, not that the page is gone.
-      # - resources/ holds unpublished research notes and is not part of the site.
-      # - Liquid tags in HTML ({{ ... | relative_url }}) are skipped via .lycheeignore.
+      # Some sponsors reject automated clients. Treat 403 and 429 as inconclusive.
       - name: Check links
         id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
             --no-progress
-            --include-fragments
+            --scheme https --scheme http
             --accept '200..=299,403,429'
-            --exclude-path 'resources/'
-            --max-retries 3
+            --max-concurrency 8
+            --max-retries 2
             --timeout 30
-            ${{ env.LYCHEE_SCOPE }}
             '${{ env.LYCHEE_INPUT }}'
           fail: ${{ github.event_name == 'pull_request' }}
           failIfEmpty: false

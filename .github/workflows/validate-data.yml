@@ -1,21 +1,9 @@
-name: Validate Data
-
-# Checks data/grants.json (required fields, filter labels, duplicates, and
-# that the copy in assets/data/ matches) whenever a change touches it.
-# The Search and By Organization pages are built from this file.
+name: Validate directory
 
 on:
   pull_request:
-    paths:
-      - 'data/grants.json'
-      - 'assets/data/grants.json'
-      - 'src/validate_data.py'
   push:
     branches: [main]
-    paths:
-      - 'data/grants.json'
-      - 'assets/data/grants.json'
-      - 'src/validate_data.py'
   workflow_dispatch:
 
 permissions:
@@ -24,9 +12,41 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v7
-
-      - name: Validate curated grants
-        run: python3 src/validate_data.py
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Check source data, generated files and scraper fixtures
+        run: |
+          python src/validate_data.py
+          python src/enhanced_wiki_generator.py --check
+          python -m unittest discover -s tests
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+          bundler-cache: true
+      - name: Build and check GitHub Pages paths
+        run: |
+          bundle exec jekyll build --strict_front_matter
+          python src/check_site.py
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Test the built directory in Chromium
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+          mkdir -p "$RUNNER_TEMP/public"
+          ln -s "$GITHUB_WORKSPACE/_site" "$RUNNER_TEMP/public/awesome-grants"
+          python -m http.server 4000 --bind 127.0.0.1 --directory "$RUNNER_TEMP/public" &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl -fsS --retry-connrefused --retry 5 http://127.0.0.1:4000/awesome-grants/ -o /dev/null
+          npm test

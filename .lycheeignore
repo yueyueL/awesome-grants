@@ -1,7 +1,0 @@
-https://www.grants.gov/*
-https://twitter.com/*
-https://x.com/*
-https://www.linkedin.com/*
-# Liquid tags such as {{ '/docs/search' | relative_url }} in HTML blocks
-%7B%7B
-\{\{
