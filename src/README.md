@@ -51,4 +51,4 @@ npm test
 
 Set `SITE_URL` to a different local URL, including the trailing slash, or `CHROME_CHANNEL=chrome` to test with installed Chrome. The browser tests cover desktop and phone layouts, search, storage, missing datasets, keyboard navigation and automated accessibility checks.
 
-The build check follows local page and asset links, checks fragments and verifies category presets. [Link Check](../.github/workflows/link-check.yml) checks newly introduced external URLs on pull requests and the full set weekly. `python3 src/link_targets.py` prints the targets at HEAD. A 403 or 429 response is inconclusive and needs a manual check.
+The build check follows local page and asset links, checks fragments and verifies category presets. [Link Check](../.github/workflows/link-check.yml) checks newly introduced external URLs on pull requests and the full set weekly. `python3 src/link_targets.py` prints the targets at HEAD. Append `--check link-report.md` to run the same HTTP/1.1 checks with curl. Requests to one host run in sequence. A 403 or 429 response is inconclusive and needs a manual check.
