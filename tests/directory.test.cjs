@@ -107,6 +107,18 @@ test('both datasets unavailable links to the static directory', async t => {
   assert.ok(await p.locator('.prose h3').count() > 50);
 });
 
+test('phone reference tables show every field without horizontal scrolling', async t => {
+  for (const path of ['docs/deadline-calendar/', 'docs/live-dashboard/', 'docs/quick-reference/']) {
+    const p = await visit(t, path, 320);
+    const cells = p.locator('tbody td');
+    assert.ok(await cells.count() > 0, path);
+    assert.ok(await cells.evaluateAll(items => items.every(cell => {
+      const {left, right, height} = cell.getBoundingClientRect();
+      return height > 0 && left >= 0 && right <= innerWidth && cell.scrollWidth <= cell.clientWidth;
+    })), path);
+  }
+});
+
 test('desktop and phone layouts fit and have no serious axe violations', async t => {
   for (const [path, width] of [['', 1440], ['', 320], ['docs/resources/', 375], ['docs/deadline-calendar/', 390]]) {
     const p = await visit(t, path, width);

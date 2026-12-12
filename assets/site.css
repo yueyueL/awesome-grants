@@ -200,9 +200,7 @@ footer div {display:flex;justify-content:space-between;align-items:center;gap:12
   #search-form {margin-top:18px;gap:8px;padding:5px 5px 5px 12px}
   #search-form button {padding:10px 16px}
   .examples {width:65%}
-  .prose table {display:block;overflow:auto}
-  .prose td {min-width:9em}
-  .prose td:first-child {min-width:11em}
+  .prose th, .prose td {padding:10px 8px}
 }
 @media(max-width:620px) {
   .wrap {width:90%}
@@ -239,6 +237,17 @@ footer div {display:flex;justify-content:space-between;align-items:center;gap:12
   #record dl {display:block}
   dd:not(:last-child) {margin-bottom:9px}
   .prose {padding:27px 0 48px}
+  /* Stack complete records on phones, keeping the table headings for screen readers. */
+  .prose table, .prose tbody, .prose tr, .prose td {display:block}
+  .prose thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .prose tr {padding:14px 0;border-top:1px solid var(--line)}
+  .prose td {padding:2px 0;border:0;line-height:1.5;color:var(--muted)}
+  .prose td a {font-weight:650;font-size:1rem}
+  .prose td:first-child:not(:has(a)), .prose tr:has(td:first-child a) td:nth-child(3) {
+    color:var(--ink);font-weight:600;font-size:.88rem
+  }
+  .prose td:first-child:not(:has(a))::before {content:"Cutoff "}
+  .prose tr:has(td:first-child a) td:nth-child(3)::before {content:"Closing date or status · "}
 }
 @media(max-width:385px) {
   .bar {gap:7px}
