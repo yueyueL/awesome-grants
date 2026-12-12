@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · {{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/mark.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  <script defer src="{{ '/assets/site.js' | relative_url }}"></script>
+  {% if page.directory %}<script defer src="{{ '/assets/directory.js' | relative_url }}"></script>{% endif %}
+</head>
+<body>
+  {% include icons.html %}
+  <a href="#main" class="skip">Skip to content</a>
+  {% assign repo = site.repository | prepend: 'https://github.com/' %}
+  <header class="mast">
+    <div class="wrap bar">
+      <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/mark.svg' | relative_url }}" width="37" height="37" alt="">Awesome Grants</a>
+      <button id="menu-toggle" aria-label="Navigation menu" aria-expanded="false" aria-controls="nav" hidden><svg aria-hidden="true"><use href="#menu"/></svg></button>
+      <nav id="nav" aria-label="Primary">
+        <a href="{{ '/' | relative_url }}" {% if page.home %}aria-current="page"{% endif %}>Directory</a>
+        <details>
+          <summary>Browse <svg aria-hidden="true"><use href="#down"/></svg></summary>
+          <div>
+            <a href="{{ '/docs/audience/' | relative_url }}">By applicant</a>
+            <a href="{{ '/docs/types/' | relative_url }}">By opportunity type</a>
+            <a href="{{ '/docs/regions/' | relative_url }}">By region</a>
+            <a href="{{ '/docs/domains/' | relative_url }}">By field</a>
+            <a href="{{ '/docs/by-organization/' | relative_url }}">By funder</a>
+            <a href="{{ '/docs/ai/' | relative_url }}">AI &amp; compute</a>
+            <a href="{{ '/docs/diversity-inclusion/' | relative_url }}">Access &amp; inclusion</a>
+            <a href="{{ '/docs/live-dashboard/' | relative_url }}">Funding feeds</a>
+          </div>
+        </details>
+        <a href="{{ '/docs/deadline-calendar/' | relative_url }}">Deadlines</a>
+        <details>
+          <summary>Resources <svg aria-hidden="true"><use href="#down"/></svg></summary>
+          <div>
+            <a href="{{ '/docs/how-to-use/' | relative_url }}">Application guide</a>
+            <a href="{{ '/docs/search-guide/' | relative_url }}">Search tips</a>
+            <a href="{{ '/docs/quick-reference/' | relative_url }}">Compare awards</a>
+            <a href="{{ '/docs/resources/' | relative_url }}">Tools &amp; newsletters</a>
+            <a href="{{ '/docs/FAQ/' | relative_url }}">Common questions</a>
+            <a href="{{ '/docs/' | relative_url }}">All pages</a>
+          </div>
+        </details>
+      </nav>
+      <a id="saved" href="{{ '/docs/search/?saved=1' | relative_url }}"><svg aria-hidden="true"><use href="#save"/></svg>Saved<span id="saved-count"></span></a>
+      <a class="contribute" href="{{ repo }}/issues/new?template=suggest-grant.yml"><svg aria-hidden="true"><use href="#plus"/></svg>Suggest a grant</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    {% if page.directory %}
+      {% include directory.html %}
+    {% else %}
+      <article class="wrap prose {% if page.wide %}wide{% endif %}">
+        <a class="back" href="{{ '/' | relative_url }}">Directory</a> <span aria-hidden="true">/</span> {{ page.title | escape }}
+        <h1>{{ page.title | escape }}</h1>
+        {{ content }}
+      </article>
+    {% endif %}
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Awesome Grants · Community-maintained <a href="{{ repo }}/blob/main/LICENSE">CC0</a> directory.<br>Confirm eligibility and dates with the funder before applying.</p>
+      <div><a href="{{ '/assets/data/grants.json' | relative_url }}">Download JSON</a>
+      <a href="{{ repo }}">GitHub</a>
+      <a href="{{ repo }}/issues/new/choose">Report a correction</a>
+      <a href="#main">Back to top ↑</a></div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,47 +1,38 @@
 {
-  "scraped_at": "2026-12-10T07:50:18.547767+00:00",
-  "total_grants": 71,
-  "successful_sources": 3,
+  "scraped_at": "2026-12-12T03:22:42+00:00",
+  "total_grants": 91,
+  "successful_sources": 6,
   "failed_sources": 0,
+  "empty_sources": 0,
   "sources": {
-    "NSF RSS Feed": {
-      "status": "success",
-      "count": 20,
-      "error": null
-    },
     "Grants.gov API": {
       "status": "success",
       "count": 50,
       "error": null
     },
-    "NIH": {
-      "status": "empty",
-      "count": 0,
+    "NSF RSS Feed": {
+      "status": "success",
+      "count": 16,
       "error": null
     },
-    "Sloan Foundation": {
-      "status": "empty",
-      "count": 0,
+    "UKRI": {
+      "status": "success",
+      "count": 10,
       "error": null
     },
-    "Mozilla Foundation": {
-      "status": "empty",
-      "count": 0,
+    "Wellcome": {
+      "status": "success",
+      "count": 3,
       "error": null
     },
     "NLnet": {
-      "status": "empty",
-      "count": 0,
-      "error": null
-    },
-    "Prototype Fund": {
       "status": "success",
       "count": 1,
       "error": null
     },
-    "Wellcome Trust": {
-      "status": "empty",
-      "count": 0,
+    "FAPESP": {
+      "status": "success",
+      "count": 11,
       "error": null
     }
   }

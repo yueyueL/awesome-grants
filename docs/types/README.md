@@ -1,70 +1,18 @@
 ---
-layout: default
-title: Grants by Type
-nav_order: 7
-has_children: true
-permalink: /docs/types
+title: Browse by opportunity type
+permalink: /docs/types/
 ---
 
-# Grants by Type
+Choose a programme type, then use Support to distinguish money, service credits, in-kind benefits and investment. Some awards combine several kinds of support.
 
-Browse grants by funding mechanism and grant type.
+## Explore opportunities
 
----
-
-## 📋 Browse by Grant Type
-
-| Type | Description |
-|------|-------------|
-| **[Fellowships](./fellowships/README.md)** | Individual awards providing salary and research support |
-| **[Industry PhD Fellowships](./industry-phd-fellowships/README.md)** | Industry-sponsored PhD fellowships across tech, finance, pharma, energy, defense |
-| **[Research Project Grants](./research-project-grants/README.md)** | Funding for specific research projects and teams |
-| **[OSS Grants](./oss-grants/README.md)** | Support for open source software development |
-| **[Microgrants](./microgrants/README.md)** | Smaller awards (<$50,000) for early-stage projects |
-| **[Travel & Conference Grants](./travel-conference-grants/README.md)** | Support for attending conferences and research visits |
-
----
-
-## Quick Comparison
-
-### Fellowships
-Individual researcher support with salary + research budget. Best for:
-- Graduate students (NSF GRFP, NIH F31)
-- Postdocs (Marie Curie, EMBO, K99/R00)
-- Faculty (Royal Society, UKRI Future Leaders)
-
-### Industry PhD Fellowships
-Company-sponsored PhD support with funding, mentorship, and career opportunities. Best for:
-- Tech/AI (Intel, Two Sigma, Google, Meta, NVIDIA, ByteDance)
-- Finance (Jane Street, Citadel, Jump Trading, BlackRock)
-- Semiconductors (SRC, TI)
-- Pharma/Biotech (Biogen, GSK, AstraZeneca, J&J)
-- Defense/Aerospace (NDSEG, SMART, Northrop Grumman, BMW)
-- Energy (Schlumberger, Chevron, ExxonMobil)
-
-### Research Project Grants
-Team-based funding for specific projects. Best for:
-- Early career faculty (NSF CAREER, ERC Starting)
-- Established PIs (NIH R01, ARC Discovery)
-- Large collaborations (Horizon Europe)
-
-### OSS Grants
-Open source software development funding. Best for:
-- Infrastructure projects (Sovereign Tech Fund)
-- Development (NLnet, FLOSS/fund, Prototype Fund)
-- Community building (GitHub Sponsors, NumFOCUS)
-
-### Microgrants
-Quick, small funding for experiments and pilots. Best for:
-- Testing ideas (Emergent Ventures, AI Grant)
-- Side projects (Awesome Foundation)
-- Quantum tech projects (Unitary Foundation)
-
-### Travel Grants & Conference Grants
-Programs supporting conference attendance and research visits, typically $500-$3,000 per award. Ideal for students and early-career researchers who need to present work, network, or collaborate abroad without a full grant of their own.
-
-[View all travel grants →](./travel-conference-grants/README.md)
-
----
-
-[← Back to Wiki Home](../Home.md)
+- [Fellowships and scholarships]({{ '/docs/types/fellowships/' | relative_url }})
+- [Industry PhD fellowships]({{ '/docs/types/industry-phd-fellowships/' | relative_url }})
+- [Small grants and seed funding]({{ '/docs/types/microgrants/' | relative_url }})
+- [Open-source funding]({{ '/docs/types/oss-grants/' | relative_url }})
+- [Research project grants]({{ '/docs/types/research-project-grants/' | relative_url }})
+- [Travel and conference grants]({{ '/docs/types/travel-conference-grants/' | relative_url }})
+- [Cloud, GPU and API access]({{ '/docs/types/compute/' | relative_url }})
+- [Startup programmes]({{ '/docs/types/startup/' | relative_url }})
+- [Prizes and awards]({{ '/docs/types/awards/' | relative_url }})

@@ -1,0 +1,55 @@
+<section class="intro{% if page.home %} home{% endif %}">
+  <div class="wrap">
+    {% if page.home %}
+      <h1>Find funding <span>for <em>your work.</em></span></h1>
+      <p>Explore research grants, fellowships and compute credits from around the world.</p>
+    {% else %}
+      <h1>{{ page.title | escape }}</h1>
+      {{ content }}
+    {% endif %}
+    <form id="search-form" role="search">
+      <svg aria-hidden="true"><use href="#search"/></svg>
+      <input id="query" name="q" type="search" aria-label="Search opportunities" placeholder="Keyword or funder…">
+      <button class="solid">Search</button>
+    </form>
+    {% if page.home %}
+    <div class="examples"><span>Popular</span>
+      <a href="?type=Fellowships#directory">Fellowships</a>
+      <a href="?type=OSS%20Grants#directory">Open source</a>
+      <a href="?support=Credits#directory">Compute credits</a>
+      <a href="?type=Travel%20%26%20Conference%20Grants#directory">Travel</a>
+    </div>
+    {% endif %}
+  </div>
+</section>
+<section id="directory" class="wrap directory" data-base="{{ site.baseurl | escape }}" data-defaults="{{ page.filters | escape }}" aria-label="Opportunity directory">
+  <details id="filters" open>
+    <summary><svg aria-hidden="true"><use href="#adjust"/></svg>Filters <span id="filter-count"></span><svg aria-hidden="true"><use href="#down"/></svg></summary>
+    <button type="button" class="reset">Reset all</button>
+    <div id="options"></div>
+  </details>
+  <div class="results">
+    <div class="toolbar">
+      <h2 id="total" aria-live="polite">Loading opportunities…</h2>
+      <label class="sort"><svg aria-hidden="true"><use href="#sort-icon"/></svg><span>Sort by</span>
+        <select id="sort" aria-label="Sort by">
+          <option value="">Recommended</option>
+          <option value="deadline">Deadline</option>
+          <option value="name">Name A–Z</option>
+          <option value="funder">Funder A–Z</option>
+          <option value="verified">Last verified</option>
+        </select>
+        <svg aria-hidden="true"><use href="#down"/></svg>
+      </label>
+    </div>
+    <div id="chips"></div>
+    <p id="notice" role="status"></p>
+    <noscript>Search needs JavaScript. <a href="{{ '/docs/by-organization/' | relative_url }}">Browse the complete funder index</a>.</noscript>
+    <div id="list"></div>
+    <button id="more" class="solid" hidden>Show more</button>
+  </div>
+</section>
+<dialog id="detail" aria-labelledby="detail-title">
+  <form method="dialog"><button aria-label="Close details" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></form>
+  <div id="record"></div>
+</dialog>

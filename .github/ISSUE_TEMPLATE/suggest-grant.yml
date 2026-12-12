@@ -32,6 +32,22 @@ body:
       placeholder: https://...
     validations:
       required: true
+  - type: dropdown
+    id: support
+    attributes:
+      label: Support offered
+      multiple: true
+      options:
+        - Cash
+        - Credits
+        - In-kind
+        - Investment
+        - Cryptocurrency
+  - type: textarea
+    id: application
+    attributes:
+      label: Application route
+      description: How do applicants submit? Include any nomination, host or referral requirement.
   - type: input
     id: amount
     attributes:
@@ -45,7 +61,7 @@ body:
     attributes:
       label: Deadline
       description: Application deadline, e.g. a specific date, "October (annually)", or "Rolling".
-      placeholder: e.g. October (annually)
+      placeholder: Include the year and time zone if known
     validations:
       required: false
   - type: textarea
@@ -80,6 +96,12 @@ body:
         - EU
         - UK
         - Asia-Pacific
+        - Africa
+        - Australia
+        - Canada
+        - Europe
+        - Latin America & Caribbean
+        - Middle East
         - Global
         - Other
     validations:

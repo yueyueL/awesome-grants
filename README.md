@@ -1,949 +1,309 @@
-# Awesome Grants [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Grants
 
-> A curated list of funding opportunities for researchers, open-source maintainers, and builders.
+[**Explore the funding directory**](https://yueyuel.github.io/awesome-grants/) · [Deadlines](docs/reference/deadline-calendar.md) · [Funders A–Z](docs/organizations/README.md) · [Download JSON](data/grants.json) · [Suggest a grant](https://github.com/yueyueL/awesome-grants/issues/new/choose)
 
-This comprehensive list helps you discover grants, fellowships, awards, and computational resources for your research, open source projects, or indie ventures. If you’re keen to add information from your own background or region, you’re more than welcome. Please contribute!
+Find support for a research project, a degree, a conference trip or an open-source project. Use the [search page](https://yueyuel.github.io/awesome-grants/docs/search) to combine filters, save a shortlist in your browser and read application requirements. The full curated list is also below.
 
-## Contents
+## Where to start
 
-- [Quick Start](#quick-start)
-- [By Audience](#by-audience)
-- [Diversity & Inclusion](#diversity--inclusion)
-- [By Region](#by-region)
-- [By Type](#by-type)
-- [By Domain](#by-domain)
-- [Complete Grants Directory](#-complete-grants-directory)
-- [Grant Writing Resources](#-grant-writing-resources)
-- [Compute & Cloud Resources](#compute--cloud-resources)
-- [AI & ML Funding](#ai--ml-funding)
-- [Resources](#resources)
-- [Contributing](#contributing)
-- [Disclaimer](#disclaimer)
+| If you need… | Start here |
+| --- | --- |
+| A fellowship or a first independent grant | [Students](https://yueyuel.github.io/awesome-grants/docs/audience/students) · [Early career](https://yueyuel.github.io/awesome-grants/docs/audience/postdocs) · [Faculty](https://yueyuel.github.io/awesome-grants/docs/audience/faculty) |
+| A specific host or country | [Regions](https://yueyuel.github.io/awesome-grants/docs/regions) · [International applicants](docs/diversity-inclusion/international/README.md) |
+| Conference or exchange funding | [Travel awards](https://yueyuel.github.io/awesome-grants/docs/types/travel-conference-grants) · [Access and inclusion](docs/diversity-inclusion/README.md) |
+| Project maintenance or seed money | [Open source](https://yueyuel.github.io/awesome-grants/docs/types/oss-grants) · [Small grants](https://yueyuel.github.io/awesome-grants/docs/types/microgrants) |
+| GPU time, cloud or API access | [AI and compute](https://yueyuel.github.io/awesome-grants/docs/ai) · [Credits](https://yueyuel.github.io/awesome-grants/docs/search?support=Credits) |
+| Newly collected notices | [Funding feeds](docs/reference/live-dashboard.md) · [Refresh report](data/last_run_report.json) |
 
-## Quick Start
+A region may indicate the host, project location or applicant pool. **Global** means the programme crosses borders. Check nationality, career stage and host requirements on the linked sponsor page, including any earlier campus deadline.
 
-**🏠 [Start at the Wiki Home](https://yueyuel.github.io/awesome-grants/)** - User-friendly guide with everything you need
+**Cash** includes stipends, reimbursements and money administered by an institution. **Credits** pay for specified services. **In-kind** support includes equipment, fee waivers and allocated computing time. Investment can involve equity. A ceiling, a programme budget and the amount awarded to one applicant can differ.
 
-### 📖 Complete Wiki Navigation
+## Grant writing resources
 
-| Page | Description | Link |
-|------|-------------|------|
-| **🔎 Search** | Filter every curated grant by keyword, career stage, region, and type | [View](https://yueyuel.github.io/awesome-grants/docs/search) |
-| **👥 By Audience** | Browse by career stage (students, postdocs, faculty, OSS, indie) | [View](https://yueyuel.github.io/awesome-grants/docs/audience) |
-| **🌍 By Region** | Browse by location (US, EU, UK, Asia-Pacific, Global) | [View](https://yueyuel.github.io/awesome-grants/docs/regions) |
-| **🌈 Diversity & Inclusion** | Grants for women, LGBTQ+, disability, first-gen scholars | [View](https://yueyuel.github.io/awesome-grants/docs/diversity-inclusion) |
-| **📋 By Type** | Browse by grant type (fellowships, research, microgrants, travel) | [View](https://yueyuel.github.io/awesome-grants/docs/types) |
-| **🔬 By Domain** | Browse by research area (CS, life sciences, engineering, etc.) | [View](https://yueyuel.github.io/awesome-grants/docs/domains) |
-| **🏢 By Organization** | Browse by funding agency (NSF, NIH, foundations, etc.) | [View](https://yueyuel.github.io/awesome-grants/docs/by-organization) |
-| **🤖 AI & ML Funding** | AI research awards, API credits, and cloud compute programs | [View](https://yueyuel.github.io/awesome-grants/docs/ai) |
-| **📚 Grant Resources** | Tools, guides, communities, and learning resources | [View](https://yueyuel.github.io/awesome-grants/docs/reference) |
-| **⚡ Quick Reference** | Compare popular grants side-by-side | [View](./docs/reference/quick-reference.md) |
-| **🔍 Search Guide** | Tips for finding the perfect grant | [View](./docs/reference/search-guide.md) |
-| **❓ FAQ** | Frequently asked questions | [View](./docs/reference/FAQ.md) |
-| **📖 How to Use** | Complete guide to using this resource | [View](./docs/reference/how-to-use.md) |
-
----
-
-## By Audience
-
-### Students / PhD
-
-**Graduate Fellowships**
-- [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/initiatives/grfp) - $37,000/year stipend + $16,000 cost of education allowance (US)
-- [NIH F31 Predoctoral Fellowship](https://grants.nih.gov/funding/activity-codes/F31) - NRSA predoctoral stipend + tuition and fees allowance; due April 8, August 8 and December 8 (US)
-- [Canada Graduate Research Scholarship – Doctoral (CGRS D)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program) - CAD $40,000/year for 3 years (Canada; replaced Vanier)
-
-**Industry PhD Fellowships** [📚 See full list →](./docs/types/industry-phd-fellowships/README.md)
-
-*Technology & AI Companies*
-- [Google PhD Fellowship](https://research.google/programs-and-events/phd-fellowship/) - $85,000/year for up to 2 years in the US and Canada; amounts differ by region (university nomination only)
-- [ByteDance Scholarship](https://scholarship.bytedance.com/) - RMB 100,000 (~$13,800) + mentorship (Greater China & Singapore)
-- [Cohere Research Scholars](https://cohere.com/research/scholars) - 8 months full-time, industry salary (Remote-first, global)
-- [NVIDIA Graduate Fellowship](https://research.nvidia.com/graduate-fellowships) - Up to $60,000 per award plus a required summer internship (Global)
-
-*Quantitative Finance & Trading*
-- [Two Sigma PhD Fellowship](https://www.twosigma.com/graduate-students/phd-fellowships/) - Up to $75,000/year for 2 years plus a $10,000 award (U.S., direct application)
-- [Jane Street Graduate Research Fellowship](https://www.janestreet.com/join-jane-street/programs-and-events/graduate-research-fellowship/) - Full tuition + $45,000 stipend (US/Canada/UK/EU/AU/NZ)
-- [Citadel GQS PhD Fellowship](https://www.citadel.com/careers/students/gqs-phd-fellowship/) - Up to $100,000 (U.S. only, 3 tracks)
-- [Jump Trading PhD Fellowship](https://www.jumptrading.com/fellowship-program) - Full tuition + ~$50,000 stipend (U.S., 6 tracks)
-- [BlackRock Applied Research Award](https://www.blackrock.com/corporate/applied-research-award) - $7,500 winner (PhD candidates on job market)
-- [DRW Graduate Fellowship](https://epic.uchicago.edu/drw-fellows/) - 10-week summer stipend (UChicago, energy/economics)
-
-*Semiconductors*
-- [Semiconductor Research Corporation (SRC)](https://www.src.org/student-center/fellowship/) - Full tuition + stipend + $2,000 advisor gift (U.S., ~35/year)
-- [Texas Instruments Fellowship](https://txace.utdallas.edu/) - ~$70,000/year for 4 years (UT Dallas only)
-
-*Pharmaceuticals & Biotech*
-- [Biogen Worldwide Medical Fellowship](https://www.biogen.com/careers/students-and-graduates/phd-fellowship.html) - 2-year salary (U.S., postdoc-level)
-- [GSK Graduate Fellowship](https://science.psu.edu/future-students/graduate-students/gsk-graduate-fellowship) - $31,000 + tuition (Penn State)
-- [Oxford-GSK Doctoral Training](https://www.ox.ac.uk/admissions/graduate/courses/dphil-biomedical-and-clinical-sciences) - Full PhD funding (Oxford, MD required)
-- [AstraZeneca-Cambridge PhD Studentships](https://www.ats.cam.ac.uk/az-funded-non-clinical-phd-studentship) - Academic fees (Cambridge, 4 years)
-- [J&J Innovative Medicine PhD](https://innovativemedicine.jnj.com/belgium/careers/phd-and-postdoc-students) - Varies (Belgium, Flemish universities)
-- [GSK-Northeastern Collaborative PhD](https://phd.northeastern.edu/gsk-northeastern-phd/) - 3-5 years (GSK employees only)
-
-*Defense & Aerospace*
-- [NDSEG Fellowship](https://ndseg.sysplus.com/) - Full tuition + $43,200/year + $5,000 travel (U.S. citizens, 100-150/year, 10% acceptance)
-- [SMART Scholarship](https://www.smartscholarship.org/) - Full tuition + $30-46K/year + internships (U.S., **requires DoD service commitment**)
-- [Northrop Grumman Fellowship](https://eng.umd.edu/) - Tuition + stipend + internships (U Maryland, U.S. citizenship)
-- [BMW ProMotion PhD](https://www.bmwgroup.jobs/phd) - 36-month stipend (Germany & U.S., rolling)
-- [Mercedes-Benz Doctorate Partnership](https://group.mercedes-benz.com/careers/graduates/promotion/) - 2-3 year salary (Germany, rolling)
-
-*Energy Companies*
-- [Schlumberger Faculty for the Future](https://www.facultyforthefuture.net/) - Full PhD funding (Women from 95 developing countries, **must return home**)
-- [Chevron Energy Graduate Fellows](https://www.uh.edu/energy/opportunities/graduate-energy-fellow.php) - $12,000/year (U Houston, 8 awards)
-- [Ken Kennedy Institute Fellowships](https://kenkennedy.rice.edu/fellowship-program) - $5-12K/year (Rice, Shell/BP/Exxon/SLB sponsors)
-- [Chevron Fellows (Texas A&M)](https://energy.tamu.edu/research/fellowships/chevron-energy-graduate-fellows/) - Varies (Texas A&M, 10 fellows)
-
-*Telecommunications*
-- [AT&T Labs Fellowship (ALFP)](https://www.uml.edu/research/cact/activities-news/atandt-labs-fellowship-update.aspx) - ~$72,900 over 3 years (Women & URM only, 5/year, 12% acceptance)
-- [Ericsson Research Foundation](https://www.ericsson.com/en/about-us/ericsson-research-foundation) - Up to SEK 200K (~$19K) (Swedish universities)
-
-*Materials Science & Chemicals*
-- [3M Fellowship Programs](https://grad.umn.edu/3m-science-technology-graduate-fellowship) - $8-25K/year (UMN, UIUC, Georgia Tech)
-- [Dow Sustainability Fellows](https://seas.umich.edu/dow-sustainability-fellows) - Project funding (U Michigan, 10 students)
-- [DuPont Science & Engineering Fellowship](https://www.chem.pitt.edu/graduate/graduate-fellowships) - $5,000 total (UIUC, Pitt, others)
-
-*Consulting*
-- [Deloitte Foundation Doctoral Fellowship](https://www2.deloitte.com/us/en/pages/about-deloitte/articles/deloitte-foundation-doctoral-fellowship.html) - $25,000 (Accounting PhDs, 10/year nationally)
-
-*Cross-Industry Consortiums*
-- [GEM Fellowship](https://www.gemfellowship.org/gem-fellowship-program/) - $16K/year + full tuition for up to 5 years (Underrepresented minorities, engineering/science)
-- [Hertz Foundation Fellowship](https://hertzfoundation.org/) - Up to $250,000 over 5 years (U.S. citizens/PRs, 1.5% acceptance rate)
-
-**Summer Programs & Internships**
-- [Google Summer of Code](https://summerofcode.withgoogle.com/) - $750-$6,600 stipend for OSS contributions (depends on project size and country)
-- [Outreachy](https://www.outreachy.org/) - $7,000 stipend for underrepresented groups in tech
-
-**Travel Grants**
-- [Microsoft Research India Travel Grants](https://cmtint.research.microsoft.com/User/Login?ReturnUrl=/TravelGrants/) - Varies (Indian students, top-tier CS conferences)
-- [Google Conference and Travel Scholarships](https://buildyourfuture.withgoogle.com/scholarships/google-travel-scholarships/) - Varies by call (Students in India, Africa, APAC regions)
-- [ACM India-IARCS Travel Grants](https://www.iarcs.org.in/activities/grants.php) - ₹60,000-₹1,00,000 INR (Students/faculty at Indian institutions)
-- [ANRF International Travel Support (ITS)](https://anrfonline.in/ANRF/its) - Economy airfare, airport tax and visa fees (researchers in India, science & engineering)
-- [CSIR Travel Grant](https://csirhrdg.res.in/Home/Index/1/Default/2677/69) - Up to the full actual airfare (young researchers in India)
-- [UGC Travel Grant Scheme](https://www.indiascienceandtechnology.gov.in/funding-opportunities/grants-for-conference-seminars/ugc-travel-grant-scheme) - ₹1,00,000 INR (Faculty/researchers at Indian universities)
-- [AICTE-INAE Travel Grant Scheme](https://www.inae.in/aicte-inae-travel-grant-scheme/) - ₹50,000 INR (Faculty/students at AICTE-approved institutions in India)
-- [Sir Ratan Tata Trust International Travel Grants](https://indiabioscience.org/grants/travel-grant-ratan-tata-trust-and-navajbai-ratan-tata-trust) - Varies (Indian researchers, various fields)
-- [Inlaks Research and Travel Grant](https://inlaksfoundation.org/opportunities/grants/inlaks-research-and-travel-grant/) - Travel up to $1,000 + up to $2,000/month for up to 3 months (PhD students at Indian universities, Humanities & Social Sciences)
-- [NBHM Travel Grant](https://nbhm.dae.gov.in/travel.html) - Partial/Full travel support (Mathematicians in India)
-- [IEEE WIE Travel Grants](https://wie.ieee.org/grants-scholarships/travel-grants/) - Varies (IEEE WIE members with 2+ years of membership, IEEE conferences)
-
-**Alternative Paths**
-- [Thiel Fellowship](https://thielfellowship.org/) - $250,000 over 2 years to pursue ideas outside traditional education
-- [1517 Fund Medici Project](https://www.1517fund.com/medici) - Grants of at least $1,000 for young makers in high school or college (North America)
-
-[📚 See all grants for Students/PhD →](./docs/audience/students/README.md)
-
----
-
-### Postdocs / ECRs
-
-**Postdoctoral Fellowships**
-- [Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) - €6,350/month living allowance (adjusted by country) + €710/month mobility allowance (EU/Global)
-- [NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/postdocs) - Varies by program, e.g. $110,000/year total for Postdoctoral Research Fellowships in Biology (US)
-- [EMBO Postdoctoral Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/) - Salary or stipend + allowances for up to 2 years (EU/Global, life sciences)
-- [Schmidt Science Fellows](https://schmidtsciencefellows.org/) - Funded 12-24 month research placement; candidates are nominated by their PhD institution (Global, interdisciplinary STEM)
-- [Canada Postdoctoral Research Award (CPRA)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program) - CAD $70,000/year for 2 years (Canada, replaces Banting)
-
-**Transition to Independence**
-- [NIH K99/R00 Pathway to Independence](https://www.niddk.nih.gov/research-funding/process/apply/funding-mechanisms/k-awards/k99-r00) - K99 phase capped by each NIH institute (e.g., $90,000/year at NIDDK); R00 phase up to $249,000/year (US)
-- [UKRI Future Leaders Fellowships](https://www.ukri.org/apply-for-funding/our-fellowship-opportunities/future-leaders-fellowships/) - Four years of funding (80% FEC, no fixed maximum), with an option to apply for up to three more years (UK)
-- [Royal Society University Research Fellowships](https://royalsociety.org/grants/university-research/) - Up to £1,907,400 over 8 years (UK, 3-8 years post-PhD)
-- [ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant) - €1.5 million over 5 years (EU, up to 10 years post-PhD)
-
-**Regional Programs**
-- [NASA Postdoctoral Program](https://npp.orau.org/) - Stipends from $70,000/year at NASA centers; not accepting applications at the moment (US)
-- [Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship) - €3,000/month (postdocs) or €3,600/month (experienced researchers) (Germany)
-- [JSPS Postdoctoral Fellowship](https://www.jsps.go.jp/english/e-fellow/) - ¥362,000/month + research allowance (Japan)
-- [ARC DECRA](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra) - Salary + up to A$50,000/year project costs for 3 years (Australia; being replaced by Initiate Fellowships in 2027)
-- [Leverhulme Early Career Fellowships](https://www.leverhulme.ac.uk/early-career-fellowships) - Up to £56,000 salary in year 1, then 50% match funding in years 2-3 (UK)
-- [Wellcome Career Development Awards](https://wellcome.org/research-funding/schemes/wellcome-career-development-awards) - Salary + research costs, usually for 8 years (UK, biomedical)
-
-[📚 See all grants for Postdocs/ECRs →](./docs/audience/postdocs/README.md)
-
----
-
-### Faculty / PI
-
-**Early Career Awards**
-- [NSF CAREER Award](https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program) - At least $400,000 over 5 years ($500,000 for BIO, ENG and OPP) (US)
-- [ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant) - €1.5 million over 5 years (EU, up to 10 years post-PhD)
-- [DOE Early Career Research Program](https://science.osti.gov/early-career) - About $875,000 over 5 years for university researchers (US, energy research)
-- [DARPA Young Faculty Award](https://www.darpa.mil/work-with-us/communities/academia/young-faculty-award) - $500,000 over 2 years (US)
-
-**Mid-Career Programs**
-- [ERC Consolidator Grant](https://erc.europa.eu/apply-grant/consolidator-grant) - €2 million over 5 years (EU, 5-15 years post-PhD)
-- [ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes) - Salary + up to A$60,000/year project funding for 4 years (Australia)
-
-**Senior & Prestigious Awards**
-- [ERC Advanced Grant](https://erc.europa.eu/apply-grant/advanced-grant) - €2.5 million over 5 years (EU)
-- [HHMI Investigators](https://www.hhmi.org/programs/investigators) - Up to $10 million over the first 7-year term (US, open competition for lab heads)
-- [Sloan Research Fellowships](https://sloan.org/fellowships) - $75,000 over 2 years (faculty in the US and Canada, early career)
-- [Packard Fellowships](https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/) - $875,000 over 5 years ($1.017M from the 2027 class) (US, nomination-based)
-- [MacArthur Fellows](https://www.macfound.org/programs/awards/fellows/) - $800,000 over 5 years unrestricted (US, nomination-only - individuals cannot apply directly)
-- [Simons Investigators](https://www.simonsfoundation.org/funding-opportunities/) - Variable, substantial multi-year support (Math, Physics, CS, Astrophysics)
-- [Pew Biomedical Scholars](https://www.pew.org/en/projects/pew-biomedical-scholars) - $300,000 over 4 years (US, biomedical, nomination-based)
-- [Kavli Foundation Programs](https://www.kavlifoundation.org/) - Variable, major institute funding (Astrophysics, Nanoscience, Neuroscience, Theoretical Physics)
-
-**Research Project Grants**
-- [NIH R01](https://grants.nih.gov/funding/activity-codes/R01) - Average ~$460,000/year (US, health-related research)
-- [ARC Discovery Projects](https://www.arc.gov.au/funding-research/discovery-linkage/discovery-program/discovery-projects) - $30,000-$500,000/year for up to 5 years (Australia)
-- [Horizon Europe Research & Innovation](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en) - €3-10 million typical (EU, collaborative projects)
-
-[📚 See all grants for Faculty/PI →](./docs/audience/faculty/README.md)
-
----
-
-### OSS Maintainers
-
-**Infrastructure & Security**
-- [Sovereign Tech Fund](https://www.sovereign.tech/programs/fund) - Commissions work costing more than €50,000 on critical open source infrastructure (Global)
-- [Alpha-Omega (OpenSSF)](https://alpha-omega.dev/grants/how-to-apply/) - Grants for security work on critical open source software; quarterly intake (Global)
-- [GitHub Secure Open Source Fund](https://github.com/open-source/github-secure-open-source-fund) - $10,000 per project, paid to maintainers invited into its security program; rolling applications (Global)
-- [NSF PESOSE](https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506) - Up to $300,000 (Track 1) or $1.5M (Tracks 2-3) to build secure, sustainable open source ecosystems (US organizations)
-
-**Development Grants**
-- [NLnet Foundation](https://nlnet.nl/propose/) - €5,000-€50,000 for a first grant; recurring open calls (Global)
-- [FLOSS/fund](https://floss.fund/) - $10,000-$100,000 a year for widely used free and open source projects (Global)
-- [Prototype Fund](https://prototypefund.de/en/) - Up to €47,500 per person (€95,000 per team) over 6 months (Germany, public interest tech)
-- [Mozilla Foundation Grants](https://www.mozillafoundation.org/en/what-we-do/grantmaking/) - Grants and fellowships; amounts vary by program (Global)
-- [Open Technology Fund](https://www.opentech.fund/) - $10,000-$900,000 for internet freedom tools (Global)
-
-**Community & Ecosystem**
-- [GitHub Sponsors](https://github.com/sponsors) - Community-funded support (Global)
-- [Sequoia Capital OSS Fellowship](https://www.sequoiacap.com/oss/) - Equity-free support covering living expenses for 6-12 months (Global)
-- [NumFOCUS Small Development Grants](https://numfocus.org/programs/small-development-grants) - Up to $10,000 for NumFOCUS-sponsored and affiliated projects (Global)
-- [Python Software Foundation Grants](https://www.python.org/psf/grants/) - Up to $2,000 for Python conferences or $1,500 for workshops; two rounds a year (Global)
-- [R Consortium ISC Grants](https://r-consortium.org/all-projects/callforproposals.html) - Funds projects that strengthen the R ecosystem; periodic calls (Global)
-- [OpenSats](https://opensats.org/apply) - Grants for Bitcoin, Nostr and related open source work; closed in March, June, September and December (Global)
-
-[📚 See all grants for OSS Maintainers →](./docs/audience/oss/README.md)
-
----
-
-### Indie Builders / Microgrants
-
-**Microgrants**
-- [Emergent Ventures](https://www.mercatus.org/emergent-ventures) - Project-specific grants for ambitious ideas (Global, rolling)
-- [Awesome Foundation](https://www.awesomefoundation.org/) - $1,000 monthly microgrants (Global, by chapter)
-- [AI Grant](https://aigrant.org/) - $5,000-$50,000 grants for open source AI projects (Global)
-- [Unitary Foundation](https://unitary.foundation/) - $4,000 microgrants for quantum technology projects (Global)
-- [OpenAI Researcher Access Program](https://openai.com/form/researcher-access-program/) - Up to $1,000 API credits (Quarterly reviews)
-- [Transformative AI Fund (EA Funds)](https://funds.effectivealtruism.org/funds/transformative-ai) - Typically $10K-$150K for work on reducing catastrophic risks from advanced AI (always open)
-
-**Fellowships**
-- [O'Shaughnessy Fellowships](https://www.osvfellowship.com/) - Up to $100,000 equity-free for a one-year fellowship (Global)
-- [1517 Fund - Medici Project](https://www.1517fund.com/medici) - Minimum $1,000 grant for young makers in high school or college (North America)
-- [Anthropic Fellows Program](https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/) - $4,615/week stipend (US rate) + ~$15,000/month compute (4-month AI safety program)
-
-**Domain-Specific**
-- [FUTO Grants](https://futo.tech/grants) - $1,000-$5,000 microgrants, plus larger grants for established open source projects (Global)
-
-[📚 See all grants for Indie Builders →](./docs/audience/indie/README.md)
-
----
-
-## Diversity & Inclusion
-
-Support for underrepresented researchers across all career stages - from high school through faculty.
-
-### Women in STEM & Academia
-
-**Major Programs**
-- [AAUW American Dissertation Fellowship](https://www.aauw.org/resources/programs/fellowships-grants/) - $20,000 (final year dissertation)
-- [L'Oréal USA For Women in Science Fellowship](https://www.loreal.com/en/usa/pages/groupe/fwis/) - $75,000 (postdoctoral scientists)
-- [SWE Scholarships](https://swe.org/scholarships/) - $1,000-$15,000 (300+ awards annually)
-- [Schlumberger Faculty for the Future](https://www.fftf.slb.com/) - Full funding (770+ women from 84 countries)
-
-[📚 See all grants for Women in STEM →](./docs/diversity-inclusion/women-in-stem/README.md)
-
-### LGBTQ+ Researchers
-
-**Major Programs**
-- [Point Foundation Flagship Scholarship](https://pointfoundation.org/scholarships/flagship) - Multi-year support (largest LGBTQ+ scholarship in US)
-- [oSTEM Scholarships](https://ostem.org/Page/scholarship-program) - $2,500-$5,000 (multiple opportunities)
-- [Out to Innovate Scholarships](https://www.outtoinnovate.org/scholarships) - $2,500 (STEM undergraduates)
-- [Ben Barres Spotlight Awards](https://elifesciences.org/inside-elife/e5271d84/ben-barres-spotlight-awards) - Up to $5,000 (conference/research support)
-
-[📚 See all LGBTQ+ grants →](./docs/diversity-inclusion/lgbtq/README.md)
-
-### Researchers with Disabilities
-
-**Federal Supplements**
-- [NIH Research Supplements to Promote Diversity](https://grants.nih.gov/grants/guide/pa-files/PA-23-189.html) - Variable (accommodations for active NIH grants)
-- [NSF FASED (Facilitation Awards)](https://www.nsf.gov/policies/pappg) - Variable (assistive technology, accommodations)
-
-**Direct Scholarships**
-- [Microsoft Disability Scholarship](https://www.microsoft.com/en-us/diversity/programs/microsoftdisabilityscholarship) - $5,000/year, renewable for up to three years (high school to college)
-- [NFB Scholarship Program](https://nfb.org/scholarships) - $8,000 (30 awards annually for blind students)
-- [Snowdon Masters Scholarships](https://www.snowdontrust.org/financial-awards/scholarships/) - Up to £30,000 (UK master's degrees, global applicants)
-
-[📚 See all disability grants →](./docs/diversity-inclusion/disability/README.md)
-
-### First-Generation & Low-Income Scholars
-
-**High School to College**
-- [The Gates Scholarship](https://www.thegatesscholarship.org/) - Full cost of attendance (300 scholars annually)
-- [Dell Scholars Program](https://www.dellscholars.org/) - $20,000 + laptop + textbook credits (500 scholars/year)
-- [Horatio Alger Scholarships](https://scholars.horatioalger.org/) - $25,000 National / $10,000 State (105 National + state awards)
-
-**College & Graduate School**
-- [McNair Scholars Program](https://www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/ronald-e-mcnair-postbaccalaureate-achievement-program) - Research stipends + GRE prep + grad school support (200+ institutions)
-- [TIAA First-Generation Scholarship](https://scholarshipamerica.org/scholarship/tiaa/) - $5,000-$10,000 (current undergraduates)
-
-[📚 See all first-gen & low-income grants →](./docs/diversity-inclusion/first-gen/README.md)
-
-[🌈 View complete D&I section with all categories →](./docs/diversity-inclusion/README.md)
-
----
-
-## By Region
-
-### Global
-
-**Open to All Nationalities**
-- Marie Skłodowska-Curie Fellowships (EU/Global)
-- Schmidt Science Fellows (12-24 month research placement)
-- GitHub Sponsors (community-funded)
-- NLnet Foundation (€5,000-€50,000)
-- Mozilla Foundation (grants and fellowships)
-- Emergent Ventures (project-specific amounts)
-
-[📚 See all global grants →](./docs/regions/global/README.md)
-
-### United States
-
-**Federal Funding**
-- [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/initiatives/grfp)
-- [NSF CAREER Award](https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program)
-- [NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/postdocs)
-- [NIH F31 Predoctoral Fellowship](https://researchtraining.nih.gov/programs/fellowships/f31)
-- [NIH K99/R00 Pathway to Independence](https://www.niddk.nih.gov/research-funding/process/apply/funding-mechanisms/k-awards/k99-r00)
-- [NIH R01 Research Project Grant](https://grants.nih.gov/grants/funding/r01.htm)
-- [DOE Early Career Research Program](https://science.osti.gov/early-career)
-- [NASA Postdoctoral Program](https://npp.orau.org/)
-- [DARPA Young Faculty Award](https://www.darpa.mil/work-with-us/communities/academia/young-faculty-award)
-- [NEH Fellowships](https://www.neh.gov/grants/research/fellowships)
-
-**Private Foundations**
-- [Sloan Research Fellowships](https://sloan.org/fellowships)
-- [Packard Fellowships](https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/)
-- [Pew Biomedical Scholars](https://www.pew.org/en/projects/pew-biomedical-scholars)
-- [HHMI Investigators](https://www.hhmi.org/programs/investigators)
-- [Simons Foundation Investigator Awards](https://www.simonsfoundation.org/funding-opportunities/)
-
-[📚 See all US grants →](./docs/regions/us/README.md)
-
-### Canada
-
-**Federal Funding**
-- [Canada Graduate Research Scholarship – Doctoral (CGRS D)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program) (CAD $40,000/year for 3 years, replaces Vanier)
-- [Canada Postdoctoral Research Award (CPRA)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program) (CAD $70,000/year for 2 years, replaces Banting)
-- NSERC Discovery Grants (variable, fundamental research)
-- CIHR Project Grants (health research)
-
-### Europe / Horizon
-
-**European Research Council**
-- [ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant) - €1.5M over 5 years
-- [ERC Consolidator Grant](https://erc.europa.eu/apply-grant/consolidator-grant) - €2M over 5 years
-- [ERC Advanced Grant](https://erc.europa.eu/apply-grant/advanced-grant) - €2.5M over 5 years
-
-**EU Programs**
-- [Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) - €6,350/month living allowance + €710/month mobility allowance
-- [Horizon Europe Research & Innovation](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en) - €3-10M typical
-- [EMBO Postdoctoral Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/) - Salary or stipend + allowances for up to 2 years
-
-**Germany**
-- [Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship) - €3,000/month (postdocs) or €3,600/month (experienced researchers)
-- [Prototype Fund](https://prototypefund.de/en/) - Up to €47,500 per person (€95,000 per team) over 6 months
-
-[📚 See all European grants →](./docs/regions/eu/README.md)
-
-### United Kingdom
-
-- [UKRI Future Leaders Fellowships](https://www.ukri.org/apply-for-funding/our-fellowship-opportunities/future-leaders-fellowships/) - Four years of funding, with an option to apply for up to three more
-- [Wellcome Trust Career Development Awards](https://wellcome.org/research-funding/schemes/wellcome-career-development-awards) - Salary + research costs, usually for 8 years
-- [Royal Society University Research Fellowships](https://royalsociety.org/grants/university-research/) - Up to £1,907,400 over 8 years
-- [British Academy Postdoctoral Fellowships](https://www.thebritishacademy.ac.uk/funding/postdoctoral-fellowships/) - 3 years: salary (80% FEC) + up to £10,000 research expenses
-- [Leverhulme Trust Research Fellowships](https://www.leverhulme.ac.uk/research-fellowships) - Up to £70,000 for 3-24 months
-- [EPSRC New Investigator Awards](https://www.ukri.org/opportunity/epsrc-new-investigator-award-applicant-led-mode/) - No upper limit (EPSRC funds 80% FEC)
-
-[📚 See all UK grants →](./docs/regions/uk/README.md)
-
-### Asia-Pacific
-
-**Singapore**
-- [NRF Fellowship](https://www.nrf.gov.sg/grants/nrff/) - Five-year research grant
-
-**Australia**
-- [ARC DECRA](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra) - Salary + up to A$50,000/year project costs for 3 years
-- [ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes) - Salary + up to A$60,000/year project funding for 4 years
-- [ARC Discovery Projects](https://www.arc.gov.au/funding-research/discovery-linkage/discovery-program/discovery-projects) - $30,000-$500,000/year for up to 5 years
-- [NHMRC Investigator Grants](https://www.nhmrc.gov.au/funding/find-funding/investigator-grants) - Variable, 5 years
-
-**Japan**
-- [JSPS Postdoctoral Fellowship](https://www.jsps.go.jp/english/e-fellow/) - ¥362,000/month + research allowance
-
-[📚 See all Asia-Pacific grants →](./docs/regions/asia-pacific/README.md)
-
----
-
-## By Type
-
-### Fellowships
-Individual awards providing salary and research support
-- Graduate/PhD fellowships
-- Postdoctoral fellowships
-- Career development awards
-- Senior fellowships
-
-[📚 View all fellowships →](./docs/types/README.md#fellowships)
-
-### Research Project Grants
-Funding for specific research projects and teams
-- Early career awards (NSF CAREER, ERC Starting)
-- Standard research grants (NIH R01)
-- Large collaborative projects (Horizon Europe)
-
-[📚 View all research grants →](./docs/types/README.md#research-project-grants)
-
-### OSS Grants
-Support for open source software
-- Infrastructure funding (Sovereign Tech Fund)
-- Development grants (NLnet, FLOSS/fund)
-- Security work (Alpha-Omega, GitHub Secure Open Source Fund)
-- Ecosystem support (Python Software Foundation, NumFOCUS)
-
-[📚 View all OSS grants →](./docs/types/README.md#oss-grants)
-
-### Microgrants
-Smaller awards (<$50,000) for early-stage projects
-- Emergent Ventures (project-specific amounts)
-- Awesome Foundation ($1,000)
-- AI Grant ($5,000-$50,000)
-- Unitary Foundation ($4,000)
-
-[📚 View all microgrants →](./docs/types/README.md#microgrants)
-
-### Travel & Conference Grants
-Support for attending conferences and research visits
-- Microsoft Research India Travel Grants
-- Google Conference and Travel Scholarships
-- ACM India-IARCS Travel Grants
-- ANRF International Travel Support (ITS)
-- CSIR Travel Grant
-- UGC Travel Grant Scheme
-- AICTE-INAE Travel Grant Scheme
-- Sir Ratan Tata Trust International Travel Grants
-- Inlaks Research and Travel Grant
-- NBHM Travel Grant
-- IEEE WIE Travel Grants
-
-[📚 View all travel grants →](./docs/types/travel-conference-grants/README.md)
-
----
-
-## By Domain
-
-### Computer Science & AI
-CS, software systems, security, ML/AI
-- Major programs: NSF, ERC, DARPA YFA, Sloan
-- OSS-specific: Sovereign Tech Fund, NLnet, Mozilla
-- AI-specific: AI Grant, Schmidt Sciences
-
-[📚 View all CS & AI grants →](./docs/domains/README.md#computer-science--ai)
-
-### Life Sciences & Biomedicine
-Biology, medicine, neuroscience, health
-- Major programs: NIH (R01, F31, K99/R00), ERC, Wellcome
-- Prestigious: HHMI, Pew Scholars
-- EU: EMBO, Marie Curie, EMBL
-
-[📚 View all life sciences grants →](./docs/domains/README.md#life-sciences--biomedicine)
-
-### Engineering & Physical Sciences
-EE, mechanical, materials, physics, chemistry
-- Major programs: NSF, DOE, ERC
-- Foundations: Sloan, Packard, Simons
-
-[📚 View all engineering grants →](./docs/domains/README.md#engineering--physical-sciences)
-
-### Data & Math
-Statistics, data science, applied math
-- Major programs: NSF, ERC, Simons Foundation
-- Postdocs: Schmidt Sciences, Marie Curie
-
-[📚 View all data & math grants →](./docs/domains/data-math/README.md)
-
-### Open Tech / OSS / Internet
-Open source, web, digital rights, infrastructure
-- Infrastructure: Sovereign Tech Fund, Alpha-Omega
-- Development: NLnet, Prototype Fund, FLOSS/fund
-- Community: GitHub Sponsors, NumFOCUS
-
-[📚 View all open tech grants →](./docs/domains/open-tech-oss/README.md)
-
-### Social Sciences & Policy
-Economics, sociology, political science, law, policy
-- US: NSF, NEH
-- EU: ERC, Marie Curie, Horizon Europe
-- UK: British Academy, Leverhulme
-
-[📚 View all social sciences grants →](./docs/domains/social-sciences/README.md)
-
-### Environment & Earth
-Climate, ecology, earth/planetary science
-- Major programs: NSF, DOE, ERC
-- International: Marie Curie, Schmidt Sciences
-
-[📚 View all environment grants →](./docs/domains/environment-earth/README.md)
-
-### Humanities & Arts
-History, philosophy, languages, arts, digital humanities
-- US: NEH
-- UK: British Academy, Leverhulme
-- EU: ERC, Marie Curie
-
-[📚 View all humanities grants →](./docs/domains/humanities-arts/README.md)
-
----
-
-## 📋 Complete Grants Directory
-
-A hand-picked directory from our curated dataset, organized by funding organization. Each grant links directly to the official application page.
-
-### 🇺🇸 US Federal Agencies
-
-| Grant Name | Amount | Audience |
-|------------|--------|----------|
-| [DARPA Young Faculty Award (YFA)](https://www.darpa.mil/work-with-us/communities/academia/young-faculty-award) | $500,000 over 2 years (Phase I) | Faculty / PI |
-| [DOE Computational Science Graduate Fellowship (DOE CSGF)](https://www.krellinst.org/csgf/) | $45,000/year stipend + full tuition & fees, up to 4 years | Students / PhD |
-| [DOE Early Career Research Program](https://science.osti.gov/early-career) | About $875,000 over 5 years (university researchers) | Faculty / PI |
-| [Fulbright U.S. Student Program](https://us.fulbrightonline.org/fulbright-us-student-program) | Full funding: living + travel stipend, health benefits (varies by country) | Students / PhD |
-| [NASA Postdoctoral Program](https://npp.orau.org/) | Stipends from $70,000/year | Postdocs / ECRs |
-| [NEH Fellowships](https://www.neh.gov/grants/research/fellowships) | $5,000/month for 6-12 months | Faculty / PI, Postdocs / ECRs |
-| [NIH F31 Predoctoral Fellowship](https://researchtraining.nih.gov/programs/fellowships/f31) | $25,000-$27,000 stipend + tuition | Students / PhD |
-| [NIH K99/R00 Pathway to Independence Award](https://www.niddk.nih.gov/research-funding/process/apply/funding-mechanisms/k-awards/k99-r00) | K99 phase capped by each NIH institute (e.g., $90,000/year at NIDDK); R00 phase up to $249,000/year | Postdocs / ECRs |
-| [NIH R01 Research Project Grant](https://grants.nih.gov/grants/funding/r01.htm) | Variable (typically $250,000-$500,000/year) | Faculty / PI, Postdocs / ECRs |
-| [NSF CAREER Award](https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program) | At least $400,000 over 5 years ($500,000 for BIO, ENG and OPP) | Faculty / PI |
-| [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/initiatives/grfp) | $37,000/year stipend + $16,000 cost of education | Students / PhD |
-| [NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/postdocs) | Varies by program (e.g., PRFB: $110,000/year total) | Postdocs / ECRs |
-
-### 🇪🇺 European Programs
-
-| Grant Name | Amount | Audience |
-|------------|--------|----------|
-| [Alexander von Humboldt Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship) | €3,000/month (postdocs) or €3,600/month (experienced researchers) | Postdocs / ECRs, Faculty / PI |
-| [ANR Young Researchers Programme (JCJC)](https://anr.fr/en/call-for-proposals-details/call/programme-jeunes-chercheuses-et-jeunes-chercheurs-jcjc/) | €200K–400K over ~48 months (+€75K ERC prep option) | Postdocs / ECRs, Faculty / PI |
-| [DFG Emmy Noether Programme](https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/emmy-noether) | Own position + funding for an independent junior research group for 6 years (up to 4 years after PhD) | Postdocs / ECRs |
-| [DFG Heisenberg Programme](https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/heisenberg) | Full salary + project costs (or fellowship), up to 5 years | Postdocs / ECRs, Faculty / PI |
-| [EIC Accelerator](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) | Grant up to €2.5M + equity €1–10M (blended finance) | Indie builders / microgrants, Faculty / PI |
-| [EIC Pathfinder](https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en) | Up to €4M per project | Faculty / PI, Postdocs / ECRs |
-| [EMBO Postdoctoral Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/) | Salary or stipend (rate set by host country) + relocation and child allowances, up to 2 years | Postdocs / ECRs |
-| [ERC Advanced Grant](https://erc.europa.eu/apply-grant/advanced-grant) | €2.5 million over 5 years | Faculty / PI |
-| [ERC Consolidator Grant](https://erc.europa.eu/apply-grant/consolidator-grant) | €2 million over 5 years | Faculty / PI |
-| [ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant) | €1.5 million over 5 years | Faculty / PI, Postdocs / ECRs |
-| [European Molecular Biology Laboratory (EMBL) Interdisciplinary Postdocs](https://www.embl.org/about/info/postdoctoral-programme/) | Competitive salary + benefits | Postdocs / ECRs |
-| [Horizon Europe Research and Innovation Actions](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en) | Variable (€3-10 million typical) | Faculty / PI |
-| [Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) | €6,350/month living allowance (adjusted by country) + €710/month mobility allowance | Postdocs / ECRs |
-| [MSCA Doctoral Networks](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks) | Funded PhD positions: €4,250/month living allowance (adjusted by country) + mobility allowance | Students / PhD, Faculty / PI |
-| [NWO Talent Programme (Veni, Vidi, Vici)](https://www.nwo.nl/en/researchprogrammes/nwo-talent-programme) | Veni up to €320K (3 yrs); Vidi up to €850K (5 yrs); Vici up to €1.5M (5 yrs) | Postdocs / ECRs, Faculty / PI |
-| [Prototype Fund (Germany)](https://prototypefund.de/en/) | Up to €47,500 per person (€95,000 per team) | OSS maintainers, Indie builders / microgrants |
-| [SNSF Starting Grants](https://www.snf.ch/en/w728UqT1Yw256Mz2/funding/careers/snsf-starting-grants) | Up to CHF 1M project funds + salary over 5 years | Postdocs / ECRs, Faculty / PI |
-| [Sovereign Tech Fund](https://www.sovereign.tech/programs/fund) | Projects costing more than €50,000 | OSS maintainers |
-| [Wallenberg Academy Fellows](https://kaw.wallenberg.org/en/wallenberg-academy-fellows) | SEK 9M (theoretical) or SEK 10M (experimental) over 5 years; more for researchers recruited from abroad | Postdocs / ECRs, Faculty / PI |
-
-### 🇬🇧 UK Programs
-
-| Grant Name | Amount | Audience |
-|------------|--------|----------|
-| [AHRC Research Grants & Fellowships (UKRI)](https://www.ukri.org/councils/ahrc/guidance-for-applicants/) | £300K–£1.5M FEC (80% funded) | Faculty / PI, Postdocs / ECRs |
-| [British Academy Postdoctoral Fellowships](https://www.thebritishacademy.ac.uk/funding/postdoctoral-fellowships/) | 3 years: 80% of salary costs (FEC) + up to £10,000 research expenses | Postdocs / ECRs |
-| [EPSRC New Investigator Awards](https://www.ukri.org/opportunity/epsrc-new-investigator-award-applicant-led-mode/) | No upper limit (EPSRC funds 80% FEC) | Faculty / PI |
-| [ESRC Postdoctoral Fellowships](https://www.ukri.org/opportunity/esrc-postdoctoral-fellowships/) | Salary + research/training costs; up to 9 months full-time (or 18 months part-time) | Postdocs / ECRs |
-| [Leverhulme Trust Research Fellowships](https://www.leverhulme.ac.uk/research-fellowships) | Up to £70,000 for replacement salary and/or research costs (3-24 months) | Faculty / PI, Postdocs / ECRs |
-| [Royal Society University Research Fellowships](https://royalsociety.org/grants/university-research/) | Up to £1,907,400 over 8 years (salary + research costs) | Postdocs / ECRs |
-| [UKRI Future Leaders Fellowships](https://www.ukri.org/apply-for-funding/our-fellowship-opportunities/future-leaders-fellowships/) | Four years of funding (80% FEC, no fixed maximum), with an option to apply for up to three more years | Postdocs / ECRs, Faculty / PI |
-| [Wellcome Trust Career Development Awards](https://wellcome.org/research-funding/schemes/wellcome-career-development-awards) | Salary + research costs, usually for 8 years (annual costs usually under £250,000, excluding salary) | Postdocs / ECRs |
-
-### 🌏 Asia-Pacific
-
-| Grant Name | Amount | Audience |
-|------------|--------|----------|
-| [ARC DECRA (Australia)](https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra) | Salary + up to A$50,000/year project costs for 3 years | Postdocs / ECRs |
-| [ARC Future Fellowship](https://www.arc.gov.au/funding-research/funding-schemes) | Salary + up to A$60,000/year project funding for 4 years | Faculty / PI |
-| [Hong Kong PhD Fellowship Scheme (HKPFS)](https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/) | HK$344,400/year stipend + HK$14,400/year travel allowance, for up to 3 years | Students / PhD |
-| [JSPS Postdoctoral Fellowship (Japan)](https://www.jsps.go.jp/english/e-fellow/) | ¥362,000/month + research allowance | Postdocs / ECRs |
-| [JST CREST (Strategic Basic Research Programs)](https://www.jst.go.jp/kisoken/crest/en/) | ¥200M–500M over ~5.5 years (~$1.5M–3.5M) | Faculty / PI |
-| [JST PRESTO (Sakigake)](https://www.jst.go.jp/kisoken/presto/en/) | ~¥30-40M (~$250K) over 3.5 years | Postdocs / ECRs, Faculty / PI |
-| [Marsden Fund](https://www.royalsociety.org.nz/what-we-do/funds-and-opportunities/marsden) | 2026 round: Fast-Start NZ$120,000/year for 3 years; Standard flexible, 3 years. No 2027 round: MBIE's one-off Transition Research Fund 2027 replaces it | Students / PhD, Postdocs / ECRs, Faculty / PI |
-| [NHMRC Investigator Grants (Australia)](https://www.nhmrc.gov.au/funding/find-funding/investigator-grants) | Variable (5 years) | Faculty / PI, Postdocs / ECRs |
-| [NRF Fellowship (Singapore)](https://www.nrf.gov.sg/grants/nrff/) | Five-year research grant (personnel, equipment and consumables) | Faculty / PI, Postdocs / ECRs |
-| [NSFC Research Fund for International Scientists (RFIS-I, Young Scientists)](https://www.nsfc.gov.cn/english/site_1/international/D5/index.html) | Up to ¥200,000/year for 1–2 years | Postdocs / ECRs |
-
-### 🏛️ Major Foundations
-
-| Grant Name | Amount | Audience |
-|------------|--------|----------|
-| [AACR Research Grants](https://www.aacr.org/professionals/research-funding/) | $50,000–$450,000 (varies by program; fellowships ~$130K over 2 years) | Postdocs / ECRs, Faculty / PI, Students / PhD |
-| [AGU Student Travel Grant](https://www.agu.org/honors/fmstg) | $1,000 (in-person) / $500 (virtual) | Students / PhD |
-| [APS Innovation Fund Grants](https://www.aps.org/funding-recognition/grant/innovation-fund) | Up to $50,000 each (up to 5 grants); 18 months | Students / PhD, Postdocs / ECRs, Faculty / PI |
-| [APSA Doctoral Dissertation Research Improvement Grants (DDRIG)](https://apsanet.org/programs/doctoral-dissertation-research-improvement-grants/) | $10,000–$20,000 (20–25 grants/year, +$1,000 travel) | Students / PhD |
-| [ASA Doctoral Dissertation Research Improvement Grants (DDRIG)](https://www.asanet.org/academic-professional-resources/asa-grants-and-fellowships/asa-doctoral-dissertation-research-improvement-grants-asa-ddrig/) | Up to $16,000 (up to 25 awards/year) | Students / PhD |
-| [Chan Zuckerberg Initiative - Science](https://chanzuckerberg.com/science/) | Variable (typically millions) | Faculty / PI, Postdocs / ECRs |
-| [Coefficient Giving — Science and Global Health R&D Fund (formerly Open Philanthropy Scientific Research)](https://coefficientgiving.org/funds/science-and-global-health-rd/) | Varies widely (project-based; high-impact biomedical R&D) | Faculty / PI, Postdocs / ECRs |
-| [Gordon and Betty Moore Foundation — Science Program](https://www.moore.org/programs/science) | $250K–$5M (e.g. Experimental Physics Investigators ~$1.35M/5 yrs) | Faculty / PI, Postdocs / ECRs |
-| [Grace Hopper Celebration Scholarships](https://ghc.anitab.org/awards-programs/scholarships) | Full GHC registration + travel/lodging + membership | Students / PhD, Postdocs / ECRs |
-| [Howard Hughes Medical Institute (HHMI) Investigators](https://www.hhmi.org/programs/investigators) | Up to $10 million over the first 7-year term | Faculty / PI |
-| [John Templeton Foundation Grants](https://www.templeton.org/funding-areas) | $250K–$2M+ over 2–3 years | Faculty / PI, Postdocs / ECRs |
-| [L'Oréal-UNESCO For Women in Science](https://www.forwomeninscience.com/) | €15,000 (International Rising Talents) | Postdocs / ECRs, Faculty / PI |
-| [Packard Fellowships for Science and Engineering](https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/) | $875,000 over 5 years ($1.017M from the 2027 class) | Faculty / PI |
-| [Pew Scholars Program in Biomedical Sciences](https://www.pew.org/en/projects/pew-biomedical-scholars) | $300,000 over 4 years | Faculty / PI |
-| [Schmidt Science Fellows](https://schmidtsciencefellows.org/) | Funded 12-24 month research placement (nomination by PhD institution) | Postdocs / ECRs |
-| [Simons Foundation Investigator Awards](https://www.simonsfoundation.org/funding-opportunities/) | $100,000-$200,000/year for 5 years | Faculty / PI |
-| [Sloan Research Fellowships](https://sloan.org/fellowships) | $75,000 over 2 years | Faculty / PI |
-
-### 💻 Open Source & Tech
-
-| Grant Name | Amount | Audience |
-|------------|--------|----------|
-| [Alpha-Omega (OpenSSF)](https://alpha-omega.dev/grants/how-to-apply/) | Variable | OSS maintainers |
-| [FLOSS/fund](https://floss.fund/) | $10,000-$100,000 a year | OSS maintainers |
-| [FUTO Grants](https://futo.tech/grants) | $1,000-$5,000 microgrants; larger grants for established projects | OSS maintainers, Indie builders / microgrants |
-| [GitHub Secure Open Source Fund](https://github.com/open-source/github-secure-open-source-fund) | $10,000 per project | OSS maintainers |
-| [GitHub Sponsors](https://github.com/sponsors) | Variable (community-funded) | OSS maintainers, Indie builders / microgrants |
-| [Google DeepMind Academic Fellowship Programme](https://deepmind.google/education/) | Salary + research funding via host university (undisclosed) | Postdocs / ECRs |
-| [Google Summer of Code](https://summerofcode.withgoogle.com/) | $750-$6,600 (stipends) | Students / PhD |
-| [Mozilla Foundation Grants](https://www.mozillafoundation.org/en/what-we-do/grantmaking/) | Varies by program | OSS maintainers, Indie builders / microgrants |
-| [NLnet Foundation Grants](https://nlnet.nl/propose/) | €5,000-€50,000 | OSS maintainers, Indie builders / microgrants |
-| [NSF Pathways to Enable Secure Open-Source Ecosystems (PESOSE)](https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506) | Up to $300,000 (Track 1) or $1,500,000 (Tracks 2-3) | Faculty / PI, OSS maintainers |
-| [NumFOCUS Small Development Grants](https://numfocus.org/programs/small-development-grants) | Up to $10,000 (NumFOCUS projects) | OSS maintainers |
-| [Open Technology Fund](https://www.opentech.fund/) | Variable (typically $10,000-$900,000) | OSS maintainers, Indie builders / microgrants |
-| [OpenSats Grants](https://opensats.org/apply) | Varies | OSS maintainers, Indie builders / microgrants |
-| [Outreachy Internships](https://www.outreachy.org/) | $7,000 stipend | Students / PhD |
-| [Python Software Foundation Grants](https://www.python.org/psf/grants/) | Up to $2,000 (conferences), $1,500 (workshops) | OSS maintainers |
-| [R Consortium ISC Grant Program](https://r-consortium.org/all-projects/callforproposals.html) | Varies | OSS maintainers |
-
-### 🚀 Microgrants & Indie
-
-| Grant Name | Amount | Audience |
-|------------|--------|----------|
-| [1517 Fund Medici Project](https://www.1517fund.com/medici) | Minimum $1,000 grant | Students / PhD, Indie builders / microgrants |
-| [AI Grant](https://aigrant.org/) | $5,000-$50,000 (open source projects) | Indie builders / microgrants, Students / PhD |
-| [Awesome Foundation Microgrants](https://www.awesomefoundation.org/) | $1,000 | Indie builders / microgrants |
-| [Emergent Ventures](https://www.mercatus.org/emergent-ventures) | Project-specific (no typical range) | Indie builders / microgrants, Students / PhD |
-| [O'Shaughnessy Fellowships](https://www.osvfellowship.com/) | Up to $100,000 (equity-free) | Indie builders / microgrants, Students / PhD |
-| [Thiel Fellowship](https://thielfellowship.org/) | $250,000 over 2 years | Students / PhD |
-| [Unitary Foundation Microgrants](https://unitary.foundation/) | $4,000 | OSS maintainers, Indie builders / microgrants |
-
-### 📚 Other
-
-| Grant Name | Amount | Audience |
-|------------|--------|----------|
-| [AEA Summer Training Program](https://www.aeaweb.org/about-aea/committees/aeasp) | $3,250 stipend + 12 college credits; tuition, housing & travel covered | Students / PhD |
-| [FAPESP Young Investigator Grant](https://fapesp.br/en/yia) | Up to 48 months of project funding + fellowships | Postdocs / ECRs, Faculty / PI |
-| [Israel Science Foundation (ISF) Research Grants](https://www.isf.org.il/) | ~ILS 180,000–198,000/year per grant (field-dependent) | Faculty / PI, Postdocs / ECRs |
-| [MLA Humanities Innovation Grants](https://www.mla.org/Resources/Career/MLA-Grants-and-Awards/Humanities-Innovation-Grants) | $3,000 grant (up to $1,500 team stipend) | Faculty / PI, Students / PhD |
-| [SACNAS NDiSTEM Conference Travel Scholarships](https://www.sacnas.org/conference/travel-scholarships) | Travel + shared lodging + registration | Students / PhD |
-
----
-
-## 📚 Grant Writing Resources
-
-Comprehensive resources for researchers, open-source maintainers, and builders to help you successfully secure funding.
-
-### Grant Writing Guides & Tutorials
-
-**University Resources (Free)**
-
-| Institution | Resource | Link |
-|------------|----------|------|
-| Stanford University | Grant Writing Academy - Video tutorials, templates, bootcamps | [Visit](https://grantwriting.stanford.edu/) |
-| Stanford Medicine | The Science and Art of Grant Writing | [Visit](https://med.stanford.edu/researchofficebulletin/topics/The-science-and-art-of-grant-writing.html) |
-| MIT | Communication Lab - Proposal structure guides | [Visit](https://mitcommlab.mit.edu/) |
-| University of Oregon | NSF Proposal Writing - 90-minute video trainings | [Visit](https://research.uoregon.edu/plan/plan-project/proposal-development/national-science-foundation-proposal-writing-resources) |
-
-**Federal Agency Resources (Free)**
-
-| Agency | Resource | Link |
-|--------|----------|------|
-| NSF | Proposal & Award Policies Guide | [Visit](https://www.nsf.gov/publications/pub_summ.jsp?ods_key=pappg) |
-| NSF | Funding Preparation - Official guidance | [Visit](https://www.nsf.gov/funding/preparing/) |
-| NIH | Write Application Hub | [Visit](https://grants.nih.gov/grants-process/write-application.htm) |
-| NIH | General Grant Writing Tips | [Visit](https://grants.nih.gov/grants-process/write-application/general-grant-writing-tips) |
-
-**Online Courses**
-
-| Platform | Course | Cost | Link |
-|----------|--------|------|------|
-| Coursera | Grant Writing Courses | Free to Audit | [Visit](https://www.coursera.org/courses?query=grant+writing) |
-| Coursera | Grant Writing for Health Researchers | Free to Audit | [Visit](https://www.coursera.org/specializations/grant-writing-for-health-researchers) |
-| NonprofitReady.org | Grant Writing Classes | Free | [Visit](https://www.nonprofitready.org/grant-writing-classes) |
-| Udemy | Just Start Grant Writing | Free | [Visit](https://www.udemy.com/course/juststartgrantwriting/) |
-
-### Grant Search Platforms & Databases
-
-**Comprehensive Databases**
-
-| Platform | Cost | Best For | Link |
-|----------|------|----------|------|
-| Instrumentl | $179-449/month | Nonprofits & small orgs (410,000+ funders) | [Visit](https://www.instrumentl.com/) |
-| Foundation Directory Online | $35.54-126.58/month | All organizations (140,000+ U.S. grantmakers) | [Visit](https://fconline.foundationcenter.org/) |
-| Pivot-RP | Institutional | Academic researchers (13,000+ sponsors, $70B+) | Institutional |
-| GrantForward | Institutional | Academic researchers (63,000+ grants) | [Visit](https://www.grantforward.com/) |
-
-**Budget-Friendly Options**
-
-| Platform | Cost | Best For | Link |
-|----------|------|----------|------|
-| Grant Gopher | $9/month | Budget-conscious nonprofits (U.S.-based) | [Visit](https://www.grantgopher.com/) |
-| GrantStation | $699/year | Diverse funding needs (7,000+ funders) | [Visit](https://grantstation.com/) |
-| GrantWatch | $200/year | Small nonprofits (8,000+ grants) | [Visit](https://www.grantwatch.com/) |
-
-**Free Government Portals**
-
-| Country/Region | Portal | Link |
-|----------------|--------|------|
-| United States | Grants.gov - All federal grants (26 agencies) | [Visit](https://grants.gov/) |
-| European Union | EU Funding & Tenders Portal (Horizon Europe €95.5B) | [Visit](https://ec.europa.eu/info/funding-tenders/opportunities/portal/) |
-| United Kingdom | UKRI Apply for Funding | [Visit](https://www.ukri.org/apply-for-funding/) |
-| Australia | GrantConnect | [Visit](https://www.grants.gov.au/) |
-
-### Proposal Management Tools
-
-| Tool | Cost | Features | Link |
-|------|------|----------|------|
-| Instrumentl | $179-449/month | Database + task management + AI writing | [Visit](https://www.instrumentl.com/) |
-| GrantHub | $95-349/month | GrantStation + funder tracking + storage | Contact |
-| AmpliFund | Enterprise | Compliance tracking, audit support | [Visit](https://www.amplifund.com/) |
-
-### Community Forums & Support
-
-**Reddit Communities**
-
-| Community | Members | Focus | Link |
-|-----------|---------|-------|------|
-| r/AskAcademia | 2.1M+ | Academic careers and funding | [Visit](https://www.reddit.com/r/AskAcademia/) |
-| r/GradSchool | Large | Graduate school support | [Visit](https://www.reddit.com/r/GradSchool/) |
-| r/nonprofit | 8,700+ | Practical grant writing | [Visit](https://www.reddit.com/r/nonprofit/) |
-| r/opensource | 297,000+ | Open-source sustainability | [Visit](https://www.reddit.com/r/opensource/) |
-
-**Professional Communities**
-
-| Platform | Community | Members | Focus | Link |
-|----------|-----------|---------|-------|------|
-| LinkedIn | Grant Professionals Association | Large | Certification (GPC), conferences | [Visit](https://www.linkedin.com/company/grant-professionals-association) |
-| Slack | DataTalks.Club | 13,300+ | Data analytics and ML | [Visit](https://datatalks.club/) |
-| Slack | MLOps Community | 9,300+ | Production ML | [Visit](https://mlops.community/) |
-| ResearchGate | Research Community | 20M+ | Publication sharing, funding | [Visit](https://www.researchgate.net/) |
-
-### Blogs & Newsletters
-
-| Blog | Author | Focus | Link |
-|------|--------|-------|------|
-| Learn Grant Writing Blog | Meredith Noble | Federal grants, freelancing | [Visit](https://www.learngrantwriting.org/blog/) |
-| Instrumentl Blog | Instrumentl | Grant prospecting | [Visit](https://www.instrumentl.com/blog/) |
-| Grant Writing Simplified | Teresa Huff | Nonprofit consulting (20+ years) | [Visit](https://teresahuff.com/) |
-| Seliger + Associates | Isaac & Jake Seliger | NIH/NSF expertise | [Visit](https://www.seliger.com/) |
-| GrantWriterTeam Blog | GrantWriterTeam | AI in grant writing | [Visit](https://www.grantwriterteam.com/blog/) |
-| Grants & Funding briefing | Briefing Service | Daily ranked digest of newly posted US federal grants (grants.gov, NIH, NSF, Federal Register) with deadline, amount and eligibility per item; free web, EPUB, PDF, Atom | [Visit](https://wholemind.tech/x4/grants/) |
-
-### Podcasts
-
-| Podcast | Host | Description | Link |
-|---------|------|-------------|------|
-| Grant Writing & Funding | Holly Rustick | #1 globally, 200+ episodes, $61M secured | [Visit](https://grantwritingandfunding.com/grant-writing-podcast/) |
-| Grant Writing Simplified | Teresa Huff | 100,000+ downloads from 140+ countries | [Visit](https://teresahuff.com/podcast/) |
-| Behind the Grantmaker's Curtain | Instrumentl | Insider perspectives from funders | Search podcasts |
-| Tony Martignetti Nonprofit Radio | Tony Martignetti | 600+ episodes with experts | Search podcasts |
-
-### Books
-
-**Beginner-Friendly**
-
-| Title | Author | Description | Link |
-|-------|--------|-------------|------|
-| Grant Writing for Dummies (7th Ed) | Dr. Beverly A. Browning | 40 years experience, $450M+ secured | Amazon/Bookstores |
-| How to Write a Grant | Meredith Noble | #1 bestseller in nonprofit fundraising | Amazon/Bookstores |
-| The Only Grant-Writing Book You'll Ever Need (5th Ed) | Ellen Karsh & Arlen Sue Fox | Former NYC Mayor's Office director | Amazon/Bookstores |
-
-**Specialized**
-
-| Title | Author/Publisher | Focus | Link |
-|-------|------------------|-------|------|
-| Successful Grant Writing (5th Ed) | Springer Publishing | Health & human services, NIH-specific | [Visit](https://www.springerpub.com/successful-grant-writing-9780826148032.html) |
-| Winning Grants Step by Step (4th Ed) | Various | Interactive workbook | Amazon/Bookstores |
-
-### Webinars & Training
-
-**Federal Agency Webinars (Free)**
-
-| Agency | Program | Description | Link |
-|--------|---------|-------------|------|
-| NSF | Webinars/Webcasts | Monthly on CISE programs, research security, I-Corps | [Visit](https://www.nsf.gov/events/event_group.jsp?group_id=20018&org=NSF) |
-| NIH | Grants Process for Beginners | 2-part series | [Visit](https://nexus.od.nih.gov/all/2024/06/04/nih-grants-process-for-beginners-webinar-resources-available/) |
-| NIH/NIGMS | Grant Writing Webinar Series | 3-part capacity building series | [Visit](https://www.nigms.nih.gov/training/Pages/Grant-Writing-Webinar-Series-for-Institutions-Building-Research--and-Research-Training-Capacity) |
-
-**Professional Training**
-
-| Organization | Program | Cost | Duration | Link |
-|--------------|---------|------|----------|------|
-| NCURA | NSF Fundamentals Workshop | $150-200 | 3.25-4 hours CEU credits | [Visit](https://onlinelearning.ncura.edu/products/nsf-fundamentals-workshop) |
-
-### Mentorship Programs (Free)
-
-| Program | Organization | Focus | Duration | Link |
-|---------|--------------|-------|----------|------|
-| NRMN | National Research Mentoring Network | F32, K99/R00, K/R-mechanisms coaching | 3-6 months | [Visit](https://nrmnet.net/archives/coaching-groups-for-grant-proposal-writing/) |
-| FRED | ASCB | Senior postdocs and junior faculty | Year-long | [Visit](https://www.ascb.org/career-development/grant-writing-training-fred/) |
-| Grant Writing Mentorship | USC ASHSS | Arts, humanities, social sciences faculty | Varies | [Visit](https://faculty.usc.edu/scholarship/ashss/grant-writing/) |
-
-### Success Rate Statistics
-
-| Agency | Success Rate | Notes | Link |
-|--------|--------------|-------|------|
-| NIH | 20-22% overall; R01: 18-22% | Comprehensive funding data | [Visit](https://report.nih.gov/) |
-| NSF | 15-30% (varies by program) | Contact program officers for specifics | [Visit](https://www.nsf.gov/) |
-
----
-
-## Compute & Cloud Resources
-
-Beyond traditional grants, researchers can get cloud credits, GPU and accelerator time, and supercomputing allocations.
-
-### Cloud Computing Credits
-
-**Major Cloud Providers**
-- [Google Cloud Research Credits](https://edu.google.com/programs/credits/research/) - Up to $5,000 for faculty and postdocs (one award); up to $1,000 for PhD students (credits last 365 days)
-- [AWS Cloud Credits for Research](https://pages.awscloud.com/aws-cloud-credit-for-research.html) - Up to $5,000 for students; uncapped for faculty (1-year validity; Free Tier accounts not eligible since February 2026)
-- [Microsoft Azure for Research](https://www.microsoft.com/en-us/azure-academic-research/) - Azure credits for research proofs of concept and for moving research workloads to the cloud (no published amounts; contact Microsoft)
-- [Azure for Students](https://azure.microsoft.com/en-us/free/students) - $100/year renewable annually, includes Azure OpenAI Service access
-- [Oracle for Research Project Awards](https://www.oracle.com/research/project-awards/) - Oracle Cloud credits sized to each proposal, plus technical consultations (not available in every region)
-- [IBM Cloud for academia](https://www.ibm.com/products/cloud/free) - IBM Cloud trial accounts for faculty and students at accredited institutions (through IBM SkillsBuild), plus 40+ always-free Lite products
-
-**Specialized Research Awards**
-- [Amazon Research Awards](https://www.amazon.science/research-awards/call-for-proposals) - Up to $50,000-$80,000 in unrestricted funds + up to $40,000-$50,000 in AWS credits, depending on the call
-- [Google Academic Research Awards (GARA)](https://research.google/programs-and-events/google-academic-research-awards/) - Up to $100,000 unrestricted gift (larger amounts considered for exceptional proposals)
-- [AWS Build on Trainium](https://aws.amazon.com/ai/machine-learning/trainium/research/) - AWS credits from a $110M program; recent research calls offered up to $50,000 or $250,000+ in credits
-
-### GPU & Accelerator Access
-
-**Academic GPU Programs**
-- [NVIDIA Academic Grant Program](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/) - Not accepting new applications at the moment (awards have included up to 30,000 H100 GPU-hours or up to eight RTX PRO 6000 GPUs)
-- [Lambda Research Grant](https://lambda.com/research) - Up to $5,000 in cloud credits for qualifying researchers
-- [Google TPU Research Cloud](https://sites.research.google/trc) - Free, temporary access to a cluster of 1,000+ Cloud TPU devices; results must be shared openly
-- [AMD University Program](https://www.amd.com/en/corporate/university-program.html) - AI & HPC Cluster access for up to one year (node-hour allocations reviewed quarterly)
-
-**AI Model Access**
-- [OpenAI Researcher Access Program](https://openai.com/form/researcher-access-program/) - Up to $1,000 API credits (quarterly reviews)
-- [Anthropic External Researcher Access](https://support.claude.com/en/articles/9125743-what-is-the-external-researcher-access-program) - $1,000 in Claude API credits for AI safety research (reviewed monthly)
-- [Anthropic AI for Science Program](https://www.anthropic.com/news/expanding-support-for-scientists) - Up to $50,000 in Claude API credits per project for scientific research (reviewed monthly)
-- [Google AI Studio](https://aistudio.google.com/) - Free tier with rate-limited access to some Gemini models (free-tier data may be used to improve Google's products)
-
-### Supercomputing & HPC
-
-**US National Resources**
-- [ACCESS (NSF)](https://allocations.access-ci.org) - Free US supercomputing allocations, from small starter projects to large allocations; project leads must be U.S.-based researchers or educators (graduate students and above)
-- [DOE INCITE](https://www.alcf.anl.gov/science/incite-allocation-program) - Large allocations on DOE supercomputers such as Aurora and Frontier (typically 0.5-1 million node-hours); annual call from mid-April to June; open to researchers worldwide
-- [DOE ALCC](https://science.osti.gov/ascr/Facilities/Accessing-ASCR-Facilities/ALCC) - Annual call for time on DOE supercomputers (allocation year runs July to June); open to researchers from universities, industry and government
-- [NAIRR Pilot](https://nairrpilot.org/) - AI computing, data and model resources for U.S. researchers and educators; still open while the program moves to the new NAIRR Operations Center
-
-### Student Developer Tools
-
-**Comprehensive Packages**
-- [GitHub Student Developer Pack](https://education.github.com/pack) - Free developer tools for verified students, including GitHub Pro, Copilot, $100 in Azure credit, JetBrains IDEs, MongoDB Atlas credits, Notion and DataCamp
-- [Google AI Pro for students](https://gemini.google/us/students/) - Free for one year for US college students aged 18+ (redeem by December 31, 2026; payment method required)
-
-### Institutional Programs
-
-**University-Wide Access**
-- [ChatGPT Edu](https://openai.com/chatgpt/education/) - Institution-wide GPT-4o/GPT-5 access with enterprise security
-- [Claude for Education](https://www.anthropic.com/education) - University-wide Claude access with learning mode and enterprise features
-- [AWS Academy](https://aws.amazon.com/training/awsacademy/) - Free membership for accredited institutions, with a Learner Lab sandbox covering 100+ AWS services
-- [Oracle Academy Cloud Program](https://academy.oracle.com/en/solutions-cloud-program.html) - $300 free credits for 1 year for member institutions
-
-**Quick Access (No Application)**
-- [Oracle Cloud Free Tier](https://www.oracle.com/cloud/free/) - $300 for 30 days + Always Free resources (unlimited time)
-- [Google Cloud Free Trial](https://cloud.google.com/free) - $300 for 90 days (can't be used for the Gemini API in AI Studio)
-
-### AI & ML Funding
-
-A fast-growing set of fellowships, research awards, and free compute/API credits from AI labs. See the **[full AI & ML Funding page →](./docs/ai/README.md)** for all providers.
-
-| Program | Provider | What you get |
-| --- | --- | --- |
-| [Google.org Impact Challenge: AI for Science](https://www.google.org/impact-challenges/ai-science/) | Google.org | $500K–$3M per grant + Cloud credits |
-| [OpenAI Foundation People-First AI Fund](https://openaifoundation.org/news/2026-people-first-ai-fund) | OpenAI Foundation | Unrestricted grants up to ~$500K ($50M fund) |
-| [OpenAI Cybersecurity Grant Program](https://openai.com/index/openai-cybersecurity-grant-program/) | OpenAI | $10K increments in API credits / funding |
-| [Anthropic Economic Futures Research Awards](https://www.anthropic.com/economic-futures/program) | Anthropic | $10K–$50K grant + $5K Claude API credits |
-| [AI Safety Fund](https://www.frontiermodelforum.org/ai-safety-fund/) | Frontier Model Forum | $10M+ fund; grants vary by RFP |
-| [Amazon AI PhD Fellowship](https://www.amazon.science/news/amazon-launches-68-million-ai-phd-fellowship-program) | Amazon / AWS | 2 yrs funding + AWS credits ($68M program) |
-| [Meta Research Awards / RFPs](https://research.facebook.com/research-awards/) | Meta | ~$25K–$200K per award |
-| [NVIDIA Applied Research Accelerator](https://www.nvidia.com/en-us/industries/higher-education-research/applied-research-program/) | NVIDIA | Up to $160K in hardware, cloud, and/or cash |
-| [Technical AI Safety Research RFP](https://coefficientgiving.org/funds/navigating-transformative-ai/request-for-proposals-technical-ai-safety-research/) | Coefficient Giving | Often $50K–$1M+ (large pool) |
-| [AI2050 Fellowship](https://ai2050.schmidtsciences.org/) | Schmidt Sciences | $300K–$500K over 3 years |
-| [Safeguarded AI](https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/safeguarded-ai/funding) | ARIA (UK) | Up to £3.5M per team |
-| [MATS (ML Alignment & Theory Scholars)](https://www.matsprogram.org/) | MATS Research | ~$12.5K stipend + housing / compute |
-| [Survival and Flourishing Fund](https://survivalandflourishing.fund/2026/application) | SFF | $20M–$40M distributed across 2026 rounds |
-| [Transformative AI Fund (EA Funds)](https://funds.effectivealtruism.org/funds/transformative-ai) | EA Funds | Typically $10K–$150K |
-| [OpenAI Safety Fellowship](https://openai.com/index/introducing-openai-safety-fellowship/) | OpenAI | Monthly stipend + compute + mentorship |
-| [Bloomberg Data Science Ph.D. Fellowship](https://www.bloomberg.com/company/values/tech-at-bloomberg/data-science/academic-engagement-programs/data-science-ph-d-fellowship/) | Bloomberg | Full tuition + $45K stipend |
-| [Sony Research Award Program](https://www.sony.com/en/SonyInfo/research-award-program/) | Sony | Up to $100K–$150K per award |
-
-*...and more on the [AI & ML Funding page](./docs/ai/README.md).*
-
----
-
-## Resources
-
-### Documentation
-- [📖 Wiki Home](./docs/Home.md) - Main wiki homepage with navigation
-- [👥 Browse by Audience](./docs/audience/README.md) - Students, postdocs, faculty, OSS, indie
-- [🌍 Browse by Region](./docs/regions/README.md) - US, EU, UK, Canada, Asia-Pacific, Global
-- [🌈 Diversity & Inclusion](./docs/diversity-inclusion/README.md) - Women, LGBTQ+, disability, first-gen
-- [💰 Browse by Type](./docs/types/README.md) - Fellowships, research grants, microgrants
-- [🔬 Browse by Domain](./docs/domains/README.md) - CS, life sciences, engineering, humanities
-- [📚 Resources](./docs/reference/README.md) - FAQ, guides, calendar, search tips
-
-### Data
-
-Structured JSON versions of this list live in the [`/data`](./data/README.md) directory: `grants.json` holds the curated knowledge base, and `grants_live_master.json` holds live-scraped opportunities from sources such as Grants.gov, NSF, and foundations. The scrapers and wiki generator that produce these files live in [`/src`](./src/README.md) — see [src/README.md](./src/README.md) for details.
-
----
+Read the [application guide](docs/reference/how-to-use.md) and [frequently asked questions](docs/reference/FAQ.md). The [resource guide](docs/reference/resources.md) includes agency portals, proposal workshops, community tools such as [Lantern Grants](https://lanterngrants.com/) and the [Grants & Funding Briefing](https://wholemind.tech/x4/grants/).
 
 ## Contributing
 
-Contributions are welcome! Here's how you can help:
+[Suggest a programme or report a change](https://github.com/yueyueL/awesome-grants/issues/new/choose) with the official link. For a pull request, edit [the curated dataset](data/grants.json) once, then follow [the regeneration and test instructions](CONTRIBUTING.md). The [data guide](data/README.md) explains fields and reuse. The [maintenance guide](src/README.md) covers the scraper and build.
 
-### Adding New Grants
+The original directory is dedicated to the public domain under [CC0 1.0](LICENSE). Bundled [fonts](assets/fonts) retain their own licences. Funders control their terms and application decisions.
 
-To add a grant, edit this README and the relevant page under `docs/` (audience, region, type, or domain). Include the grant name, organization, amount, deadline, and a link to the official page. See [CONTRIBUTING.md](./CONTRIBUTING.md) for full guidelines.
+## Complete grants directory
 
-### Updating Existing Grants
+<!-- directory:start -->
+<!-- Generated by src/enhanced_wiki_generator.py. Edit the source data. -->
 
-If you notice outdated information:
-1. Open an issue with the grant name and updated information
-2. Or submit a pull request with the correction
+**225 programmes from 163 funders** · Catalogue updated 2026-12-12. Each programme appears once by primary type. Closed rounds are included for planning. The website hides them by default.
 
-### Reporting Issues
+### Compute Credits
 
-- Broken links
-- Outdated amounts or deadlines
-- Missing eligibility information
-- Suggestions for new categories
+| Programme | Region | Support | Timing |
+| --- | --- | --- | --- |
+| [AI Factories Playground Access](https://www.eurohpc-ju.europa.eu/ai-factories/ai-factories-access-modes/playground-access-ai-factories_en) | EU, Europe | In-kind · One to three months on one AI supercomputer, with onboarding | Rolling, first come, first served |
+| [Anthropic AI for Science Program](https://www.anthropic.com/news/expanding-support-for-scientists) | Global | Credits · Up to US$50,000 in Claude credits per project | No closing date listed in the announcement |
+| [Anthropic External Researcher Access Program](https://support.claude.com/en/articles/9125743-what-is-the-external-researcher-access-program) | Global | Credits · Usually US$1,000 in Claude API credits | Rolling, reviewed on the first Monday of each month |
+| [AWS Cloud Credit for Research](https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/) | Global | Credits · Up to US$5,000 in AWS credits for students. No fixed cap for faculty and staff. | Rolling, typically 90–120 days for review |
+| [ChatGPT for Academic Researchers](https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers) | Global | In-kind · Up to three ChatGPT Plus seats for up to 12 months | Round opened November 23, 2026. Check availability. |
+| [Cohere Labs Catalyst Grants](https://cohere.com/research/grants) | Global | In-kind · Cohere API access, with no published credit amount | Closed · Program updates only. No application deadline listed. |
+| [CoreWeave ARENA Pass](https://www.coreweave.com/coreweave-arena) | US | Credits + In-kind · 14 days of evaluation access, expanded inference credits and technical support | Application required, scheduled subject to capacity |
+| [Explore ACCESS](https://allocations.access-ci.org/get-your-first-project) | US | Credits · Up to 400,000 ACCESS credits, released in two stages | Rolling |
+| [Gemini Academic Program (Gemini for Research)](https://aistudio.google.com/docs/gemini-for-research) | Global | Credits · Gemini API credits and higher rate limits, amount unspecified | Rolling, reviewed monthly |
+| [Google Cloud Research Credits](https://edu.google.com/programs/credits/research/) | Global | Credits · Up to US$5,000 once for faculty or postdocs, or US$1,000 per year for PhD students | Rolling |
+| [GroqCloud Free Tier](https://console.groq.com/docs/rate-limits) | Global | In-kind · Free API use within model-specific limits | Self-service, no grant deadline |
+| [Hugging Face Community GPU Grants](https://huggingface.co/docs/hub/spaces-gpus) | Global | In-kind · GPU hardware upgrade for a selected Hugging Face Space | No closing date listed |
+| [Hugging Face for Classrooms](https://huggingface.co/classrooms) | Global | In-kind · Free classroom workspaces and hosting for models, demos and datasets | Self-service, no grant deadline |
+| [Hugging Face ZeroGPU](https://huggingface.co/docs/hub/spaces-zerogpu) | Global | In-kind · Shared GPU access with daily usage limits | Self-service, no grant deadline |
+| [Modal for Academics](https://modal.com/academics) | Global | Credits · Up to US$20,000 in Modal compute credits | Check the list of eligible conference submissions |
+| [NVIDIA Academic Grant Program](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/) | Global | In-kind · Up to 30,000 H100 GPU hours or hardware, depending on the call | Check the relevant call for proposal dates |
+| [NVIDIA Developer Program: NIM API Access](https://docs.api.nvidia.com/nim/docs/product) | Global | In-kind · Free, rate-limited API access for prototyping | Self-service, no grant deadline |
+| [OpenAI Researcher Access Program](https://grants.openai.com/prog/openai_researcher_access_program/) | Global | Credits · Up to US$1,000 in API credits | Rolling, reviewed in March, June, September and December |
+| [Together AI Research Credits Program](https://www.together.ai/research-credits-program-request) | Global | Credits · Small research credit awards, typically a few hundred US dollars | Invitation only |
+| [TPU Research Cloud](https://sites.research.google/trc/faq/) | Global | In-kind · Temporary Cloud TPU quota. Other cloud services can incur charges. | Rolling invitations |
 
+### Fellowships
 
+| Programme | Region | Support | Timing |
+| --- | --- | --- | --- |
+| [AACR Research Grants](https://www.aacr.org/professionals/research-funding/current-funding-opportunities/) | Global | Cash · Award size and duration vary by program | Separate deadlines for each award |
+| [AACR–AstraZeneca START Grants](https://www.aacr.org/grants/aacr-astrazeneca-stimulating-therapeutic-advances-through-research-training-start-grants/) | US | Cash · US$255,000 over three years for salary and benefits | February 10, 2027 at 1 p.m. ET |
+| [ADB–Japan Scholarship Program](https://www.adb.org/work-with-us/careers/japan-scholarship-program) | Asia-Pacific | Cash + In-kind · Full tuition, living and housing allowance, books, health insurance and travel | Check the institution’s deadline and apply at least six months before studies begin |
+| [AEA Summer Training and Scholarship Program](https://www.aeaweb.org/about-aea/committees/aeasp) | US | Cash + In-kind · US$3,250 stipend plus tuition, room, board and round-trip travel for eligible scholars | January 31, 2027 |
+| [AI2050 Fellowships](https://ai2050.schmidtsciences.org/fellows/) | Global | Cash + In-kind · Three years of project funding and professional support, with no fixed individual amount listed | Annual selection by closed nomination |
+| [Amelia Earhart Fellowship](https://www.zonta.org/AEFellowship) | Global | Cash · US$12,000 | Closed · 2027 round closed 15 November 2026 |
+| [ANSO–CAS–TWAS/UNESCO PhD Scholarship](https://www.twas.org/opportunity/anso-cas-twasunesco-phd-scholarship) | Asia-Pacific | Cash + In-kind · CNY 6,000 or 7,000 per month for up to 48 months, tuition waiver and health insurance | 28 February 2027, Beijing time, including references |
+| [Arab Fund Fellowship for Academic Excellence](https://www.arabfund.org/overview/fellowships-program/) | Africa, Middle East | Cash + In-kind · Maintenance allowance, return airfare and insurance, usually for 12 months | Apply at least one year before the planned visit |
+| [ARC Future Fellowship](https://www.arc.gov.au/news-and-publications/media/now-open-applications-future-fellowships-2027-grant-opportunity) | Australia, Asia-Pacific | Cash · Salary + up to A$60,000/year project funding for 4 years | Closed · 2027 applications closed 6 November 2026 |
+| [ARC Initiate Fellowships (successor to DECRA)](https://www.arc.gov.au/funding-research/applying-grant/new-ncgp-schemes-overview/initiate-fellowships) | Australia, Asia-Pacific | Cash · Salary and on-costs plus up to A$50,000 a year for up to 3 years | Expected to open in the second quarter of 2027 |
+| [Branco Weiss Fellowship](https://brancoweissfellowship.org/) | Global | Cash · Up to CHF 600,000 over 5 years | 15 January 2027 at 17:00 CET |
+| [British Academy Postdoctoral Fellowships](https://www.thebritishacademy.ac.uk/funding/postdoctoral-fellowships/) | UK | Cash · Three years covering 80% of salary, directly allocated costs and indirect costs under full economic costing | Closed · Outline applications for the 2026–27 round closed on 30 September 2026. |
+| [Canada Graduate Research Scholarship – Doctoral (CGRS D)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program) | Canada | Cash · C$40,000 per year for 3 years | University deadlines vary. Direct applications are due 17 October before 20:00 Eastern time, or the next business day if it falls on a weekend. |
+| [Canada Postdoctoral Research Award (CPRA)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program) | Canada | Cash · C$70,000 per year for 2 years | Published deadlines are 10 September for SSHRC, 16 September for CIHR and 17 October for NSERC. Check the agency’s competition calendar. |
+| [Chevening Scholarships](https://www.chevening.org/scholarships/) | UK | Cash + In-kind · Tuition support, monthly living allowance, eligible travel and visa costs | Closed · The 2027–28 round closed in October 2026. Check the country page for the next cycle. |
+| [Constellation Astra Fellowship](https://constellation.org/programs/astra) | US, Global | Cash + In-kind · US$8,400 monthly stipend plus about US$15,000 per month for empirical research compute | Closed · January 2026 cohort closed. Expression of interest available. |
+| [Constellation Visiting Fellowship](https://constellation.org/programs/visiting-fellowship) | US, Global | In-kind · Housing, travel, meals and workspace in Berkeley, without a standard stipend | Closed · Spring 2027 applications closed |
+| [Cooperative AI PhD Fellowship](https://www.cooperativeai.com/phd-fellowship/2027) | Global | Cash · US$7,000 for conferences and compute plus US$600 for wellbeing and productivity | December 20, 2026 at 23:59 Anywhere on Earth |
+| [DAAD Scholarships for Study and Research in Germany](https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/) | EU, Europe | Cash · Example monthly stipends are €992 for students and €1,300 for doctoral researchers. Rates vary by programme. | Varies by programme and country of origin |
+| [DFG Emmy Noether Programme](https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/emmy-noether) | EU, Europe | Cash · Six years of support for the group leader’s position and eligible research costs | Rolling. Submit within the applicable post-PhD window. |
+| [DFG Heisenberg Programme](https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/heisenberg) | EU, Europe | Cash · Up to five years of salary or fellowship support, with a separate research grant available for projects in Germany | Rolling. Proposals accepted at any time. |
+| [DOE Computational Science Graduate Fellowship (DOE CSGF)](https://www.krellinst.org/csgf/) | US | Cash · US$45,000 annual stipend, full tuition and fees and a professional development allowance, renewable for up to four years | 7 January 2027, including transcripts and references |
+| [EMBL EIPOD-LinC Postdoctoral Fellowship](https://www.embl.org/about/info/postdoctoral-programme/eipod-linc-exploring-life-in-context/) | EU, Europe | Cash · Three years of salary at the host site’s rate and up to €10,000 for research secondments | 1 February 2027 |
+| [EMBO Postdoctoral Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/) | EU, Global, Europe | Cash · Salary or stipend (rate set by host country) + relocation and child allowances, up to 2 years | 22 January 2027 at 14:00 CET for the next review |
+| [Erasmus Mundus Joint Masters Scholarships](https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters) | EU, Europe | Cash + In-kind · Participation costs plus contributions to travel, visas and living expenses for 1–2 years | Set by each programme, usually between October and January for the following academic year |
+| [ESRC Postdoctoral Fellowships](https://www.ukri.org/opportunity/esrc-postdoctoral-fellowships/) | UK | Cash · Salary and eligible costs for up to 9 months full-time or 18 months part-time | 23 March 2027 at 23:59 UK time. Local deadlines can be earlier. |
+| [FAPESP Post-Doctoral Fellowship](https://fapesp.br/en/postdoc) | Latin America &amp; Caribbean | Cash · R$12,570 a month for an initial 6–36 months | Rolling |
+| [FAPESP Young Investigator Grant](https://fapesp.br/en/yig) | Latin America &amp; Caribbean | Cash · Up to 60 months of project funding, with a possible fellowship | Rolling for the standard grant |
+| [Fulbright U.S. Student Program](https://us.fulbrightonline.org/fulbright-us-student-program) | US | Cash + In-kind · Country-specific stipend and health benefits. Travel and tuition coverage vary. | Closed · The 2027–28 competition has closed. |
+| [FWF ESPRIT Programme](https://www.fwf.ac.at/en/funding/portfolio/careers/esprit) | EU, Europe | Cash · Senior postdoc salary plus €45,000 for project costs over 36 months, or up to €75,000 with justification | Rolling |
+| [Fyssen Foundation Postdoctoral Study Grants](https://www.fondationfyssen.fr/en/our-actions/study-grants/) | EU, Europe | Cash · Up to €45,000 a year for 12 months, extendable to 24 months after review | Closed · Closed on 31 March 2026 |
+| [Google DeepMind Academic Fellowships](https://deepmind.google/education/) | UK | Cash + In-kind · Postdoctoral funding and research mentorship. Terms vary by host. | Check the closing date in each host’s vacancy notice. |
+| [Graduate Fellowships for STEM Development (GFSD)](https://stemfellowships.org/applicants/) | US | Cash + In-kind · US$20,000 annual allowance plus tuition and required fees under the university agreement | 31 January 2027, including recommendations |
+| [Harry Frank Guggenheim African Fellow Awards](https://www.hfg.org/african-fellows/) | Africa | Cash + In-kind · US$10,000 for fieldwork over 2 years plus workshops, mentoring and conference support | 15 January 2027 at 23:59 Eastern time, including the advisor’s letter |
+| [Hertz Fellowship](https://www.hertzfoundation.org/hertz-fellowship/) | US | Cash · Up to US$250,000 in support across 5 years | Closed · 2027 intake closed 30 October 2026 |
+| [HFSP Postdoctoral Fellowships](https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships) | Global | Cash · Living, research and travel allowances vary by host country | Initiate by 4 May and submit by 11 May 2027, both at 09:00 Eastern US time |
+| [Hong Kong PhD Fellowship Scheme (HKPFS)](https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/) | Asia-Pacific | Cash · HK$344,400 annual stipend and HK$14,400 annual travel allowance for up to three years at published 2026/27 rates | Closed · Initial applications for 2027/28 closed on 1 December 2026 at noon Hong Kong time. |
+| [Humboldt Research Fellowship](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship) | EU, Europe | Cash · €3,000 a month for postdocs or €3,600 for experienced researchers, plus benefits | Closed · The current round is full. The next opens on 15 March 2027 and may close once the application limit is reached. |
+| [IMU–Simons Research Fellowship](https://www.mathunion.org/cdc/grants/SRF) | Global | Cash · US$5,000–15,000 for one to three months | Final call closes 15 January 2027 |
+| [Jacobs CIFAR Research Fellowship](https://jacobsfoundation.org/applications-open-for-the-2028-2030-jacobs-cifar-research-fellowship/) | Global | Cash · CHF 150,000 over 3 years, plus overheads, paid in Canadian dollars | 13 January 2027 at noon EST for the 2028–30 cohort |
+| [JSPS Postdoctoral Fellowship for Research in Japan (Standard)](https://www.jsps.go.jp/english/e-fellow/e-ippan/appliguidelines.html) | Asia-Pacific | Cash · ¥362,000 a month for 12–24 months, plus insurance and conditional airfare and settling-in support | Host submission due 23 April 2027 at 5 pm JST. Internal deadlines may be over a month earlier. |
+| [KAUST Fellowship](https://admissions.kaust.edu.sa/fees-funding) | Middle East | Cash + In-kind · Annual stipend of US$20,000 for MS or US$25,000–30,000 for PhD, plus tuition, housing and insurance | Fall 2027 round 2 is scheduled to close 3 January 2027. KAUST marks its dates as tentative. |
+| [Leverhulme Trust Research Fellowships](https://www.leverhulme.ac.uk/research-fellowships) | UK | Cash · Up to £70,000 for 3–24 months | Closed · The 2026 round closed on 5 November 2026. |
+| [Mandela Rhodes Scholarship](https://www.mandelarhodes.org/scholarship/apply/) | Africa | Cash + In-kind · Tuition and registration fees plus allowances for accommodation, meals, study materials, research and medical aid | 9 March to 14 April 2027 for the 2028 intake |
+| [Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) | EU, Global, Europe | Cash · Monthly EU contributions of €6,350 for living costs, adjusted by country, and €710 for mobility. Take-home pay varies. | Planned call window of 7 April to 8 September 2027. Check the EU portal for final dates. |
+| [Mastercard Foundation Scholars Program](https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/) | Africa | Cash + In-kind · Tuition, accommodation, books, mentoring and travel when needed | Deadlines vary by institution and degree |
+| [MATS Fellowship](https://www.matsprogram.org/apply) | Global | Cash + In-kind · US$19,200 stipend and US$24,000 in compute for summer 2027, plus housing, meals and travel | Summer 2027 applications open December 17, 2026 |
+| [MEXT Scholarship for Research Students (Japan)](https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html) | Asia-Pacific | Cash + In-kind · 2027 monthly stipend of ¥143,000 for preparatory or non-regular study, ¥144,000 for a master’s or professional degree, or ¥145,000 for a doctorate, plus tuition waiver | Closed · Embassy recruitment for 2027 entry closed after the April–May 2026 window. Local schedules vary. |
+| [MSCA Doctoral Networks](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks) | EU, Europe | Cash · Monthly EU contributions of €4,250 for living costs, adjusted by country, and €710 for mobility. Take-home pay varies. | The network proposal deadline is planned for 23 November 2027. Each advertised doctoral position has a separate deadline. |
+| [NASA Postdoctoral Program](https://npp.orau.org/) | US | Cash · Postdoctoral stipends start at US$70,000 a year. Senior rates vary. | Closed · Applications paused. NASA has not announced the next cycle. |
+| [NEH Fellowships](https://www.neh.gov/grants/research/fellowships) | US | Cash · US$5,000 a month for 6–12 months, up to US$60,000 | Applications available 15 January 2027 and due 14 April 2027 |
+| [NHMRC Investigator Grants (Australia)](https://www.nhmrc.gov.au/funding/find-funding/investigator-grants) | Australia, Asia-Pacific | Cash · Five years of research support and salary funding where required. Amounts depend on grant level. | Closed · The 2027 round closed on 29 July 2026. Minimum data were due on 1 July. |
+| [NIH NRSA Individual Predoctoral Fellowship (Parent F31)](https://simpler.grants.gov/opportunity/f7dde5e3-95ff-464f-88ba-8d303197a36c) | US | Cash · FY 2026 stipend of US$29,364 a year plus tuition support and an institutional allowance. Rates are set annually. | 8 April 2027 at 5 pm local time at the applicant organisation |
+| [NIH Pathway to Independence Award (Parent K99/R00)](https://simpler.grants.gov/opportunity/71f5944d-49d5-42ec-b3fb-d35a9af3e7f6) | US | Cash · K99 salary and research support vary by institute. R00 covers up to US$249,000 a year in total costs. | New applications due 12 February 2027 at 5 pm local time at the applicant organisation. Resubmissions due 12 March. |
+| [NRF Fellowship (Singapore)](https://www.nrf.gov.sg/grants/nrff/) | Asia-Pacific | Cash · Five years of funding for personnel, equipment and consumables | Annual call. Check Singapore’s Integrated Grant Management System for dates. |
+| [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/initiatives/grfp) | US | Cash · US$37,000 stipend and US$16,000 institutional allowance per funded year | Closed · 2027 competition closed 19–23 October 2026, depending on field |
+| [NSF Postdoctoral Research Fellowships](https://www.nsf.gov/funding/postdocs) | US | Cash · Stipend plus a research and training allowance for two or three years in NSF’s postdoctoral research fellowship programmes | Programme-specific. Mathematical Sciences Postdoctoral Research Fellowships are due 20 October 2027. |
+| [NWO Talent Programme (Veni, Vidi, Vici)](https://www.nwo.nl/en/researchprogrammes/nwo-talent-programme) | EU, Europe | Cash · 2026 funding caps of €320,000 for Veni, €850,000 for Vidi and €1.5 million for Vici | Closed · 2026 pre-proposals closed. Invited Veni proposals are due 26 January 2027 and Vidi proposals 6 April 2027. |
+| [O'Shaughnessy Fellowships](https://www.osvfellowship.com/) | Global | Cash · Up to US$100,000 for one year, equity-free | Closed · 2026 round closed April 30 |
+| [OAS Academic Scholarship Program](https://www.oas.org/en/scholarships/) | Latin America &amp; Caribbean, US, Canada | Cash · Up to US$10,000 per academic year for graduate study | Closed · The 2026 graduate call is closed. National Liaison Offices set local deadlines. |
+| [OpenAI Safety Fellowship](https://openai.com/index/introducing-openai-safety-fellowship/) | US | Cash + Credits + In-kind · Monthly stipend, API credits, compute and mentorship | Closed · 2026 applications closed May 3 |
+| [Outreachy Internships](https://www.outreachy.org/) | Global | Cash · US$7,000 total stipend | Closed · December 2026 cohort closed. Internships run December 7, 2026 to March 8, 2027. |
+| [Pacific Agriculture Scholarships and Support Program (PASS)](https://www.aciar.gov.au/scholarships/pass) | Asia-Pacific | Cash + In-kind · Tuition, research funds and FJD 21,450–34,000 per year for living costs, depending on university, degree and family circumstances | Closed · Annual call. The 2027 round closed 21 October 2026. |
+| [Packard Fellowships for Science and Engineering](https://www.packard.org/approach/fellowships-for-science-engineering/) | US | Cash · US$1,017,000 over five years for the 2027 class | The foundation’s annual timetable lists 15 March for institutional nominations and 20 April for full applications. Confirm the cycle with your university. |
+| [Pew Scholars Program in Biomedical Sciences](https://www.pew.org/en/projects/pew-biomedical-scholars) | US | Cash · Up to US$300,000 over four years | Closed · Full proposals for the 2027 cohort closed on 3 September 2026, after institutional selection. |
+| [Royal Society University Research Fellowship](https://royalsociety.org/grants/university-research/) | UK, EU, Europe | Cash · Up to £1,907,400 over eight years under published UK terms. Irish awards have separate guidance. | 13 July to 8 September 2027 for the 2028 round |
+| [Schmidt Science Fellows](https://schmidtsciencefellows.org/selection/how-to-apply/) | Global | Cash · US$110,000 a year for up to two years | Closed · For the 2027 cohort, institutional nominations closed on 15 May 2026 and full applications on 13 July 2026. |
+| [Simons Dissertation Fellowship in Mathematics](https://www.simonsfoundation.org/funding/simons-dissertation-fellowship-in-mathematics-request-for-applications-2027/) | US | Cash · US$15,000 a year for the fellow’s research over two years. The US$38,400 total includes departmental and indirect costs. | 25 February 2027 at noon US Eastern time |
+| [Sloan Research Fellowships](https://sloan.org/fellowships) | US, Canada | Cash · US$75,000 over two years | Closed · Nominations for the 2027 fellowships closed on 15 September 2026. |
+| [SNSF Starting Grants](https://www.snf.ch/en/w728UqT1Yw256Mz2/funding/careers/snsf-starting-grants) | Europe | Cash · Up to CHF 1 million in project costs over five years, plus eligible salary support | 4 May 2027 at 5 pm CEST |
+| [Swiss Government Excellence Scholarships for Researchers](https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships) | Europe | Cash · CHF 2,450 per month for living expenses. Tuition and semester fees are excluded. | Country-specific deadlines for 2027–28. The 2028–29 call is expected in August 2027. |
+| [Taiwan Fellowship](https://taiwanfellowship.ncl.edu.tw/eng/about_02.aspx) | Asia-Pacific | Cash + In-kind · NT$50,000 or NT$60,000 a month by rank, plus an airfare subsidy and accident insurance | Closed · The 2027 round closed on 30 June 2026 |
+| [Thiel Fellowship](https://thielfellowship.org/) | Global | Cash + In-kind · US$250,000 over two years, equity-free | Rolling |
+| [TWAS–FAPESP Postdoctoral Fellowship](https://www.twas.org/opportunity/twas-fapesp-postdoctoral-fellowship-programme-developing-countries) | Latin America &amp; Caribbean | Cash · R$12,570 per month at the published postdoctoral rate, plus a settling-in allowance | Full proposals due 1 April 2027 via previously registered supervisors |
+| [UKRI Future Leaders Fellowships](https://www.ukri.org/apply-for-funding/our-fellowship-opportunities/future-leaders-fellowships/) | UK | Cash · Four years with a possible three-year extension. Round 11 covered 80% of full economic cost for academic hosts, without a fixed ceiling. | Closed · Round 11 closed on 16 June 2026. UKRI lists round 12 for February 2027, with a deadline to be confirmed. |
+| [Wadsworth International Fellowship](https://wennergren.org/program/wadsworth-international-fellowships/) | Global | Cash · US$20,000 per year, renewable for up to two more years | 1 March for the following academic year. The portal opens two months beforehand. |
+| [Wallenberg Academy Fellows](https://kaw.wallenberg.org/en/wallenberg-academy-fellows) | EU, Europe | Cash · SEK 9 million for theoretical or SEK 10 million for experimental work over five years. Qualifying overseas recruits receive SEK 11.5 million or SEK 12.5 million respectively. | University nominations open on 14 August 2028 and close on 15 September 2028 at 1 pm. |
 
-## Disclaimer
+### Industry PhD Fellowships
 
-This list is maintained by the community and may not be complete or up-to-date. Always verify information on official grant websites. Deadlines, amounts, and eligibility criteria may change. We are not responsible for inaccuracies.
+| Programme | Region | Support | Timing |
+| --- | --- | --- | --- |
+| [Amazon AI PhD Fellowship](https://www.amazon.science/news/amazon-launches-68-million-ai-phd-fellowship-program) | US | Cash + Credits + In-kind · Two years of tuition, fees and stipend support plus AWS credits | Closed · 2025–26 and 2026–27 cohort already selected |
+| [Baidu Scholarship](https://scholarship.baidu.com/) | Global | Cash · CNY 200,000 before tax, paid over two years | Closed · 2026 round closed October 8 |
+| [Google PhD Fellowship](https://research.google/programs-and-events/phd-fellowship/) | Global | Cash · Varies by region. US and Canada pay US$85,000 per year for up to 2 years. | Closed · 2026 round closed 30 April |
+| [Jane Street Graduate Research Fellowship](https://www.janestreet.com/join-jane-street/programs-and-events/graduate-research-fellowship/) | US, Canada, UK, Europe, Australia, Asia-Pacific | Cash · US$50,000 stipend plus tuition and fees | Closed · 2027 applications closed 13 November 2026 |
+| [NVIDIA Graduate Fellowship](https://research.nvidia.com/graduate-fellowships) | Global | Cash · Up to US$60,000 | Closed · 2027–28 round closed 30 October 2026 |
+| [Two Sigma PhD Fellowship](https://www.twosigma.com/graduate-students/phd-fellowships/) | US | Cash · Up to US$75,000 per year for two years plus US$10,000 for eligible educational expenses | Closed · 2027 applications closed September 25, 2026 |
 
-## License
+### Microgrants
 
-[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
+| Programme | Region | Support | Timing |
+| --- | --- | --- | --- |
+| [1517 Fund Medici Project](https://www.1517fund.com/medici) | US, Canada, Latin America &amp; Caribbean | Cash + In-kind · At least US$1,000, with mentoring available | No closing date listed |
+| [Awesome Foundation Microgrants](https://www.awesomefoundation.org/) | Global | Cash · Typically $1,000 or the local equivalent, depending on chapter | Monthly in many chapters. Check the chapter’s schedule. |
+| [Emergent Ventures](https://www.mercatus.org/emergent-ventures) | Global | Cash · Project-specific grants and fellowships | No closing date listed |
+| [MLA Humanities Innovation Grants for Workforce Equity](https://www.mla.org/Resources/Career/MLA-Grants-and-Awards/Humanities-Innovation-Grants-Workforce-Equity) | Global | Cash · US$3,000 | Closed · Applications closed September 30, 2026. |
+| [NumFOCUS Small Development Grants](https://numfocus.org/programs/small-development-grants) | Global | Cash · Up to US$10,000 per proposal | Calls announced through NumFOCUS project mailing lists |
+| [Python Software Foundation Conference and Workshop Grants](https://www.python.org/psf/grants/) | Global | Cash · Up to US$2,000 per conference or US$1,500 per workshop | December 14, 2026 to January 4, 2027 |
+| [Unitary Foundation Microgrants](https://unitary.foundation/) | Global | Cash · US$4,000 | Rolling until the annual budget runs out |
+| [Wikimedia Rapid Fund](https://meta.wikimedia.org/wiki/Grants:Rapid_grants) | Global | Cash · US$500–5,000 | 1 February 2027 for cycle 4, then 1 April 2027 |
 
-To the extent possible under law, the contributors have waived all copyright and related rights to this work.
+### OSS Grants
 
----
+| Programme | Region | Support | Timing |
+| --- | --- | --- | --- |
+| [Alpha-Omega Grants](https://alpha-omega.dev/grants/how-to-apply/) | Global | Cash + In-kind · Project-specific funding and technical consultation | January 1–31, 2027. Further intakes in April, July and October. |
+| [Claude for Open Source](https://claude.com/contact-sales/claude-for-oss) | Global | In-kind · Six months of complimentary Claude access | No closing date listed |
+| [Codex for Open Source](https://openai.com/form/codex-for-oss/) | Global | Credits + In-kind · Six months of ChatGPT Pro with Codex and possible API credits | Rolling |
+| [Fast Forward](https://www.fastly.com/fast-forward) | Global | In-kind · Free or discounted content delivery and edge services | No closing date listed |
+| [FLOSS/fund](https://floss.fund/) | Global | Cash · US$10,000 minimum, up to US$100,000 per project per year | Rolling, reviewed at the end of each quarter |
+| [FUTO Microgrants and Legendary Grants](https://futo.tech/grants) | Global | Cash · One-time US$1,000–5,000 microgrants. Larger awards vary. | Applications open with no fixed closing date listed |
+| [GitHub Secure Open Source Fund](https://github.com/open-source/github-secure-open-source-fund) | Global | Cash + Credits · US$10,000 per project in three payments plus US$10,000 in Azure credits | Rolling |
+| [GitHub Sponsors](https://github.com/open-source/sponsors) | Global | Cash · One-time or monthly sponsorships at rates you set | No fixed deadline |
+| [Google Summer of Code](https://summerofcode.withgoogle.com/) | Global | Cash + In-kind · US$750–6,600 stipend, based on project size and country of residence | March 15–30, 2027, closing at 18:00 UTC |
+| [Internet Freedom Fund](https://docs.opentech.fund/otf-application-guidebook/our-funds-and-fellowships/internet-freedom-fund) | Global | Cash · US$10,000–900,000 for up to 24 months | Rolling concept notes |
+| [Mozilla Foundation Grants and Fellowships](https://www.mozillafoundation.org/en/what-we-do/grantmaking/) | Global | Cash + In-kind · Funding varies by program, with coaching and peer support | Check the individual program’s call |
+| [NLnet Foundation Grants](https://nlnet.nl/propose/) | Global | Cash · €5,000–€50,000 for a first grant | 3 January 2027 at noon CET |
+| [NSF Pathways to Enable Secure Open-Source Ecosystems (PESOSE)](https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems) | US | Cash · Up to US$300,000 for Track 1 or US$1.5 million for Tracks 2 and 3 | March 2 and September 7, 2027 at 5 p.m. local time of the submitting organization |
+| [Open Internet Stack: Restack](https://nlnet.nl/restack/) | EU, Europe | Cash + In-kind · €5,000–€50,000 plus optional technical support | January 3, 2027 at noon CET (second call) |
+| [OpenSats Grants](https://opensats.org/apply) | Global | Cryptocurrency · Project-specific grants paid in bitcoin | Closed in March, June, September and December each year |
+| [Prototype Fund (Germany)](https://www.prototypefund.de/en/application/details) | EU, Europe | Cash · Up to €47,500 individually or €95,000 per team for 6 months. A second stage is possible. | Closed · 2026 application window closed 30 November |
+| [R Consortium ISC Grant Program](https://r-consortium.org/all-projects/callforproposals.html) | Global | Cash · Project-specific grant, half at signing and half on completion | Closed · 2026 rounds closed May 1 and October 1 |
+| [Sovereign Tech Fund](https://www.sovereign.tech/programs/fund) | Global | Cash · Commissioned work costing more than €50,000 | No closing date listed |
 
-**Made with ❤️ by the community** | Contributions welcome
+### Prizes & Awards
+
+| Programme | Region | Support | Timing |
+| --- | --- | --- | --- |
+| [L’Oréal–UNESCO For Women in Science International Awards](https://www.forwomeninscience.com/authority/international-awards) | Global | Cash · €100,000 per laureate, one award in each of five regions | Closed · Nominations for the 2027 awards closed in July 2026. |
+
+### Research Project Grants
+
+| Programme | Region | Support | Timing |
+| --- | --- | --- | --- |
+| [AACR Innovation and Discovery Grant for Male Breast Cancer Research](https://www.aacr.org/grants/aacr-male-breast-global-alliance-innovation-and-discovery-grant-for-male-breast-cancer-research/) | Global | Cash · US$50,000 for one year | January 12, 2027 at 1 p.m. ET |
+| [African Bird Club Conservation and Expedition Awards](https://www.africanbirdclub.org/apply-for-an-award/) | Africa | Cash · Up to £3,000 for conservation or £5,000 for expeditions | End of February, June and October. Start work after the corresponding decision in June, October or February. |
+| [AHRC Standard Research Grant (applicant-led mode)](https://www.ukri.org/opportunity/ahrc-responsive-mode-standard-research-grant/) | UK | Cash · AHRC covers 80% of a project’s full economic cost of £300,000 to £1.5 million for up to five years. | Open with no closing date |
+| [AI for Science and Safety Nodes](https://foresight.org/grants/ai-science-safety-nodes-rfp/) | Global | Cash + In-kind · Typically US$30,000–100,000, with possible workspace and compute | Closed · 2026 call closed October 31 |
+| [AI Safety Fund](https://www.frontiermodelforum.org/ai-safety-fund/) | Global | Cash · Variable awards from a pooled fund of over US$10 million | Previous rounds awarded. No new deadline listed. |
+| [Alibaba AI Research Fund](https://tech.alibabagroup.com/) | Global | Cash · Research funding by topic. No general award amount listed. | Closed · Second 2026 call closed December 9 |
+| [Amazon Nova AI Challenge](https://www.amazon.science/nova-ai-challenge) | Global | Cash + In-kind · US$250,000 restricted grant to each selected team’s university, plus AWS services | Closed · 2026 competition applications closed December 7, 2025 |
+| [Amazon Research Awards](https://www.amazon.science/research-awards/call-for-proposals) | Global | Cash + Credits · Cash, AWS promotional credits or both, depending on the call | Closed · Fall 2026 round closed November 11 |
+| [ANR Young Researchers Programme (JCJC)](https://anr.fr/en/call-for-proposals-details/call/aapg-2027-generic-call-for-proposals/) | EU, Europe | Cash · Request a project budget under the current ANR rules | Closed · 2027 first stage closed 14 October 2026 |
+| [ANRF Prime Minister Early Career Research Grant (PM ECRG)](https://anrfonline.in/ANRF/ecrg_anrf?HomePage=New) | Asia-Pacific | Cash · Up to ₹60 lakh plus overheads over three years | Closed · Closed on 2 December 2026 |
+| [Anthropic Economic Futures Research Awards](https://www.anthropic.com/economic-futures/program) | Global | Cash + Credits · US$10,000–50,000 for research plus US$5,000 in Claude API credits | Closed · Applications closed |
+| [APS Innovation Fund Grants](https://www.aps.org/funding-recognition/grant/innovation-fund) | Global | Cash · Up to US$50,000 over 18 months | Closed · The 2025 call has closed. |
+| [APSA Doctoral Dissertation Research Improvement Grants (DDRIG)](https://apsanet.org/programs/doctoral-dissertation-research-improvement-grants/) | US | Cash · US$10,000–20,000 in the 2026 call, subject to NSF funding | Closed · The 2026 round closed on 1 June 2026. Check APSA for a new call. |
+| [ARC Discovery Projects](https://www.arc.gov.au/funding-research/applying-grant/discovery/discovery-projects) | Australia, Asia-Pacific | Cash · A$30,000–500,000 a year for up to 5 years | Indicative DP28 application window 1 February to 11 May 2027 |
+| [ARIA Safeguarded AI](https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/safeguarded-ai/funding) | UK | Cash · Award size varies by call. £59 million is the overall program budget. | Closed · Applications closed |
+| [AWS Imagine Grant (United States)](https://aws.amazon.com/government-education/nonprofits/aws-imagine-grant-program/) | US | Cash + Credits + In-kind · Up to US$200,000 cash and US$100,000 in AWS credits in the Pathfinder category | Closed · 2026 first round closed June 5 |
+| [Breast Cancer Research Foundation–AACR Career Development Awards](https://www.aacr.org/grants/breast-cancer-research-foundation-aacr-career-development-awards/) | Global | Cash · US$375,000 over three years | Letters of intent due December 15, 2026. Invited applications due April 1, 2027. |
+| [Chan Zuckerberg Initiative science funding calls](https://chanzuckerberg.com/science/science-funding/) | Global | Cash · Each request for applications sets its own budget. | Closed · The science funding archive lists closed calls. Check the application portal for new competitions. |
+| [CLACSO ¿Qué cambio estructural? Research Grants](https://www.clacso.org/que-cambio-estructural/) | Latin America &amp; Caribbean | Cash · US$5,000 per team for up to 8 months | 29 January 2027 |
+| [DARPA Young Faculty Award (YFA)](https://simpler.grants.gov/opportunity/e2105ef4-a8d8-4849-97ec-7d075ed72a0e) | US | Cash · Up to US$500,000 over two years, with an optional supplement of up to US$225,000 for an eligible graduate student | Closed · Required summaries closed on 5 November 2026. Full proposals for prior entrants are due 13 January 2027. |
+| [Discovery Grants (individual)](https://nserc-crsng.canada.ca/en/funding-opportunity/discovery-grants-program-individual) | Canada | Cash · Budget based on need, up to 5 years | Closed · 2026 notification closed 4 August and full applications closed 2 November |
+| [DOE Early Career Research Program](https://science.osti.gov/early-career) | US | Cash · About US$875,000 at universities or US$2.75 million at eligible DOE sites over five years in the 2026 round | Closed · The 2026 pre-application closed on 24 March and full proposals closed on 2 June. |
+| [EIC Pathfinder](https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en) | EU, Europe | Cash · Up to €4 million per project | Open stage 1 closes 25 February 2027. Challenges close 29 September 2027. |
+| [EPSRC New Investigator Award](https://www.ukri.org/opportunity/epsrc-new-investigator-award-applicant-led-mode/) | UK | Cash · 80% of full economic cost, with no fixed ceiling. Projects typically run for one to three years. | Open with no closing date |
+| [ERC Advanced Grant](https://erc.europa.eu/apply-grant/advanced-grant) | EU, Europe | Cash · Up to €2.5 million over 5 years, with supplements for eligible costs | 27 May to 26 August 2027 |
+| [ERC Consolidator Grant](https://erc.europa.eu/apply-grant/consolidator-grant) | EU, Europe | Cash · Up to €2 million over 5 years, with supplements for eligible costs | 12 January 2027 |
+| [ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant) | EU, Europe | Cash · Up to €1.5 million over 5 years, with supplements for eligible costs | Closed · 2027 call closed |
+| [Experimental Physics Investigators Initiative](https://www.moore.org/initiative-additional-info?initiativeId=moore-investigators-in-experimental-physics-initiative) | US | Cash · US$1.35 million over five years for the 2026 cohort | Closed · Pre-proposals for the 2027 cohort closed October 8, 2026. |
+| [FAPESP SPRINT International Collaboration Grants](https://fapesp.br/sprint/chamada2026) | Latin America &amp; Caribbean | Cash · Up to the equivalent of US$12,500 in year one, with later phases subject to review | Second round closes 22 February 2027 |
+| [FAR.AI Grantmaking](https://www.far.ai/programs) | Global | Cash · Award sizes vary. US$12 million is the backing grant for the program. | By expert nomination only |
+| [Future Conservationist Awards](https://www.conservationleadershipprogramme.org/awards-opportunities/team-awards/future-conservationist-award/) | Global | Cash + In-kind · Up to US$15,000 per team plus training and mentoring | Closed · The 2027 concept note round closed 30 October 2026. Full applications are by invitation only. |
+| [Google Academic Research Awards](https://research.google/programs-and-events/google-academic-research-awards/) | Global | Cash · Varies by call. The 2026 quantum algorithms call generally offered up to US$100,000. | Closed · 2026 round closed August 7 |
+| [Google.org Impact Challenge: AI for Science](https://www.google.org/impact-challenges/ai-science/) | Global | Cash + Credits + In-kind · US$36 million shared by the 2026 cohort, plus cloud credits and technical support | Closed · 2026 round closed and awards announced |
+| [Horizon Europe Research and Innovation Actions](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en) | EU, Europe | Cash · Up to 100% of eligible costs. Award size varies by topic. | Each call has its own deadline and may have two stages. |
+| [Howard Hughes Medical Institute (HHMI) Investigators](https://www.hhmi.org/programs/investigators) | US | Cash · Up to US$10 million in salary, benefits and research support for the first seven-year term | Applications for the 2029 cohort open on 28 September 2027 and close on 7 March 2028. |
+| [ISF Personal Research Grants](https://www.isf.org.il/Files/GuidelinesPersonalGrant_En_3111_2.pdf) | Middle East | Cash · Justified project budget in Israeli shekels for one to five years, subject to field rules | Closed · Registration closed October 28, 2026. Proposals closed November 10, 2026. |
+| [John Templeton Foundation Grants](https://www.templeton.org/grants/apply-for-grant) | Global | Cash · Project-specific funding, normally for up to three years | Closed · The 2026 cycle has closed. The foundation will announce 2027 dates in the new year. |
+| [JSPS KAKENHI Grant-in-Aid for Early-Career Scientists](https://www.jsps.go.jp/english/e-grants/grants01.html) | Asia-Pacific | Cash · Up to ¥5 million over 2–5 years | Closed · The FY2027 call closed on 17 September 2026 |
+| [JST CREST (Strategic Basic Research Programs)](https://www.jst.go.jp/kisoken/crest/en/) | Asia-Pacific | Cash · ¥150 million to ¥500 million per team for up to 5½ years, depending on the research area | Closed · The main FY 2026 call closed on 2 June 2026. |
+| [JST PRESTO (Sakigake)](https://www.jst.go.jp/kisoken/presto/en/) | Asia-Pacific | Cash · ¥30 million to ¥40 million per project for up to 3½ years, depending on the research area | Closed · The main FY 2026 call closed on 26 May 2026. The additional Exposome call closed on 2 June. |
+| [Leakey Foundation Research Grants](https://leakeyfoundation.org/grant/research/) | Global | Cash · Up to US$20,000 for PhD candidates or US$30,000 for postdoctoral and senior researchers | 10 January and 15 July each year |
+| [Manifund Regranting](https://manifund.org/about/regranting) | Global | Cash · Grant size set by the individual funder | No fixed deadline listed on the program page |
+| [Marsden Fund](https://www.royalsociety.org.nz/what-we-do/funds-and-opportunities/marsden) | Asia-Pacific | Cash · In 2026, Fast-Start offered NZ$120,000 a year for three years. Standard budgets varied by project. | Closed · No 2027 Marsden round. The Transition Research Fund replaces it for 2027. |
+| [NIH Research Project Grant (Parent R01, no clinical trial)](https://simpler.grants.gov/opportunity/17223aaa-4ddf-44ef-a26e-d995578c2cb9) | US, Global | Cash · Project costs for up to five years, with no fixed budget ceiling | New applications due 5 February 2027 at 5 pm local time at the applicant organisation. Renewals and resubmissions have separate dates. |
+| [NSF CAREER Award](https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program) | US | Cash · Five-year minimum of US$400,000, or US$500,000 for BIO, ENG and the Office of Polar Programs | 28 July 2027 |
+| [NSFC Research Fund for International Scientists (RFIS-I, Young Scientists)](https://www.nsfc.gov.cn/english/site_1/international/D5/index.html) | Asia-Pacific | Cash · CNY 200,000 a year in direct project costs for one or two years in the 2026 call | Closed · The 2026 round closed on 20 March 2026 at 4 pm Beijing time. |
+| [OpenAI Cybersecurity Grant Program](https://openai.com/form/cybersecurity-grant-program/) | Global | Cash + Credits · Research funding or API credits based on the proposal | Rolling |
+| [OpenAI Foundation People-First AI Fund](https://openaifoundation.org/news/2026-people-first-ai-fund) | US | Cash · Up to 10% of annual budget at the foundation’s discretion | Closed · 2026 round closed July 15 |
+| [Royal Society International Exchanges](https://royalsociety.org/grants/international-exchanges/) | UK, Global | Cash · Up to £3,000 for one visit, £6,000 for one year or £12,000 for two years | Global round 1 runs from 14 January to 11 March 2027 |
+| [RSA Early Career Research Grant](https://www.regionalstudies.org/funding/early-career-grant-scheme/) | Global | Cash · Up to £11,000 for up to 18 months | Expressions of interest due 3 March 2027 |
+| [Rufford Small Grants for Nature Conservation](https://apply.ruffordsmallgrants.org/) | Global | Cash · Up to £7,000 initially, £8,000 for a second grant, £12,000 for a booster and £18,000 for completion | Rolling |
+| [Science and Global Health R&amp;D Fund](https://coefficientgiving.org/funds/science-and-global-health-rd/) | Global | Cash · Project-specific funding | Individual calls have separate deadlines. |
+| [Sony Research Award Program](https://www.sony.com/en/SonyInfo/research-award-program/) | US, Canada, Asia-Pacific, Europe | Cash · Up to US$100,000 per year for Faculty Innovation or US$150,000 for Focused Research | Closed · 2026 call closed September 15 |
+| [SSHRC Insight Development Grants](https://sshrc-crsh.canada.ca/en/funding/opportunities/insight-development-grants.aspx) | Canada | Cash · C$10,000–100,000 over 1–2 years | 2 February 2027 at 8 pm Eastern time |
+| [Survival and Flourishing Fund: S-Process Grants](https://survivalandflourishing.fund/2026/application) | Global | Cash + Investment · Project-specific funding. For-profit companies may receive investment instead of a grant. | 2026 main and theme rounds closed. Speculation Grants remain rolling. |
+| [Tencent Weixin Rhino-Bird Research Program](https://ur.tencent.com/article/1523) | Global | Cash · One year of research support. Award size is unspecified in the call. | Closed · 2026 applications closed March 2 |
+| [Transformative AI Fund (EA Funds)](https://funds.effectivealtruism.org/funds/transformative-ai) | Global | Cash · Typically US$10,000–150,000 | Rolling |
+| [Vaccine Impact Optimization](https://coefficientgiving.org/funds/science-and-global-health-rd/rfp-on-vaccine-impact-optimization/) | Global | Cash · No individual cap. Up to US$30 million across the call. | December 21, 2026 at 11:59 p.m. Pacific time |
+| [Victoria’s Secret Global Fund for Women’s Cancers Rising Innovator Research Grants](https://www.aacr.org/grants/victorias-secret-rising-innovator-grants/) | Global | Cash · US$700,000 over three years | Letters of intent due February 3, 2027 at 1 p.m. ET. Invited applications due May 13, 2027. |
+| [Wellcome Career Development Awards](https://wellcome.org/research-funding/schemes/wellcome-career-development-awards) | UK, Africa, Asia-Pacific | Cash · Justified research costs and eligible salary, usually for 8 years | Rolling |
+| [Wellcome Early-Career Awards](https://wellcome.org/research-funding/schemes/wellcome-early-career-awards) | UK, Africa, Asia-Pacific | Cash · Salary plus up to £400,000 in research expenses, usually over 5 years | Rolling, with three review cycles per year |
+| [Wenner-Gren Dissertation Fieldwork Grant](https://wennergren.org/program/dissertation-fieldwork-grant/) | Global | Cash · Up to US$25,000, non-renewable | 1 May for January–June starts and 1 November for July–December starts the following year |
+| [Wenner-Gren Post-Ph.D. Research Grant](https://wennergren.org/program/post-phd-research-grant/) | Global | Cash · Up to US$25,000, non-renewable | 1 May for projects starting the following year |
+
+### Startup Program
+
+| Programme | Region | Support | Timing |
+| --- | --- | --- | --- |
+| [AWS Activate](https://aws.amazon.com/startups/credits/) | Global | Credits · Founders start at US$1,000, up to US$5,000. Portfolio offers up to US$200,000 in AWS credits. | No closing date listed |
+| [Baseten for Startups](https://www.baseten.co/talk-to-us/startup-program/) | Global | Credits · Up to US$25,000 for dedicated deployments or training and US$2,500 for model APIs | No closing date listed |
+| [Claude Startups](https://claude.com/programs/startups) | Global | Credits + In-kind · Partner discounts and credits worth up to US$45,000 in total | Closed · Applications closed. Current cohort full. |
+| [DigitalOcean Startups (formerly Hatch)](https://www.digitalocean.com/startups) | Global | Credits + In-kind · Previous offer included 12 months of cloud credits at partner-specific levels | Closed · New applications paused. Relaunch planned for early 2027. |
+| [EIC Accelerator](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) | EU, Europe | Cash + Investment · Grant up to €2.5 million and/or investment of €1–10 million | 2027 full proposals batched 20 January, 17 March, 1 September and 4 November |
+| [Google for Startups Cloud Program (AI tier)](https://cloud.google.com/startup/ai) | Global | Credits · Up to US$350,000 in Google Cloud credits over two years | No closing date listed |
+| [Microsoft for Startups](https://www.microsoft.com/en-us/startups) | Global | Credits · Up to US$5,000 in Azure credits after business verification, with up to US$150,000 over time | No closing date listed |
+| [Modal Startups](https://modal.com/startups) | Global | Credits · One-time GPU credits valid for one year, with the amount set individually | No closing date listed |
+| [NVIDIA Inception](https://www.nvidia.com/en-us/startups/) | Global | Credits + In-kind · Variable cloud credits, hardware discounts and training | Rolling |
+| [OpenAI Startup Fund](https://www.openai.fund/about) | Global | Investment · Venture investment, with terms set per company | No public application deadline |
+| [Together AI Startup Accelerator](https://www.together.ai/startup-accelerator) | Global | Credits + In-kind · Up to US$15,000, US$30,000 or US$50,000 in platform credits by tier | No closing date listed |
+| [Vast.ai Startup Program](https://vast.ai/startup) | Global | Credits · Dollar-for-dollar GPU credit match up to an approved limit | No closing date listed |
+
+### Travel & Conference Grants
+
+| Programme | Region | Support | Timing |
+| --- | --- | --- | --- |
+| [Abel Visiting Scholar Program for Graduate Students](https://www.mathunion.org/cdc/grants/AVSPGS) | Global | Cash · Up to US$5,000 for one month | 1 June 2027 at 23:59 CEST for visits starting February–December 2028 |
+| [ACM India–IARCS Travel Grants](https://www.iarcs.org.in/activities/grants.php) | Asia-Pacific | Cash · Normally up to ₹60,000, maximum ₹100,000 | No fixed deadline listed. IARCS aims to respond within a month. |
+| [ACM SIGCHI Gary Marsden Travel Awards](https://sigchi.org/resources/gary-marsden-travel-awards/) | Global | Cash + In-kind · Registration waiver or refund and travel reimbursement. Award limits vary by round. | The 9th of January, February, March, May, July, September and November at 23:59 Anywhere on Earth |
+| [ACM SIGPLAN PAC Student Travel Grants](https://www.sigplan.org/PAC/) | Global | Cash · Reimbursement of approved travel, registration and living expenses | At least four weeks before both the early registration and hotel reservation deadlines |
+| [ACM-W Research Conference Scholarships](https://women.acm.org/scholarships/) | Global | Cash · Up to US$600 within a continent or US$1,200 between continents | 15 December 2026 for conferences in February and March 2027 |
+| [AGU Student Travel Grant](https://www.agu.org/honors/fmstg) | US | Cash · US$1,000 for either in-person or virtual attendance at AGU26 | Closed · The AGU26 application window closed on 12 August 2026. |
+| [Apache Travel Assistance](https://tac-apply.apache.org/) | Global | In-kind · Travel and lodging booked directly, plus possible conference fee support | Event-specific application windows |
+| [Company of Biologists Travelling Fellowships](https://www.biologists.com/grants/travelling-fellowships/) | Global | Cash · Up to £3,000 | February 5, May 7, August 6 and November 5, 2027 |
+| [EMBO Scientific Exchange Grants](https://www.embo.org/funding/fellowships-grants-and-career-support/scientific-exchange-grants/) | EU, Europe, Asia-Pacific | Cash · Travel and subsistence at destination-specific rates | Rolling, at least 30 days before the visit |
+| [Grace Hopper Celebration Scholarships](https://ghc.anitab.org/awards-programs/scholarships) | US | In-kind · Benefits for the next round are unannounced. | Closed · Closed. No reopening date announced. |
+| [IEEE WIE Travel Grants](https://wie.ieee.org/grants-scholarships/travel-grants/) | Global | Cash · Reimbursement after attendance. No fixed amount published. | 1 January 2027 at 23:59 New York time for March events. Later events have separate deadlines. |
+| [Inlaks Research and Travel Grant](https://inlaksfoundation.org/opportunities/grants/inlaks-research-and-travel-grant/) | Asia-Pacific | Cash · Up to US$1,000 travel and US$2,000 per month for up to 3 months, plus eligible materials and health expenses | Closed · 2026 applications closed |
+| [International Travel Support (ITS)](https://anrfonline.in/ANRF/its) | Asia-Pacific | Cash · Economy airfare, airport tax and visa fees. Under-35s may also claim registration up to ₹50,000. | Submit 60–90 days before the event starts |
+| [Linux Foundation Travel Fund](https://events.linuxfoundation.org/about/travel-fund-request/) | Global | Cash · Reimbursement for approved economy flights, lodging and airport transfers | Check the individual event’s funding window |
+| [RSC Accessibility Grants](https://www.rsc.org/funding-and-support/funding/accessibility-grants) | UK, Global | Cash · Up to £1,200 per year | At least six weeks before each event |
+| [RSC Grants for Carers](https://www.rsc.org/funding-and-support/funding/grants-for-carers) | UK, Global | Cash · Up to £1,200 per year | At least six weeks before each event |
+| [RSC Researcher Development and Travel Grant](https://www.rsc.org/funding-and-support/funding/researcher-development-and-travel-grant) | Global | Cash · Up to £500 | 25 January 2027 at 14:00 GMT for activities from 31 March. Later rounds close 26 April, 2 August and 18 October 2027. |
+| [SACNAS Annual Conference Travel Scholarships](https://www.sacnas.org/conference/travel-scholarships) | US | In-kind · Travel, shared lodging or registration, individually or in combination | Closed · Applications closed March 27, 2026. |
+| [SIGGRAPH 2027 Student Volunteer Programme](https://s2027.siggraph.org/program/student-volunteers/) | Global | In-kind · Full conference pass for volunteers. Additional need-based travel assistance is limited. | 9 February 2027 at 22:00 UTC for student volunteers |
+| [TWAS-DFG Cooperation Visits Programme](https://twas.org/opportunity/twas-dfg-cooperation-visits-programme-ssa) | Africa, EU, Europe | Cash · Travel and subsistence for three months | Closed · Closed on 15 April 2026 |
+
+<!-- directory:end -->

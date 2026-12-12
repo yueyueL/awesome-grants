@@ -1,0 +1,9 @@
+{
+  "name": "awesome-grants",
+  "private": true,
+  "scripts": { "test": "node --test tests/directory.test.cjs" },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "playwright": "1.66.0"
+  }
+}

@@ -4,6 +4,10 @@ on:
   pull_request:
     paths:
       - '**/*.md'
+      - '**/*.html'
+      - 'data/grants*.json'
+      - 'src/link_targets.py'
+      - '.github/workflows/link-check.yml'
   schedule:
     - cron: '0 6 * * 1'
   workflow_dispatch:
@@ -15,51 +19,33 @@ permissions:
 jobs:
   link-check:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
           fetch-depth: 0
+          persist-credentials: false
 
-      # Pull requests: check only the web links on lines the PR adds, so
-      # contributors are never blocked by unrelated, pre-existing broken links.
-      - name: Collect lines added by this pull request
-        if: github.event_name == 'pull_request'
+      - name: Check external URLs in both datasets and the guides
+        id: links
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
-          git diff --unified=0 "origin/${{ github.base_ref }}...HEAD" -- '*.md' \
-            | { grep '^+' || true; } | { grep -v '^+++' || true; } | sed 's/^+//' \
-            > "$RUNNER_TEMP/added-lines.md"
-          echo "LYCHEE_INPUT=$RUNNER_TEMP/added-lines.md" >> "$GITHUB_ENV"
-          echo "LYCHEE_SCOPE=--scheme https --scheme http" >> "$GITHUB_ENV"
-
-      # Scheduled and manual runs: check every Markdown file.
-      - name: Select all Markdown files
-        if: github.event_name != 'pull_request'
-        run: echo "LYCHEE_INPUT=./**/*.md" >> "$GITHUB_ENV"
-
-      # Notes on the options:
-      # - 403 and 429 usually mean a site blocks automated checkers, not that the page is gone.
-      # - resources/ holds unpublished research notes and is not part of the site.
-      # - Liquid tags in HTML ({{ ... | relative_url }}) are skipped via .lycheeignore.
-      - name: Check links
-        id: lychee
-        uses: lycheeverse/lychee-action@v2
-        with:
-          args: >-
-            --no-progress
-            --include-fragments
-            --accept '200..=299,403,429'
-            --exclude-path 'resources/'
-            --max-retries 3
-            --timeout 30
-            ${{ env.LYCHEE_SCOPE }}
-            '${{ env.LYCHEE_INPUT }}'
-          fail: ${{ github.event_name == 'pull_request' }}
-          failIfEmpty: false
+          result=0
+          args=()
+          if [ "$GITHUB_EVENT_NAME" != pull_request ]; then args+=(--strict-timeouts); fi
+          python3 src/link_targets.py --base "$BASE_SHA" --check link-report.md "${args[@]}" || result=$?
+          cat link-report.md >> "$GITHUB_STEP_SUMMARY"
+          if grep -q '^## Timed out' link-report.md; then
+            echo "::warning::Some links timed out after a retry. Review the links in the job summary."
+          fi
+          echo "exit_code=$result" >> "$GITHUB_OUTPUT"
+          if [ "$GITHUB_EVENT_NAME" = pull_request ]; then exit "$result"; fi
 
       - name: Find the open link report issue
         id: issue
-        if: github.event_name != 'pull_request' && steps.lychee.outputs.exit_code != 0
+        if: github.event_name != 'pull_request' && steps.links.outputs.exit_code != 0
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -68,11 +54,11 @@ jobs:
 
       # Updates the existing report issue instead of opening a new one every week.
       - name: Create or update the link report issue
-        if: github.event_name != 'pull_request' && steps.lychee.outputs.exit_code != 0
+        if: github.event_name != 'pull_request' && steps.links.outputs.exit_code != 0
         uses: peter-evans/create-issue-from-file@v6
         with:
           title: 'Link checker report: broken links found'
-          content-filepath: ./lychee/out.md
+          content-filepath: link-report.md
           issue-number: ${{ steps.issue.outputs.number }}
           labels: |
             link-checker
