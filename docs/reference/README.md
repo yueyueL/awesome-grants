@@ -1,25 +1,17 @@
 ---
-layout: default
-title: Resources
-nav_order: 10
-has_children: true
-permalink: /docs/reference
+title: Data and resources
+permalink: /docs/reference/
 ---
 
-# Grant Resources & Tools
+The directory combines editorial listings with automatically collected notices. You can download both datasets without an account.
 
-Helpful resources, guides, and reference materials for finding and applying to grants.
+## Two data sources
 
----
+- [Curated JSON]({{ '/assets/data/grants.json' | relative_url }}) includes the funder, award, region, applicant group and application route. The [funder index]({{ '/docs/by-organization/' | relative_url }}) is a printable version.
+- [Feed JSON]({{ '/assets/data/grants_live_master.json' | relative_url }}) contains dated snapshots of public notices. See [funding feeds]({{ '/docs/live-dashboard/' | relative_url }}) for dates and source coverage.
 
-## 📚 Available Resources
+See the [field definitions and reuse notes](https://github.com/yueyueL/awesome-grants/blob/main/data/README.md) or [report a correction](https://github.com/yueyueL/awesome-grants/issues/new/choose).
 
-| Resource | Description |
-|----------|-------------|
-| **[Quick Reference](./quick-reference.md)** | Compare popular grants side-by-side |
-| **[Deadline Calendar](./deadline-calendar.md)** | Upcoming deadlines by month |
-| **[FAQ](./FAQ.md)** | Frequently asked questions |
-| **[Search Guide](./search-guide.md)** | How to find the perfect grant |
-| **[How to Use](./how-to-use.md)** | Full guide to using this wiki |
-| **[Live Dashboard](./live-dashboard.md)** | 70+ auto-collected opportunities |
-| **[External Resources](./resources.md)** | Tools, guides, and communities |
+## Guides
+
+[Search the directory]({{ '/docs/search-guide/' | relative_url }}), [compare support]({{ '/docs/quick-reference/' | relative_url }}), [prepare an application]({{ '/docs/how-to-use/' | relative_url }}) or [find other funding tools]({{ '/docs/resources/' | relative_url }}).

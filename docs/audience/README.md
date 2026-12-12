@@ -1,33 +1,14 @@
 ---
-layout: default
-title: Grants by Audience
-nav_order: 3
-has_children: true
-permalink: /docs/audience
+title: Browse by applicant
+permalink: /docs/audience/
 ---
 
-# Grants by Audience
-{: .no_toc }
+Choose the role you will hold during the award. If you are changing roles, look in both categories and check which date the sponsor uses to determine eligibility.
 
-Find grants tailored to your career stage and role.
-{: .fs-6 .fw-300 }
+## Explore opportunities
 
-## Overview
-
-Select your career stage to find relevant funding opportunities:
-
-| Audience | Who it's for |
-|----------|--------------|
-| [🎓 Students / PhD](students/README.md) | PhD students, undergraduate researchers, and young scholars |
-| [🔬 Postdocs / ECRs](postdocs/README.md) | Postdoctoral and early career researchers building independent careers |
-| [🧑‍🏫 Faculty / PI](faculty/README.md) | Research leaders and principal investigators running their own programs |
-| [💻 OSS maintainers](oss/README.md) | Open source maintainers and infrastructure projects |
-| [🚀 Indie builders / microgrants](indie/README.md) | Individual builders, founders, and small projects, with no institution required |
-
----
-
-## Quick Links
-
-- [All grants by domain](../domains/README.md)
-- [Grants by region](../regions/README.md)
-- [Grant writing resources](../reference/resources.md)
+- [Students and PhD candidates]({{ '/docs/audience/students/' | relative_url }})
+- [Postdocs and early-career researchers]({{ '/docs/audience/postdocs/' | relative_url }})
+- [Faculty and principal investigators]({{ '/docs/audience/faculty/' | relative_url }})
+- [Open-source maintainers]({{ '/docs/audience/oss/' | relative_url }})
+- [Independent researchers and builders]({{ '/docs/audience/indie/' | relative_url }})

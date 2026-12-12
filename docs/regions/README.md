@@ -1,43 +1,20 @@
 ---
-layout: default
-title: Grants by Region
-nav_order: 5
-has_children: true
-permalink: /docs/regions
+title: Browse by region
+permalink: /docs/regions/
 ---
 
-# Grants by Region
+A region can refer to where you live, the host institution or the project site. Also check Global for international programmes. Europe includes EU-tagged opportunities. The UK has a separate listing.
 
-Find grants available in your geographic location.
+## Explore opportunities
 
-## 🌍 Browse by Region
-
-| Region | What you'll find |
-|--------|------------------|
-| **[🌐 Global](./global/README.md)** | Open to all nationalities |
-| **[🇺🇸 United States](./us/README.md)** | Federal agencies & US foundations |
-| **[🇨🇦 Canada](./canada/README.md)** | Federal funding programs |
-| **[🇪🇺 Europe / EU](./eu/README.md)** | ERC, Marie Curie, Horizon Europe |
-| **[🇬🇧 United Kingdom](./uk/README.md)** | UKRI, Wellcome, Royal Society |
-| **[🇦🇺 Australia](./australia/README.md)** | ARC, NHMRC programs |
-| **[🌏 Asia-Pacific](./asia-pacific/README.md)** | Singapore, Japan, regional programs |
-
-## Quick Navigation
-
-- **Looking for global opportunities?** → [Global grants](./global/README.md)
-- **In the US?** → [US federal & foundation grants](./us/README.md)
-- **European researcher?** → [EU/Horizon grants](./eu/README.md) or [UK grants](./uk/README.md)
-- **Asia-Pacific?** → [Regional programs](./asia-pacific/README.md)
-
-## Organization by Career Stage
-
-Each region folder contains grants organized by audience:
-- **Faculty / PI** - Tenure-track and independent researchers
-- **Postdocs / ECRs** - Postdocs and early career researchers
-- **Students / PhD** - Graduate students and PhD candidates
-- **OSS Maintainers** - Open source software developers
-- **Indie Builders** - Independent researchers and microgrant seekers
-
----
-
-[← Back to Wiki Home](../Home.md) | [View All Grants](../README.md)
+- [Global]({{ '/docs/regions/global/' | relative_url }})
+- [Africa]({{ '/docs/regions/africa/' | relative_url }})
+- [Asia-Pacific]({{ '/docs/regions/asia-pacific/' | relative_url }})
+- [Australia]({{ '/docs/regions/australia/' | relative_url }})
+- [Canada]({{ '/docs/regions/canada/' | relative_url }})
+- [Europe]({{ '/docs/regions/europe/' | relative_url }})
+- [European Union]({{ '/docs/regions/eu/' | relative_url }})
+- [Latin America and the Caribbean]({{ '/docs/regions/latin-america/' | relative_url }})
+- [Middle East]({{ '/docs/regions/middle-east/' | relative_url }})
+- [United Kingdom]({{ '/docs/regions/uk/' | relative_url }})
+- [United States]({{ '/docs/regions/us/' | relative_url }})

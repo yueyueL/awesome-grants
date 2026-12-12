@@ -1,50 +1,8 @@
 ---
-layout: default
-title: Humanities & Arts
-parent: Grants by Domain
-nav_order: 7
-permalink: /docs/domains/humanities-arts
+title: Humanities and arts
+permalink: /docs/domains/humanities-arts/
+directory: true
+filters: "domains=Humanities+%26+Arts"
 ---
 
-# Humanities & Arts
-
-*History, philosophy, languages, arts, digital humanities*
-
----
-
-## Major Funding Sources
-
-### United States
-- NEH Fellowships
-
-### Europe / UK
-- ERC grants
-- British Academy Postdoctoral Fellowships
-- Marie Curie
-- Leverhulme Trust
-- UKRI Future Leaders
-
-### Asia-Pacific
-- ARC (Australia)
-- JSPS (Japan)
-- Inlaks Research and Travel Grant
-
----
-
-## By Career Stage
-
-### PhD Students
-Inlaks (for Indian students)
-
-### Postdocs
-Marie Curie, British Academy, NEH, Leverhulme
-
-### Early Career Faculty
-ERC Starting, UKRI Future Leaders
-
-### Established
-ERC Advanced
-
----
-
-[← Back to Grants by Domain](../README.md)
+Look for support for research time, archive visits and collaborations. Check whether creative work is eligible.
