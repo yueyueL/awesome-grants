@@ -11,7 +11,7 @@ python3 src/validate_data.py
 python3 -m unittest discover -s tests
 ```
 
-The generator checks the active inputs first. It updates the README directory, three static reference pages and both served datasets. The check mode compares the expected bytes without writing. The validator checks labels, links, dates, duplicates, report totals and both site copies. The tests use offline examples. Run `python3 src/validate_data.py --review` to surface elapsed cutoffs, dates in the next 14 days and listings last checked at least 180 days ago. The weekly job includes this list in its run summary.
+The generator checks the active inputs first. It updates the navigation line between the README markers, [full Markdown directory](../data/directory.md), three static reference pages and both served datasets. The README selections are edited by hand. The check mode compares the expected bytes without writing. The validator checks labels, links, dates, duplicates, report totals and both site copies. The tests use offline examples. Run `python3 src/validate_data.py --review` to surface elapsed cutoffs, dates in the next 14 days and listings last checked at least 180 days ago. The weekly job includes this list in its run summary.
 
 ## Refresh the funding feeds
 

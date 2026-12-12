@@ -26,7 +26,9 @@ python3 src/validate_data.py
 python3 -m unittest discover -s tests
 ```
 
-Commit the generated changes with your source record. The README below the directory marker, the funder index, the calendar, the feed dashboard and the public JSON copies are generated. The website’s filters read the same data. You do not need to run any network scraper for a curated change.
+Commit the generated changes with your source record. The generator updates the short navigation line in the README, the [complete directory](data/directory.md), funder index, calendar, feed dashboard and public JSON copies. You do not need to run any network scraper for a curated change.
+
+The README highlights a few examples in each category. If a featured programme changes, check its link and summary there too. Keep each entry to one line and give readers a concrete reason to follow the link.
 
 ## Update the site or a guide
 

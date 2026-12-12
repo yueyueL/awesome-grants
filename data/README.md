@@ -1,6 +1,6 @@
 # Directory data
 
-[grants.json](grants.json) is the editorial source. Each record describes one programme or a distinct call. Its position determines the default directory order. The first `type` determines the section in the GitHub list. All labels are searchable on the website.
+[grants.json](grants.json) is the editorial source. Each record describes one programme or a distinct call. Its position determines the default directory order. The first `type` determines the section in the [complete GitHub directory](directory.md). All labels are searchable on the website.
 
 ## Curated fields
 

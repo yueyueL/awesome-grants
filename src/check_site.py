@@ -41,12 +41,20 @@ def check_site():
                 if key != "past" and not any(value in g.get(key, []) for g in grants):
                     errors.append(f"{relative}: unknown preset {key}={value}")
 
-    readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    for href in re.findall(r"\]\(([^)]+)\)", readme):
-        if not urlsplit(href).scheme and not (ROOT / urlsplit(href).path).exists():
-            errors.append(f"README.md: missing file {href}")
-        if href.startswith(origin):
-            links.append(("README.md", href))
+    for source in ("README.md", "data/directory.md"):
+        path = ROOT / source
+        text = path.read_text(encoding="utf-8")
+        # GitHub strips punctuation but keeps both spaces in headings like "Prizes & Awards".
+        anchors = {re.sub(r"[^\w -]", "", title.lower()).replace(" ", "-")
+                   for title in re.findall(r"^##+ (.+)$", text, re.M)}
+        for href in re.findall(r"\]\(([^)]+)\)", text):
+            parts = urlsplit(href)
+            if href.startswith("#") and unquote(parts.fragment) not in anchors:
+                errors.append(f"{source}: unknown heading {href}")
+            elif not parts.scheme and not (path.parent / unquote(parts.path)).exists():
+                errors.append(f"{source}: missing file {href}")
+            if href.startswith(origin):
+                links.append((source, href))
 
     for source, href in links:
         parts = urlsplit(href)

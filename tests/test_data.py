@@ -3,7 +3,7 @@ import unittest
 from datetime import date
 from copy import deepcopy
 
-from src.enhanced_wiki_generator import calendar, link, outputs, readme
+from src.enhanced_wiki_generator import calendar, directory, link, outputs, readme
 from src.validate_data import read_data, REPORT, review_queue, unique_keys, validate, validate_report, valid_url
 
 
@@ -19,6 +19,22 @@ class DirectoryTests(unittest.TestCase):
     def test_publication_matches_sources(self):
         for path, expected in outputs().items():
             self.assertEqual(path.read_bytes(), expected.encode("utf-8"), str(path))
+
+    def test_refresh_preserves_readme_selections_and_links_to_full_directory(self):
+        original = "Intro\n<!-- directory:start -->\nOld tables\n<!-- directory:end -->\nHandwritten picks"
+        updated = readme(original, self.curated)
+        self.assertTrue(updated.startswith("Intro\n"))
+        self.assertTrue(updated.endswith("\nHandwritten picks"))
+        self.assertIn(f"[All {len(self.curated['grants'])} programmes](data/directory.md)", updated)
+        self.assertNotIn("Old tables", updated)
+        self.assertEqual(readme(updated, self.curated), updated)
+
+    def test_directory_lists_each_programme_once_even_with_multiple_types(self):
+        self.row["type"] = ["Research Project Grants", "Fellowships"]
+        rendered = directory(self.data)
+        self.assertIn("## Research Project Grants", rendered)
+        self.assertNotIn("## Fellowships", rendered)
+        self.assertEqual(rendered.count(link(self.row)), 1)
 
     def test_reject_malformed_grants(self):
         for item in [None, [], 3, "unexpected", {"region": [{}], "name": None, "url": "https://["}]:
