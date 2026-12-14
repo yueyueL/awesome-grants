@@ -30,6 +30,8 @@ For academic database access, ask your library about [GrantForward](https://www.
 
 The [student developer pack](https://education.github.com/pack) and [Azure for Students](https://azure.microsoft.com/en-us/free/students) cover selected developer and cloud services. For larger workloads, check [ACCESS allocations](https://allocations.access-ci.org/), [INCITE](https://www.alcf.anl.gov/science/incite-allocation-program) and [ALCC](https://science.osti.gov/ascr/Facilities/Accessing-ASCR-Facilities/ALCC). Record compute time separately from a cash budget.
 
+For a startup project, [Stack Credits](https://creditable.vc/startup-credits-by-stack) checks an npm or Python dependency file in your browser and points to relevant providers. Verify who pays for the service and whether the provider covers that usage before reducing your budget.
+
 ## Find institutional and industry routes
 
 - Ask your department about [Semiconductor Research Corporation scholarships](https://www.src.org/scholars/), the [GEM Fellowship](https://www.gemfellowship.org/gem-fellowship-program/) and the [Qualcomm Innovation Fellowship](https://www.qualcomm.com/research/university-relations/innovation-fellowship). Participating institutions and regions can change.
