@@ -1,14 +1,14 @@
 {
   "collection_info": {
-    "scraped_at": "2026-12-12T03:22:42+00:00",
-    "total_grants": 91,
+    "scraped_at": "2026-12-21T14:39:18+00:00",
+    "total_grants": 92,
     "grants_by_source": {
       "Grants.gov API": 50,
       "NSF RSS Feed": 16,
       "UKRI": 10,
       "Wellcome": 3,
       "NLnet": 1,
-      "FAPESP": 11
+      "FAPESP": 12
     },
     "successful_sources": [
       "Grants.gov API",
@@ -23,12 +23,117 @@
   },
   "grants": [
     {
+      "name": "EARLY STAGE INNOVATIONS SMALLSAT TECHNOLOGY PARTNERSHIPS (ESI26-STP)",
+      "organization": "NASA Headquarters",
+      "url": "https://www.grants.gov/search-results-detail/364455",
+      "source": "Grants.gov API",
+      "status": "posted",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
+      "opportunity_number": "NNH26ZTR001N-26ESI-B8",
+      "posted_date": "2026-12-18",
+      "deadline": "2027-01-19",
+      "agency_code": "NASA-HQ",
+      "category": [
+        "43.012"
+      ]
+    },
+    {
+      "name": "NSWCDD NEEC NOFO N00178-27-0001",
+      "organization": "NSWC Dahlgren",
+      "url": "https://www.grants.gov/search-results-detail/364422",
+      "source": "Grants.gov API",
+      "status": "posted",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
+      "opportunity_number": "N00178-27-0001",
+      "posted_date": "2026-12-17",
+      "deadline": "2027-01-30",
+      "agency_code": "DOD-ONR-SEA-N00178",
+      "category": [
+        "12.300"
+      ]
+    },
+    {
+      "name": "Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions",
+      "organization": "DOC NOAA - ERA Production",
+      "url": "https://www.grants.gov/search-results-detail/364424",
+      "source": "Grants.gov API",
+      "status": "posted",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
+      "opportunity_number": "NOAA-SEC-OED-2027-35058",
+      "posted_date": "2026-12-16",
+      "deadline": "2027-03-01",
+      "agency_code": "DOC-DOCNOAAERA",
+      "category": [
+        "11.008"
+      ]
+    },
+    {
+      "name": "Cooperative Agreement for Affiliated Partner with the South Florida and Caribbean Cooperative Ecosystem Studies Unit (CESU)",
+      "organization": "Geological Survey",
+      "url": "https://www.grants.gov/search-results-detail/364425",
+      "source": "Grants.gov API",
+      "status": "posted",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
+      "opportunity_number": "G27AS00091",
+      "posted_date": "2026-12-16",
+      "deadline": "2027-01-18",
+      "agency_code": "DOI-USGS1",
+      "category": [
+        "15.808"
+      ]
+    },
+    {
+      "name": "Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD)",
+      "organization": "Advanced Research Projects Agency Energy",
+      "url": "https://www.grants.gov/search-results-detail/364408",
+      "source": "Grants.gov API",
+      "status": "posted",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
+      "opportunity_number": "DE-FOA-0003669",
+      "posted_date": "2026-12-15",
+      "deadline": "2027-01-19",
+      "agency_code": "DOE-ARPAE",
+      "category": [
+        "81.135"
+      ]
+    },
+    {
+      "name": "Solid fuel Oxidation Leveraging Increased power and energy Density by Design SBIR/STTR (SOLIDD SBIR/STTR)",
+      "organization": "Advanced Research Projects Agency Energy",
+      "url": "https://www.grants.gov/search-results-detail/364409",
+      "source": "Grants.gov API",
+      "status": "posted",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
+      "opportunity_number": "DE-FOA-0003670",
+      "posted_date": "2026-12-15",
+      "deadline": "2027-01-19",
+      "agency_code": "DOE-ARPAE",
+      "category": [
+        "81.135"
+      ]
+    },
+    {
+      "name": "INnovations in Qubit Science for Fault Tolerant Quantum Computing (INQS)",
+      "organization": "Air Force Office of Scientific Research",
+      "url": "https://www.grants.gov/search-results-detail/364407",
+      "source": "Grants.gov API",
+      "status": "posted",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
+      "opportunity_number": "FA955027S003",
+      "posted_date": "2026-12-15",
+      "deadline": "2027-04-02",
+      "agency_code": "DOD-AFOSR",
+      "category": [
+        "12.800"
+      ]
+    },
+    {
       "name": "National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2027",
       "organization": "DOC NOAA - ERA Production",
       "url": "https://www.grants.gov/search-results-detail/364383",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "NOAA-NOS-OCM-2027-35150",
       "posted_date": "2026-12-11",
       "deadline": "2027-02-12",
@@ -43,7 +148,7 @@
       "url": "https://www.grants.gov/search-results-detail/363972",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "HHS-2027-ACL-NIDILRR-IFRE-0303",
       "posted_date": "2026-12-10",
       "deadline": "2027-02-08",
@@ -58,7 +163,7 @@
       "url": "https://www.grants.gov/search-results-detail/363971",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "HHS-2027-ACL-NIDILRR-IFDV-0304",
       "posted_date": "2026-12-10",
       "deadline": "2027-02-08",
@@ -73,7 +178,7 @@
       "url": "https://www.grants.gov/search-results-detail/364351",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "F27AS00018",
       "posted_date": "2026-12-07",
       "deadline": "2027-03-13",
@@ -88,15 +193,15 @@
       "url": "https://www.grants.gov/search-results-detail/364347",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "27-504",
       "posted_date": "2026-12-04",
       "deadline": "2027-02-01",
       "agency_code": "NSF",
       "category": [
+        "47.041",
         "47.049",
-        "12.800",
-        "47.041"
+        "12.800"
       ]
     },
     {
@@ -105,7 +210,7 @@
       "url": "https://www.grants.gov/search-results-detail/364341",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "27-503",
       "posted_date": "2026-12-03",
       "deadline": "2027-03-03",
@@ -130,7 +235,7 @@
       "url": "https://www.grants.gov/search-results-detail/364332",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "NNH26ZTR001N-27NIAC-A3",
       "posted_date": "2026-12-03",
       "deadline": "2027-04-22",
@@ -145,7 +250,7 @@
       "url": "https://www.grants.gov/search-results-detail/364330",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "DE-FOA-0003642",
       "posted_date": "2026-12-02",
       "deadline": "2027-02-02",
@@ -160,7 +265,7 @@
       "url": "https://www.grants.gov/search-results-detail/364305",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "G27AS00041",
       "posted_date": "2026-11-24",
       "deadline": "2027-01-08",
@@ -175,7 +280,7 @@
       "url": "https://www.grants.gov/search-results-detail/364304",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "NNH25ZDA001N-SBR",
       "posted_date": "2026-11-24",
       "deadline": "2027-03-19",
@@ -190,7 +295,7 @@
       "url": "https://www.grants.gov/search-results-detail/364302",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "NNH25ZDA001N-HFORT",
       "posted_date": "2026-11-23",
       "deadline": "2027-06-25",
@@ -205,7 +310,7 @@
       "url": "https://www.grants.gov/search-results-detail/364206",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "EDA-B2S-2027",
       "posted_date": "2026-11-20",
       "deadline": "2027-02-26",
@@ -220,7 +325,7 @@
       "url": "https://www.grants.gov/search-results-detail/364294",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "27-501",
       "posted_date": "2026-11-19",
       "agency_code": "NSF",
@@ -229,27 +334,12 @@
       ]
     },
     {
-      "name": "Cooperative Agreement for affiliated Partner with Californian Cooperative Ecosystem Studies Unit",
-      "organization": "Geological Survey",
-      "url": "https://www.grants.gov/search-results-detail/364288",
-      "source": "Grants.gov API",
-      "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
-      "opportunity_number": "G27AS00063",
-      "posted_date": "2026-11-18",
-      "deadline": "2026-12-18",
-      "agency_code": "DOI-USGS1",
-      "category": [
-        "15.808"
-      ]
-    },
-    {
       "name": "ROSES 2025: D.11 U.S. Contributions to Ariel Preparatory Science",
       "organization": "NASA Headquarters",
       "url": "https://www.grants.gov/search-results-detail/364280",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "NNH25ZDA001N-USCAPS",
       "posted_date": "2026-11-18",
       "deadline": "2027-02-18",
@@ -264,7 +354,7 @@
       "url": "https://www.grants.gov/search-results-detail/364265",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "G27AS00148",
       "posted_date": "2026-11-13",
       "deadline": "2027-02-17",
@@ -279,7 +369,7 @@
       "url": "https://www.grants.gov/search-results-detail/364255",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "26-510",
       "posted_date": "2026-11-12",
       "deadline": "2027-03-04",
@@ -294,7 +384,7 @@
       "url": "https://www.grants.gov/search-results-detail/364247",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "NNH26ZTR001N-26NSTGRO-B4",
       "posted_date": "2026-11-10",
       "deadline": "2027-03-18",
@@ -309,7 +399,7 @@
       "url": "https://www.grants.gov/search-results-detail/364244",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "DHS-27-061-COE-SUPP",
       "posted_date": "2026-11-09",
       "deadline": "2027-05-21",
@@ -324,7 +414,7 @@
       "url": "https://www.grants.gov/search-results-detail/364243",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "27-500",
       "posted_date": "2026-11-06",
       "deadline": "2027-01-29",
@@ -349,7 +439,7 @@
       "url": "https://www.grants.gov/search-results-detail/364221",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "NNH25ZDA001N-ATP",
       "posted_date": "2026-11-05",
       "deadline": "2027-02-03",
@@ -364,7 +454,7 @@
       "url": "https://www.grants.gov/search-results-detail/364231",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "G27AS00064",
       "posted_date": "2026-11-05",
       "deadline": "2027-01-05",
@@ -379,7 +469,7 @@
       "url": "https://www.grants.gov/search-results-detail/364194",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "G27AS00090",
       "posted_date": "2026-11-02",
       "deadline": "2026-12-23",
@@ -394,7 +484,7 @@
       "url": "https://www.grants.gov/search-results-detail/364196",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "G27AS00381",
       "posted_date": "2026-11-02",
       "deadline": "2027-02-01",
@@ -404,123 +494,126 @@
       ]
     },
     {
-      "name": "Established Program to Stimulate Competitive Research (EPSCoR) Basic Research",
-      "organization": "National Aeronautics and Space Administration",
-      "url": "https://www.grants.gov/search-results-detail/364188",
-      "source": "Grants.gov API",
-      "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
-      "opportunity_number": "NNH27ZHA001C",
-      "posted_date": "2026-10-30",
-      "deadline": "2027-02-01",
-      "agency_code": "NASA",
-      "category": [
-        "43.016"
-      ]
-    },
-    {
-      "name": "Cooperative Agreement for affiliated Partner with Colorado Plateau Cooperative Ecosystem Studies Unit",
-      "organization": "Geological Survey",
-      "url": "https://www.grants.gov/search-results-detail/364187",
-      "source": "Grants.gov API",
-      "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
-      "opportunity_number": "G27AS00046",
-      "posted_date": "2026-10-30",
-      "deadline": "2026-12-31",
-      "agency_code": "DOI-USGS1",
-      "category": [
-        "15.808"
-      ]
-    },
-    {
-      "name": "FY 2026 - 2028 Broad Agency Announcement (BAA), National Ocean Service",
-      "organization": "DOC NOAA - ERA Production",
-      "url": "https://www.grants.gov/search-results-detail/364142",
-      "source": "Grants.gov API",
-      "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
-      "opportunity_number": "NOAA-NOS-MB-2027-33927",
-      "posted_date": "2026-10-29",
-      "deadline": "2028-09-30",
-      "agency_code": "DOC-DOCNOAAERA",
-      "category": [
-        "11.015"
-      ]
-    },
-    {
-      "name": "AFRL/AFOSR Fiscal Year (FY) 2027 University Center for High-Speed Aerothermoelasticity",
-      "organization": "Air Force Office of Scientific Research",
-      "url": "https://www.grants.gov/search-results-detail/364172",
-      "source": "Grants.gov API",
-      "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
-      "opportunity_number": "FA955027S0001",
-      "posted_date": "2026-10-29",
-      "deadline": "2027-04-02",
-      "agency_code": "DOD-AFOSR",
-      "category": [
-        "12.800"
-      ]
-    },
-    {
-      "name": "AFRL/AFOSR-Taiwan NSTC Frontiers in Materials and Nanostructures: AI-Driven Discovery, Quantum Geometry, and Energy-Efficient Information Technologies 2027-2030",
-      "organization": "Air Force Office of Scientific Research",
-      "url": "https://www.grants.gov/search-results-detail/364165",
-      "source": "Grants.gov API",
-      "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
-      "opportunity_number": "FA955027S0002",
-      "posted_date": "2026-10-28",
-      "deadline": "2027-02-19",
-      "agency_code": "DOD-AFOSR",
-      "category": [
-        "12.800"
-      ]
-    },
-    {
-      "name": "Climate Program Office FY 2027 - Super Intelligence/Machine Learning Innovation to Advance NOAA's Earth System Science and Support Hazard Resilience",
-      "organization": "DOC NOAA - ERA Production",
-      "url": "https://www.grants.gov/search-results-detail/364160",
-      "source": "Grants.gov API",
-      "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
-      "opportunity_number": "NOAA-OAR-CPO-2027-33392",
-      "posted_date": "2026-10-27",
-      "deadline": "2027-02-09",
-      "agency_code": "DOC-DOCNOAAERA",
-      "category": [
-        "11.431"
-      ]
-    },
-    {
-      "name": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
+      "name": "Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)",
       "organization": "National Institutes of Health",
-      "url": "https://www.grants.gov/search-results-detail/361282",
+      "url": "https://www.grants.gov/search-results-detail/363826",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
-      "opportunity_number": "RFA-LM-28-003",
-      "posted_date": "2026-12-11",
-      "deadline": "2027-02-19",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
+      "opportunity_number": "RFA-MD-28-001",
+      "posted_date": "2026-12-17",
+      "deadline": "2027-05-28",
       "agency_code": "HHS-NIH11",
       "category": [
-        "93.LM2"
+        "93.2RE"
       ]
     },
     {
-      "name": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)",
+      "name": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)",
       "organization": "National Institutes of Health",
-      "url": "https://www.grants.gov/search-results-detail/361281",
+      "url": "https://www.grants.gov/search-results-detail/362722",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
-      "opportunity_number": "RFA-LM-28-004",
-      "posted_date": "2026-12-11",
-      "deadline": "2027-02-19",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
+      "opportunity_number": "PAR-28-096",
+      "posted_date": "2026-12-15",
+      "deadline": "2029-09-25",
       "agency_code": "HHS-NIH11",
       "category": [
-        "93.LM2"
+        "93.EB5"
+      ]
+    },
+    {
+      "name": "Centers of Excellence in Genomic Science (RM1 Clinical Trial Optional)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/360642",
+      "source": "Grants.gov API",
+      "status": "posted",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
+      "opportunity_number": "PAR-28-064",
+      "posted_date": "2026-12-15",
+      "deadline": "2029-06-27",
+      "agency_code": "HHS-NIH11",
+      "category": [
+        "93.HG1",
+        "93.24R",
+        "93.HDR"
+      ]
+    },
+    {
+      "name": "Interdisciplinary Research Networks to Advance Biomedical Research on Resilience and Health Optimization (U24 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/360645",
+      "source": "Grants.gov API",
+      "status": "posted",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
+      "opportunity_number": "RFA-AT-28-001",
+      "posted_date": "2026-12-15",
+      "deadline": "2027-06-01",
+      "agency_code": "HHS-NIH11",
+      "category": [
+        "93.474",
+        "93.AG3"
+      ]
+    },
+    {
+      "name": "Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Research Project Sites (U01 Clinical Trials Optional)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/358940",
+      "source": "Grants.gov API",
+      "status": "posted",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
+      "opportunity_number": "RFA-AA-28-008",
+      "posted_date": "2026-12-14",
+      "deadline": "2027-02-10",
+      "agency_code": "HHS-NIH11",
+      "category": [
+        "93.AA1"
+      ]
+    },
+    {
+      "name": "Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/361439",
+      "source": "Grants.gov API",
+      "status": "posted",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
+      "opportunity_number": "PAR-28-044",
+      "posted_date": "2026-12-14",
+      "deadline": "2029-09-25",
+      "agency_code": "HHS-NIH11",
+      "category": [
+        "93.CA2"
+      ]
+    },
+    {
+      "name": "Single Source for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Data Analysis Resource (U24 Clinical Trials Optional)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/358942",
+      "source": "Grants.gov API",
+      "status": "posted",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
+      "opportunity_number": "RFA-AA-28-010",
+      "posted_date": "2026-12-14",
+      "deadline": "2027-02-10",
+      "agency_code": "HHS-NIH11",
+      "category": [
+        "93.AA5"
+      ]
+    },
+    {
+      "name": "Single Source for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Administrative Resource (U24 Clinical Trials Optional)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/358941",
+      "source": "Grants.gov API",
+      "status": "posted",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
+      "opportunity_number": "RFA-AA-28-009",
+      "posted_date": "2026-12-14",
+      "deadline": "2027-02-10",
+      "agency_code": "HHS-NIH11",
+      "category": [
+        "93.AA5"
       ]
     },
     {
@@ -529,7 +622,7 @@
       "url": "https://www.grants.gov/search-results-detail/361284",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "RFA-LM-28-002",
       "posted_date": "2026-12-11",
       "deadline": "2027-02-19",
@@ -544,7 +637,7 @@
       "url": "https://www.grants.gov/search-results-detail/362950",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "RFA-AI-28-007",
       "posted_date": "2026-12-11",
       "deadline": "2027-05-28",
@@ -559,7 +652,7 @@
       "url": "https://www.grants.gov/search-results-detail/363217",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "RFA-MD-27-001",
       "posted_date": "2026-12-11",
       "deadline": "2027-01-29",
@@ -574,7 +667,7 @@
       "url": "https://www.grants.gov/search-results-detail/360582",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "RFA-HD-28-007",
       "posted_date": "2026-12-11",
       "deadline": "2027-06-01",
@@ -584,12 +677,42 @@
       ]
     },
     {
+      "name": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/361282",
+      "source": "Grants.gov API",
+      "status": "posted",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
+      "opportunity_number": "RFA-LM-28-003",
+      "posted_date": "2026-12-11",
+      "deadline": "2027-02-19",
+      "agency_code": "HHS-NIH11",
+      "category": [
+        "93.LM2"
+      ]
+    },
+    {
+      "name": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)",
+      "organization": "National Institutes of Health",
+      "url": "https://www.grants.gov/search-results-detail/361281",
+      "source": "Grants.gov API",
+      "status": "posted",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
+      "opportunity_number": "RFA-LM-28-004",
+      "posted_date": "2026-12-11",
+      "deadline": "2027-02-19",
+      "agency_code": "HHS-NIH11",
+      "category": [
+        "93.LM2"
+      ]
+    },
+    {
       "name": "High-Priority Research in Tobacco Regulatory Science (R01 Clinical Trial Optional)",
       "organization": "National Institutes of Health",
       "url": "https://www.grants.gov/search-results-detail/360546",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "RFA-OD-27-007",
       "posted_date": "2026-12-10",
       "deadline": "2028-02-11",
@@ -606,7 +729,7 @@
       "url": "https://www.grants.gov/search-results-detail/361831",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "RFA-AI-28-030",
       "posted_date": "2026-12-08",
       "deadline": "2027-03-08",
@@ -621,7 +744,7 @@
       "url": "https://www.grants.gov/search-results-detail/360622",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "RFA-DK-28-215",
       "posted_date": "2026-12-07",
       "deadline": "2027-02-10",
@@ -636,7 +759,7 @@
       "url": "https://www.grants.gov/search-results-detail/360621",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "RFA-DK-28-212",
       "posted_date": "2026-12-07",
       "deadline": "2027-03-05",
@@ -651,7 +774,7 @@
       "url": "https://www.grants.gov/search-results-detail/361452",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "RFA-NS-28-015",
       "posted_date": "2026-12-07",
       "deadline": "2027-02-19",
@@ -667,7 +790,7 @@
       "url": "https://www.grants.gov/search-results-detail/361451",
       "source": "Grants.gov API",
       "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
+      "scraped_at": "2026-12-21T14:39:06+00:00",
       "opportunity_number": "RFA-NS-28-018",
       "posted_date": "2026-12-07",
       "deadline": "2027-10-21",
@@ -678,153 +801,12 @@
       ]
     },
     {
-      "name": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)",
-      "organization": "National Institutes of Health",
-      "url": "https://www.grants.gov/search-results-detail/358821",
-      "source": "Grants.gov API",
-      "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
-      "opportunity_number": "RFA-AA-28-005",
-      "posted_date": "2026-12-07",
-      "deadline": "2027-02-10",
-      "agency_code": "HHS-NIH11",
-      "category": [
-        "93.AA5"
-      ]
-    },
-    {
-      "name": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)",
-      "organization": "National Institutes of Health",
-      "url": "https://www.grants.gov/search-results-detail/358826",
-      "source": "Grants.gov API",
-      "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
-      "opportunity_number": "RFA-AA-28-006",
-      "posted_date": "2026-12-07",
-      "deadline": "2027-02-10",
-      "agency_code": "HHS-NIH11",
-      "category": [
-        "93.AA5"
-      ]
-    },
-    {
-      "name": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)",
-      "organization": "National Institutes of Health",
-      "url": "https://www.grants.gov/search-results-detail/358827",
-      "source": "Grants.gov API",
-      "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
-      "opportunity_number": "RFA-AA-28-007",
-      "posted_date": "2026-12-07",
-      "deadline": "2027-02-10",
-      "agency_code": "HHS-NIH11",
-      "category": [
-        "93.AA1"
-      ]
-    },
-    {
-      "name": "BRAIN Initiative: Brain Behavior Quantification and Synchronization – Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)",
-      "organization": "National Institutes of Health",
-      "url": "https://www.grants.gov/search-results-detail/361205",
-      "source": "Grants.gov API",
-      "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
-      "opportunity_number": "RFA-DA-28-014",
-      "posted_date": "2026-12-07",
-      "deadline": "2028-10-13",
-      "agency_code": "HHS-NIH11",
-      "category": [
-        "93.AGR",
-        "93.473",
-        "93.BZ1",
-        "93.DA1",
-        "93.00S",
-        "93.24R",
-        "93.543"
-      ]
-    },
-    {
-      "name": "NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System (U01 Clinical Trial Not Allowed)",
-      "organization": "National Institutes of Health",
-      "url": "https://www.grants.gov/search-results-detail/362313",
-      "source": "Grants.gov API",
-      "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
-      "opportunity_number": "RFA-DA-28-015",
-      "posted_date": "2026-12-07",
-      "deadline": "2027-02-09",
-      "agency_code": "HHS-NIH11",
-      "category": [
-        "93.AGR",
-        "93.24R",
-        "93.DE1",
-        "93.BZ1",
-        "93.DA1",
-        "93.ESR",
-        "93.543"
-      ]
-    },
-    {
-      "name": "Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)",
-      "organization": "National Institutes of Health",
-      "url": "https://www.grants.gov/search-results-detail/359073",
-      "source": "Grants.gov API",
-      "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
-      "opportunity_number": "PAR-28-102",
-      "posted_date": "2026-12-07",
-      "deadline": "2029-10-15",
-      "agency_code": "HHS-NIH11",
-      "category": [
-        "93.AR1",
-        "93.ADR",
-        "93.HG1",
-        "93.DC1",
-        "93.ESR",
-        "93.NR1",
-        "93.HL2",
-        "93.00S",
-        "93.8RP",
-        "93.AGR"
-      ]
-    },
-    {
-      "name": "NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed)",
-      "organization": "National Institutes of Health",
-      "url": "https://www.grants.gov/search-results-detail/362276",
-      "source": "Grants.gov API",
-      "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
-      "opportunity_number": "PAR-28-069",
-      "posted_date": "2026-12-07",
-      "deadline": "2029-02-15",
-      "agency_code": "HHS-NIH11",
-      "category": [
-        "93.CA5"
-      ]
-    },
-    {
-      "name": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)",
-      "organization": "National Institutes of Health",
-      "url": "https://www.grants.gov/search-results-detail/363052",
-      "source": "Grants.gov API",
-      "status": "posted",
-      "scraped_at": "2026-12-12T03:22:26+00:00",
-      "opportunity_number": "RFA-DK-28-112",
-      "posted_date": "2026-12-07",
-      "deadline": "2030-05-30",
-      "agency_code": "HHS-NIH11",
-      "category": [
-        "93.KRC"
-      ]
-    },
-    {
       "name": "Physics Frontiers Centers (PFC)",
       "organization": "National Science Foundation",
       "url": "https://www.nsf.gov/funding/opportunities/pfc-physics-frontiers-centers",
       "source": "NSF RSS Feed",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:29+00:00",
+      "scraped_at": "2026-12-21T14:39:08+00:00",
       "posted_date": "2026-11-20",
       "description": "Supports ambitious and complex research requiring concentrated effort by large teams with multiple areas of expertise and specialized infrastructure."
     },
@@ -834,7 +816,7 @@
       "url": "https://www.nsf.gov/funding/opportunities/dcl-supplemental-funding-requests-support-super-intelligence-si",
       "source": "NSF RSS Feed",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:29+00:00",
+      "scraped_at": "2026-12-21T14:39:08+00:00",
       "posted_date": "2026-10-27",
       "description": "Invites supplemental funding requests from current awardees in the STEM Education (EDU) and Technology, Innovation and Partnerships (TIP) Directorates to support the Presidential SI Challenge."
     },
@@ -844,7 +826,7 @@
       "url": "https://www.nsf.gov/funding/opportunities/astro-innovations-astronomical-sciences-innovations",
       "source": "NSF RSS Feed",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:29+00:00",
+      "scraped_at": "2026-12-21T14:39:08+00:00",
       "posted_date": "2026-09-25",
       "description": "Supports large-scale astronomical science projects, research facilities, and infrastructure development, as well as expanded access to telescopes, scientific instruments, observing time, and data resources for the U.S. astronomical research community."
     },
@@ -854,7 +836,7 @@
       "url": "https://www.nsf.gov/funding/opportunities/astro-core-astronomical-sciences-core-research",
       "source": "NSF RSS Feed",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:29+00:00",
+      "scraped_at": "2026-12-21T14:39:08+00:00",
       "posted_date": "2026-09-21",
       "description": "Supports individual investigators and collaborative research groups. Includes observational, theoretical, laboratory, and archival data studies in astronomy and astrophysics."
     },
@@ -864,7 +846,7 @@
       "url": "https://www.nsf.gov/funding/opportunities/ati-astronomical-sciences-technology-instrumentation",
       "source": "NSF RSS Feed",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:29+00:00",
+      "scraped_at": "2026-12-21T14:39:08+00:00",
       "posted_date": "2026-09-21",
       "description": "Supports the development of advanced technologies and instrumentation for use in ground-based astronomy and astrophysics."
     },
@@ -874,7 +856,7 @@
       "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program",
       "source": "NSF RSS Feed",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:29+00:00",
+      "scraped_at": "2026-12-21T14:39:08+00:00",
       "posted_date": "2026-08-25",
       "description": "Supports outstanding graduate students in NSF-supported science, technology, engineering, and mathematics (STEM) disciplines who are pursuing research-based master's and doctoral degrees at accredited, nonprofit U.S. institutions of higher education."
     },
@@ -884,7 +866,7 @@
       "url": "https://www.nsf.gov/funding/opportunities/cmmt-condensed-matter-materials-theory",
       "source": "NSF RSS Feed",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:29+00:00",
+      "scraped_at": "2026-12-21T14:39:08+00:00",
       "posted_date": "2026-08-19",
       "description": "Supports foundational theoretical research on hard and soft materials and related phenomena; the development of associated analytical, computational and data-centric techniques; and develops predictive materials-specific theory, simulation, and modeling."
     },
@@ -894,7 +876,7 @@
       "url": "https://www.nsf.gov/funding/opportunities/ms-frg-mathematical-sciences-focused-research-groups",
       "source": "NSF RSS Feed",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:29+00:00",
+      "scraped_at": "2026-12-21T14:39:08+00:00",
       "posted_date": "2026-08-14",
       "description": "Supports projects submitted by collaborative groups proposing to employ innovative methods to solve specific, major challenges in mathematics and statistics."
     },
@@ -904,7 +886,7 @@
       "url": "https://www.nsf.gov/funding/opportunities/ms-rtg-mathematical-sciences-research-training-groups",
       "source": "NSF RSS Feed",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:29+00:00",
+      "scraped_at": "2026-12-21T14:39:08+00:00",
       "posted_date": "2026-08-14",
       "description": "Supports efforts to strengthen the STEM workforce by improving graduate student research training and professional development."
     },
@@ -914,7 +896,7 @@
       "url": "https://www.nsf.gov/funding/opportunities/bi-bioinnovation-infrastructure",
       "source": "NSF RSS Feed",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:29+00:00",
+      "scraped_at": "2026-12-21T14:39:08+00:00",
       "posted_date": "2026-08-14",
       "description": "Supports investigations into the functional genomic complexity of life and the development of tools, data and technologies to drive biological discovery."
     },
@@ -924,7 +906,7 @@
       "url": "https://www.nsf.gov/funding/opportunities/fl-foundations-life",
       "source": "NSF RSS Feed",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:29+00:00",
+      "scraped_at": "2026-12-21T14:39:08+00:00",
       "posted_date": "2026-08-14",
       "description": "Supports fundamental research to understand the natural and synthetic molecules, cells and physiology that build living things."
     },
@@ -934,7 +916,7 @@
       "url": "https://www.nsf.gov/funding/opportunities/ls-living-systems",
       "source": "NSF RSS Feed",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:29+00:00",
+      "scraped_at": "2026-12-21T14:39:08+00:00",
       "posted_date": "2026-08-14",
       "description": "Supports investigation of how species evolve, interact and shape Earth's biodiverse ecosystems."
     },
@@ -944,7 +926,7 @@
       "url": "https://www.nsf.gov/funding/opportunities/expeditions-expeditions-computing",
       "source": "NSF RSS Feed",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:29+00:00",
+      "scraped_at": "2026-12-21T14:39:08+00:00",
       "posted_date": "2026-08-13",
       "description": "Supports large, multidisciplinary teams pursuing ambitious, long-term foundational research to drive transformative advances in computing, information science and engineering."
     },
@@ -954,7 +936,7 @@
       "url": "https://www.nsf.gov/funding/opportunities/efri-wbc-emerging-frontiers-research-innovation-efri-wave-based",
       "source": "NSF RSS Feed",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:29+00:00",
+      "scraped_at": "2026-12-21T14:39:08+00:00",
       "posted_date": "2026-08-13",
       "description": "Supports foundational and transformative research to develop new computing approaches that harness wave dynamics, from exploratory concepts to larger multidisciplinary projects."
     },
@@ -964,7 +946,7 @@
       "url": "https://www.nsf.gov/funding/opportunities/mps-physics-mps-physics-research-programs",
       "source": "NSF RSS Feed",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:29+00:00",
+      "scraped_at": "2026-12-21T14:39:08+00:00",
       "posted_date": "2026-08-13",
       "description": "Supports multiple research programs at the frontiers of discovery in physics."
     },
@@ -974,9 +956,54 @@
       "url": "https://www.nsf.gov/funding/opportunities/mps-astro-mps-astronomical-sciences-research-programs",
       "source": "NSF RSS Feed",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:29+00:00",
+      "scraped_at": "2026-12-21T14:39:08+00:00",
       "posted_date": "2026-08-13",
       "description": "Supports individual investigators and collaborative research groups. Includes observational, theoretical, laboratory and archival data studies in astronomy and astrophysics. Supports individual investigators and collaborative research groups. Includes observational, theoretical, laboratory and archival data studies in astronomy and astrophysics."
+    },
+    {
+      "name": "Commercialising Knowledge Assets Fund (CKAF) spring 2027",
+      "organization": "Innovate UK",
+      "url": "https://www.ukri.org/opportunity/commercialising-knowledge-assets-fund-ckaf-spring-2027/",
+      "source": "UKRI",
+      "status": "open",
+      "scraped_at": "2026-12-21T14:39:11+00:00",
+      "description": "UK registered government research organisations can apply for grants from £50,000 up to £250,000 to move viable public sector knowledge assets towards commercial readiness. This funding is provided by the Government Office for Technology Transfer (GOTT).",
+      "deadline": "2027-04-27",
+      "deadline_note": "27 April 2027 11:00am UK time"
+    },
+    {
+      "name": "Tackle group-based child sexual exploitation and abuse",
+      "organization": "Economic and Social Research Council (ESRC)",
+      "url": "https://www.ukri.org/opportunity/tackle-group-based-child-sexual-exploitation-and-abuse/",
+      "source": "UKRI",
+      "status": "open",
+      "scraped_at": "2026-12-21T14:39:11+00:00",
+      "description": "Apply for funding to tackle group-based child sexual exploitation and abuse. This funding opportunity comes as a direct response to recommendation 10 of Baroness Casey of Blackstock’s National Audit on Group-Based Child Sexual Exploitation and Abuse. You must be based at a UK research organisation eligible for ESRC funding.",
+      "deadline": "2027-02-09",
+      "deadline_note": "9 February 2027 4:00pm UK time"
+    },
+    {
+      "name": "UKRI: Sustainable efficiencies in urban environments",
+      "organization": "Natural Environment Research Council (NERC), UK Research and Innovation",
+      "url": "https://www.ukri.org/opportunity/ukri-sustainable-efficiencies-in-urban-environments/",
+      "source": "UKRI",
+      "status": "open",
+      "scraped_at": "2026-12-21T14:39:11+00:00",
+      "description": "Apply for funding to deliver collaborative research projects in urban climate adaptation and resilience with partners from China to promote sustainable efficiencies in urban environments across the UK and China. You must be based at a UK research organisation eligible for UKRI funding.",
+      "deadline": "2027-04-28",
+      "deadline_note": "28 April 2027 4:00pm UK time",
+      "amount": "Up to £1,250,000"
+    },
+    {
+      "name": "DiRAC and GridPP8 funding review",
+      "organization": "Science and Technology Facilities Council (STFC)",
+      "url": "https://www.ukri.org/opportunity/dirac-and-gridpp8-funding-review/",
+      "source": "UKRI",
+      "status": "open",
+      "scraped_at": "2026-12-21T14:39:11+00:00",
+      "description": "Apply for funding to support the DiRAC and GridPP8 computing services. You must be based at a UK research organisation eligible for STFC funding.",
+      "deadline": "2027-03-18",
+      "deadline_note": "18 March 2027 4:00pm UK time"
     },
     {
       "name": "2638: Engineering Biology Value Chain Growth Fund: Pilot",
@@ -984,7 +1011,7 @@
       "url": "https://www.ukri.org/opportunity/2638-engineering-biology-value-chain-growth-fund-pilot/",
       "source": "UKRI",
       "status": "open",
-      "scraped_at": "2026-12-12T03:22:33+00:00",
+      "scraped_at": "2026-12-21T14:39:11+00:00",
       "deadline": "2027-02-17",
       "deadline_note": "17 February 2027 11:00am UK time"
     },
@@ -994,7 +1021,7 @@
       "url": "https://www.ukri.org/opportunity/is8-life-sciences-uk-first-in-disease-accelerator-networks-ukfan/",
       "source": "UKRI",
       "status": "open",
-      "scraped_at": "2026-12-12T03:22:33+00:00",
+      "scraped_at": "2026-12-21T14:39:11+00:00",
       "description": "Apply for funding to establish a UK First-in-Disease Accelerator Network (UKFAN). UKFAN will bring together academic, clinical and industry expertise to overcome translational bottlenecks, de-risk innovation and accelerate the development of new health technologies.",
       "deadline": "2027-02-25",
       "deadline_note": "25 February 2027 4:00pm UK time",
@@ -1006,7 +1033,7 @@
       "url": "https://www.ukri.org/opportunity/engineering-biology-infrastructure-scale-up-fund-phase-one-design/",
       "source": "UKRI",
       "status": "open",
-      "scraped_at": "2026-12-12T03:22:33+00:00",
+      "scraped_at": "2026-12-21T14:39:11+00:00",
       "description": "UK registered businesses, academics or research and technology organisations can apply for a share of up to £6 million for phase one of the Engineering Biology Infrastructure Programme Scale-up Fund. This funding is part of UK Research and Innovation’s Engineering Biology Priority Programme.",
       "deadline": "2027-02-03",
       "deadline_note": "3 February 2027 11:00am UK time"
@@ -1017,7 +1044,7 @@
       "url": "https://www.ukri.org/opportunity/doctoral-focal-award-ukri-venture-doctorates-full-stage/",
       "source": "UKRI",
       "status": "open",
-      "scraped_at": "2026-12-12T03:22:33+00:00",
+      "scraped_at": "2026-12-21T14:39:11+00:00",
       "description": "Apply for funding to deliver entrepreneurship-focused doctoral training. Applications can be led by organisations with standard or non-standard eligibility. This is an invite-only funding opportunity.",
       "deadline": "2027-03-16",
       "deadline_note": "16 March 2027 4:00pm UK time"
@@ -1028,7 +1055,7 @@
       "url": "https://www.ukri.org/opportunity/full-adopt-grant-round-11/",
       "source": "UKRI",
       "status": "open",
-      "scraped_at": "2026-12-12T03:22:33+00:00",
+      "scraped_at": "2026-12-21T14:39:11+00:00",
       "description": "Farming, growing or forestry businesses based in England can apply for a share of up to £5 million for on-farm trial and demonstration projects, to improve adoption of new ideas or solutions in the agricultural sector.",
       "deadline": "2027-02-03",
       "deadline_note": "3 February 2027 11:00am UK time"
@@ -1039,58 +1066,11 @@
       "url": "https://www.ukri.org/opportunity/engineering-biology-programme-foundational-technology-hubs/",
       "source": "UKRI",
       "status": "open",
-      "scraped_at": "2026-12-12T03:22:33+00:00",
+      "scraped_at": "2026-12-21T14:39:11+00:00",
       "description": "Apply for funding to establish a flagship interdisciplinary engineering biology research and innovation programme aimed at developing transformative foundational tools, technologies and platforms that tackle design-build-test-learn bottlenecks to accelerate innovation. You must be based at an organisation eligible for UKRI funding.",
       "deadline": "2027-03-16",
       "deadline_note": "16 March 2027 4:00pm UK time",
       "amount": "Up to £12,000,000"
-    },
-    {
-      "name": "UKRI Research on Research Security Hub",
-      "organization": "UK Research and Innovation",
-      "url": "https://www.ukri.org/opportunity/ukri-research-on-research-security-hub/",
-      "source": "UKRI",
-      "status": "open",
-      "scraped_at": "2026-12-12T03:22:33+00:00",
-      "description": "Apply for funding for a UK Research on Research Security Hub that convenes researchers from social sciences, STEM and security studies with research administrators and technicians to tackle key research security challenges. You must be based at a UK research organisation eligible for UKRI funding.",
-      "deadline": "2027-02-23",
-      "deadline_note": "23 February 2027 4:00pm UK time",
-      "amount": "Up to £6,250,000"
-    },
-    {
-      "name": "UKRI R&D Missions Accelerator Programme: improving justice pathways for victim survivors of VAWG",
-      "organization": "UK Research and Innovation",
-      "url": "https://www.ukri.org/opportunity/ukri-rd-missions-accelerator-programme-improving-justice-pathways-for-victim-survivors-of-vawg/",
-      "source": "UKRI",
-      "status": "open",
-      "scraped_at": "2026-12-12T03:22:33+00:00",
-      "description": "Apply to develop a Research & Innovation Consortium that will use a whole-system approach to improve victim-survivor engagement with the criminal justice system, reducing barriers from first disclosure through to court outcomes and tackle attrition across the justice pathway for victims of VAWG.",
-      "deadline": "2027-03-04",
-      "deadline_note": "4 March 2027 4:00pm UK time",
-      "amount": "Up to £3,600,000"
-    },
-    {
-      "name": "Engineering Biology Programme: mission hubs",
-      "organization": "UK Research and Innovation",
-      "url": "https://www.ukri.org/opportunity/engineering-biology-programme-mission-hubs/",
-      "source": "UKRI",
-      "status": "open",
-      "scraped_at": "2026-12-12T03:22:33+00:00",
-      "description": "Apply for funding to pursue a flagship applied research and innovation programme aimed at harnessing engineering biology to address major industrial and societal challenges through a mission focus. You must be based at an organisation eligible for UKRI funding.",
-      "deadline": "2027-03-16",
-      "deadline_note": "16 March 2027 4:00pm UK time",
-      "amount": "Up to £15,000,000"
-    },
-    {
-      "name": "Increasing energy efficiency of AI systems strand one",
-      "organization": "Innovate UK",
-      "url": "https://www.ukri.org/opportunity/increasing-energy-efficiency-of-ai-systems-strand-one/",
-      "source": "UKRI",
-      "status": "open",
-      "scraped_at": "2026-12-12T03:22:33+00:00",
-      "description": "This competition is open to start ups, spin-outs, universities and UK registered small and medium-sized enterprises. Research organisations and research technology organisations applying for this competition must provide a clear plan on how they will commercialise or spin-out products.",
-      "deadline": "2027-01-20",
-      "deadline_note": "20 January 2027 11:00am UK time"
     },
     {
       "name": "Wellcome Early-Career Awards",
@@ -1098,7 +1078,7 @@
       "url": "https://wellcome.org/research-funding/schemes/wellcome-early-career-awards",
       "source": "Wellcome",
       "status": "apply anytime",
-      "scraped_at": "2026-12-12T03:22:35+00:00",
+      "scraped_at": "2026-12-21T14:39:13+00:00",
       "description": "This scheme provides funding for early-career researchers from any discipline who are ready to develop their research identity. Through innovative projects, they will deliver shifts in understanding related to human life, health and wellbeing. By the end of the award, they will be ready to lead their own independent research programme.",
       "amount": "Your salary and up to £400,000 for research expenses. Certain costs do not count towards the £400,000 research expenses limit. Check 'Research costs we'll cover' for more information."
     },
@@ -1108,7 +1088,7 @@
       "url": "https://wellcome.org/research-funding/schemes/wellcome-career-development-awards",
       "source": "Wellcome",
       "status": "apply anytime",
-      "scraped_at": "2026-12-12T03:22:35+00:00",
+      "scraped_at": "2026-12-21T14:39:13+00:00",
       "description": "This scheme provides funding for mid-career researchers who have the potential to be international research leaders. They will develop their research capabilities, drive innovative programmes of work and deliver significant shifts in understanding related to human life, health and wellbeing.",
       "amount": "You should ask for the resources you need for your research programme – see the 'Research costs we'll cover' section on this page. You will need to work with your organisation to justify your request in the context of the support they will provide. The annual expenditure for a Career Development Award is usually below £250,000 excluding the applicant’s salary. Applications above this value will be subject to additional scrutiny."
     },
@@ -1118,7 +1098,7 @@
       "url": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
       "source": "Wellcome",
       "status": "apply anytime",
-      "scraped_at": "2026-12-12T03:22:35+00:00",
+      "scraped_at": "2026-12-21T14:39:13+00:00",
       "description": "This scheme provides funding for established researchers and teams from any discipline who want to pursue bold and creative research ideas to deliver significant shifts in understanding related to human life, health and wellbeing.",
       "amount": "You should ask for the resources you need for your research programme – see the 'Research costs we'll cover' section on this page. You will need to justify this in your application. The average size of a Discovery Award is £3.5 million. Applications above £5 million will be subject to additional scrutiny."
     },
@@ -1128,7 +1108,7 @@
       "url": "https://nlnet.nl/propose/",
       "source": "NLnet",
       "status": "open",
-      "scraped_at": "2026-12-12T03:22:38+00:00",
+      "scraped_at": "2026-12-21T14:39:15+00:00",
       "deadline": "2027-01-03",
       "deadline_note": "Next deadline: January 3rd 2027 12:00 CET (noon)",
       "description": "Funds on this application form: Restack Fund, CodeSupply Fund, Other / open call."
@@ -1139,7 +1119,7 @@
       "url": "https://fapesp.br/18498",
       "source": "FAPESP",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:42+00:00",
+      "scraped_at": "2026-12-21T14:39:18+00:00",
       "deadline": "2027-01-06",
       "description": "Proposal submission deadline: Jan 6, 2027"
     },
@@ -1149,7 +1129,7 @@
       "url": "https://fapesp.br/18434",
       "source": "FAPESP",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:42+00:00",
+      "scraped_at": "2026-12-21T14:39:18+00:00",
       "deadline": "2027-01-13",
       "description": "Deadline for full proposal submission (only framed proposals): Jan 13, 2027"
     },
@@ -1159,9 +1139,19 @@
       "url": "https://fapesp.br/18515",
       "source": "FAPESP",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:42+00:00",
+      "scraped_at": "2026-12-21T14:39:18+00:00",
       "deadline": "2027-01-26",
       "description": "Deadline for pre-proposal submission: Jan 26, 2027"
+    },
+    {
+      "name": "Regular Innovation Grant - Technological Initiation: IT (Technological Initiation) FAPESP Scholarship",
+      "organization": "São Paulo Research Foundation (FAPESP)",
+      "url": "https://fapesp.br/18570",
+      "source": "FAPESP",
+      "status": "notice",
+      "scraped_at": "2026-12-21T14:39:18+00:00",
+      "deadline": "2027-01-29",
+      "description": "Deadline for proposal submission: Jan 29, 2027"
     },
     {
       "name": "Joint Call for Proposals FAPESP / CONFAP / RAMP (Raw Materials Partnership for the Green and Digital Transition)",
@@ -1169,7 +1159,7 @@
       "url": "https://fapesp.br/18256",
       "source": "FAPESP",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:42+00:00",
+      "scraped_at": "2026-12-21T14:39:18+00:00",
       "deadline": "2027-02-15",
       "description": "Closing date for full proposal submission: Feb 15, 2027"
     },
@@ -1179,7 +1169,7 @@
       "url": "https://fapesp.br/18444",
       "source": "FAPESP",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:42+00:00",
+      "scraped_at": "2026-12-21T14:39:18+00:00",
       "deadline": "2027-02-22",
       "description": "Deadline for submission of full proposals: Feb 22, 2027"
     },
@@ -1189,7 +1179,7 @@
       "url": "https://fapesp.br/18407",
       "source": "FAPESP",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:42+00:00",
+      "scraped_at": "2026-12-21T14:39:18+00:00",
       "deadline": "2027-02-22",
       "description": "Deadline for proposals submission: Feb 22, 2027 (2nd Edition)"
     },
@@ -1199,7 +1189,7 @@
       "url": "https://fapesp.br/18456",
       "source": "FAPESP",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:42+00:00",
+      "scraped_at": "2026-12-21T14:39:18+00:00",
       "deadline": "2027-02-22",
       "description": "Deadline for submitting full proposal: Feb 22, 2027"
     },
@@ -1209,7 +1199,7 @@
       "url": "https://fapesp.br/18238",
       "source": "FAPESP",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:42+00:00",
+      "scraped_at": "2026-12-21T14:39:18+00:00",
       "deadline": "2027-02-26",
       "description": "Deadline for proposal submission: Feb 26, 2027 (2nd Cycle)"
     },
@@ -1219,7 +1209,7 @@
       "url": "https://fapesp.br/18457",
       "source": "FAPESP",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:42+00:00",
+      "scraped_at": "2026-12-21T14:39:18+00:00",
       "deadline": "2027-03-04",
       "description": "Deadline for proposal submission: Mar 4, 2027"
     },
@@ -1229,7 +1219,7 @@
       "url": "https://fapesp.br/18531",
       "source": "FAPESP",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:42+00:00",
+      "scraped_at": "2026-12-21T14:39:18+00:00",
       "deadline": "2027-03-30",
       "description": "Deadline for submission: Mar 30, 2027"
     },
@@ -1239,7 +1229,7 @@
       "url": "https://fapesp.br/18367",
       "source": "FAPESP",
       "status": "notice",
-      "scraped_at": "2026-12-12T03:22:42+00:00",
+      "scraped_at": "2026-12-21T14:39:18+00:00",
       "deadline": "2027-04-01",
       "description": "Deadline for submission of the full proposal: Apr 1, 2027"
     }
