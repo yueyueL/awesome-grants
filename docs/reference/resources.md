@@ -8,7 +8,7 @@ Use these starting points to check a call, find a host or plan a proposal. Some 
 ## Find current calls
 
 - **United States** — [Grants.gov](https://grants.gov/), [NSF funding](https://www.nsf.gov/funding/) and the [NIH Guide](https://grants.nih.gov/funding/searchguide/).
-- **Europe** — [EU Funding & Tenders](https://ec.europa.eu/info/funding-tenders/opportunities/portal/) for calls and partner searches, and [UKRI](https://www.ukri.org/apply-for-funding/) for UK research councils.
+- **Europe** — [EU Funding & Tenders](https://ec.europa.eu/info/funding-tenders/opportunities/portal/) for calls and partner searches, and [UKRI](https://www.ukri.org/apply-for-funding/) for UK research councils. For AI work in the Netherlands, [this overview](https://eleven.founden.co/compute-and-funding) sorts compute and funding by who may apply: one person, a small company or a university.
 - **Australia** — [GrantConnect](https://www.grants.gov.au/) lists federal opportunities. The [ARC scheme calendar](https://www.arc.gov.au/funding-research/scheme-calendar) gives indicative dates for research rounds.
 - **International collaborations** — [FAPESP](https://fapesp.br/calls) lists calls with partners in São Paulo. The [regional index]({{ '/docs/regions/' | relative_url }}) covers additional hosts and funders.
 - **International scholarships** — [Insurab deadlines calendar](https://insurab.com/scholarship-deadlines-calendar/) lists fully funded scholarship deadlines by month; its [data study](https://insurab.com/what-fully-funded-scholarships-cover/) found only 9 of 60 reviewed scholarships cover tuition, stipend, flights, housing and health insurance.
