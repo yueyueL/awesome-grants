@@ -17,6 +17,8 @@ Use these starting points to check a call, find a host or plan a proposal. Some 
 
 [Lantern Grants](https://lanterngrants.com/) offers a searchable collection of calls and reminders. The [Grants & Funding Briefing](https://wholemind.tech/x4/grants/) summarises US federal opportunities and offers web, PDF, EPUB and Atom editions. It uses automated selection, so check the linked notice.
 
+[AwardBrief](https://awardbrief.org/) cross-checks open US federal grants (Grants.gov), historical awards (USAspending.gov), and IRS Form 990 filings (ProPublica) in a single search with a free preview tier, Google Sheets `=IMPORTDATA()` CSV endpoint, and MIT-licensed CLI (`awardbrief-cli`).
+
 For academic database access, ask your library about [GrantForward](https://www.grantforward.com/) or Pivot-RP. For foundation prospecting, see [Foundation Directory](https://fconline.foundationcenter.org/) or [Instrumentl](https://www.instrumentl.com/). Check the service’s terms before entering proposal material.
 
 ## Write and review a proposal
